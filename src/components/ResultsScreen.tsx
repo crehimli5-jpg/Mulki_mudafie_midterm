@@ -181,23 +181,23 @@ export const ResultsScreen: React.FC<ResultsScreenProps> = ({
         <button
           type="button"
           onClick={onRestartSameTopics}
-          className={`w-full py-3.5 px-4 rounded-2xl font-bold text-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus-visible:ring-2 ${
+          className={`w-full py-3.5 px-4 rounded-2xl font-bold text-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus-visible:ring-2 cursor-pointer ${
             hasErrors
               ? 'bg-blue-600 hover:bg-blue-700 active:bg-blue-800 dark:bg-blue-500 dark:hover:bg-blue-600 text-white shadow-md shadow-blue-600/20 focus-visible:ring-blue-500'
               : 'col-span-2 bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white shadow-md shadow-emerald-600/20 focus-visible:ring-emerald-500'
           }`}
         >
           <RefreshCw className="w-4 h-4" />
-          <span>Eyni mövzularla yenidən başla</span>
+          <span>Eyni seçimlə yenidən başla</span>
         </button>
 
         <button
           type="button"
           onClick={onReturnToTopics}
-          className="w-full py-3.5 px-4 rounded-2xl bg-slate-100 hover:bg-slate-200 active:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-bold text-sm border border-slate-200 dark:border-slate-700 transition-all flex items-center justify-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-500"
+          className="w-full py-3.5 px-4 rounded-2xl bg-slate-100 hover:bg-slate-200 active:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-bold text-sm border border-slate-200 dark:border-slate-700 transition-all flex items-center justify-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 cursor-pointer"
         >
           <ArrowLeft className="w-4 h-4" />
-          <span>Mövzu seçiminə qayıt</span>
+          <span>Başlanğıc ekrana qayıt</span>
         </button>
       </div>
 
@@ -220,7 +220,7 @@ export const ResultsScreen: React.FC<ResultsScreenProps> = ({
               <button
                 type="button"
                 onClick={() => setActiveFilter('all')}
-                className={`px-3 py-1.5 rounded-lg transition-colors ${
+                className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer ${
                   activeFilter === 'all'
                     ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-xs'
                     : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
@@ -231,7 +231,7 @@ export const ResultsScreen: React.FC<ResultsScreenProps> = ({
               <button
                 type="button"
                 onClick={() => setActiveFilter('wrong')}
-                className={`px-3 py-1.5 rounded-lg transition-colors ${
+                className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer ${
                   activeFilter === 'wrong'
                     ? 'bg-white dark:bg-slate-900 text-rose-600 dark:text-rose-400 shadow-xs'
                     : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
@@ -242,7 +242,7 @@ export const ResultsScreen: React.FC<ResultsScreenProps> = ({
               <button
                 type="button"
                 onClick={() => setActiveFilter('unanswered')}
-                className={`px-3 py-1.5 rounded-lg transition-colors ${
+                className={`px-3 py-1.5 rounded-lg transition-colors cursor-pointer ${
                   activeFilter === 'unanswered'
                     ? 'bg-white dark:bg-slate-900 text-amber-600 dark:text-amber-400 shadow-xs'
                     : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
@@ -273,19 +273,24 @@ export const ResultsScreen: React.FC<ResultsScreenProps> = ({
           </div>
         ) : (
           <div className="space-y-4">
-            {reviewItems.map((item, idx) => (
+            {reviewItems.map((item) => (
               <div
                 key={item.question.id}
                 className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-xs space-y-4"
               >
-                {/* Header: Question Number, Topic Badge, Status Badge */}
+                {/* Header: Question Number, Topic Badge, Source Number Badge, Status Badge */}
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
                     <span className="w-7 h-7 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold flex items-center justify-center">
                       #{item.question.id}
                     </span>
-                    <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border border-blue-200 dark:border-blue-800">
-                      Mövzu {item.question.topicId}
+                    {item.question.topicId !== undefined && (
+                      <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border border-blue-200 dark:border-blue-800">
+                        Mövzu {item.question.topicId}
+                      </span>
+                    )}
+                    <span className="text-xs font-medium px-2 py-0.5 rounded-md text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                      Sual №{item.question.src}
                     </span>
                   </div>
 

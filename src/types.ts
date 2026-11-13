@@ -7,14 +7,14 @@ export interface RawTopic {
 export interface RawQuestion {
   id: number;
   src: number;
-  topic: number;
+  topic?: number;
   question: string;
   options: string[];
   correct: number; // 0-based index in raw options
 }
 
 export interface QuestionsData {
-  topics: RawTopic[];
+  topics?: RawTopic[];
   questions: RawQuestion[];
 }
 
@@ -29,8 +29,8 @@ export interface QuizQuestion {
   id: number;
   originalId: number;
   src: number;
-  topicId: number;
-  topicTitle: string;
+  topicId?: number;
+  topicTitle?: string;
   questionText: string;
   options: PreparedOption[];
 }
@@ -48,10 +48,17 @@ export interface QuizStats {
 
 export type ReviewFilter = 'all' | 'wrong' | 'unanswered';
 
-export type QuestionSetId = 'lecture' | 'r25';
+export type QuestionSetId = 'lecture' | 'r25' | 'mobil';
+
+export interface QuestionRange {
+  from: number;
+  to: number;
+}
 
 export interface SavedSettings {
   questionSet?: QuestionSetId;
   selectedTopicIds: number[];
-  countLimit: number | 'all';
+  countLimit: number | 'all' | 'custom';
+  customCount?: number;
+  mobilRange?: QuestionRange;
 }

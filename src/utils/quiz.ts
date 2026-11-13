@@ -9,6 +9,7 @@ import {
   ReviewFilter,
   SavedSettings,
   QuestionSetId,
+  QuestionRange,
 } from '../types';
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
@@ -34,19 +35,29 @@ export function fisherYatesShuffle<T>(items: readonly T[], randomFn: () => numbe
  */
 export function prepareQuizQuestions(
   allQuestions: RawQuestion[],
-  topics: RawTopic[],
-  selectedTopicIds: number[],
+  topics: RawTopic[] = [],
+  selectedTopicIds: number[] = [],
   countLimit: number | 'all' = 'all',
-  randomFn: () => number = Math.random
+  randomFn: () => number = Math.random,
+  range?: { from: number; to: number }
 ): QuizQuestion[] {
   const topicMap = new Map<number, string>();
-  for (const t of topics) {
-    topicMap.set(t.id, t.title);
+  if (topics) {
+    for (const t of topics) {
+      topicMap.set(t.id, t.title);
+    }
   }
 
-  // 1. Filter questions by selected topics
-  const topicSet = new Set(selectedTopicIds);
-  const filtered = allQuestions.filter((q) => topicSet.has(q.topic));
+  // 1. Filter questions by range if provided, otherwise by selected topics
+  let filtered: RawQuestion[];
+  if (range) {
+    const minId = Math.min(range.from, range.to);
+    const maxId = Math.max(range.from, range.to);
+    filtered = allQuestions.filter((q) => q.id >= minId && q.id <= maxId);
+  } else {
+    const topicSet = new Set(selectedTopicIds);
+    filtered = allQuestions.filter((q) => q.topic !== undefined && topicSet.has(q.topic));
+  }
 
   // 2. Shuffle question order with Fisher-Yates
   const shuffledQuestions = fisherYatesShuffle(filtered, randomFn);
@@ -82,7 +93,7 @@ export function prepareQuizQuestions(
       originalId: q.id,
       src: q.src,
       topicId: q.topic,
-      topicTitle: topicMap.get(q.topic) || `Mövzu ${q.topic}`,
+      topicTitle: q.topic !== undefined ? (topicMap.get(q.topic) || `Mövzu ${q.topic}`) : undefined,
       questionText: q.question,
       options: preparedOptions,
     };
@@ -94,15 +105,17 @@ export function prepareQuizQuestions(
  */
 export function prepareRetryQuizFromMissed(
   allQuestions: RawQuestion[],
-  topics: RawTopic[],
+  topics: RawTopic[] = [],
   missedOriginalIds: number[],
   randomFn: () => number = Math.random
 ): QuizQuestion[] {
   const missedSet = new Set(missedOriginalIds);
   const filtered = allQuestions.filter((q) => missedSet.has(q.id));
   const topicMap = new Map<number, string>();
-  for (const t of topics) {
-    topicMap.set(t.id, t.title);
+  if (topics) {
+    for (const t of topics) {
+      topicMap.set(t.id, t.title);
+    }
   }
 
   const shuffledQuestions = fisherYatesShuffle(filtered, randomFn);
@@ -128,7 +141,7 @@ export function prepareRetryQuizFromMissed(
       originalId: q.id,
       src: q.src,
       topicId: q.topic,
-      topicTitle: topicMap.get(q.topic) || `Mövzu ${q.topic}`,
+      topicTitle: q.topic !== undefined ? (topicMap.get(q.topic) || `Mövzu ${q.topic}`) : undefined,
       questionText: q.question,
       options: preparedOptions,
     };
@@ -230,25 +243,55 @@ const SETTINGS_KEY = 'mulki_mudafie_quiz_settings';
 export function loadSavedSettings(defaultTopicIds: number[]): {
   questionSet: QuestionSetId;
   selectedTopicIds: number[];
-  countLimit: number | 'all';
+  countLimit: number | 'all' | 'custom';
+  customCount?: number;
+  mobilRange: QuestionRange;
 } {
+  const defaultSettings = {
+    questionSet: 'lecture' as QuestionSetId,
+    selectedTopicIds: defaultTopicIds,
+    countLimit: 'all' as number | 'all' | 'custom',
+    customCount: undefined as number | undefined,
+    mobilRange: { from: 1, to: 200 },
+  };
+
   try {
     const saved = localStorage.getItem(SETTINGS_KEY);
     if (saved) {
       const parsed = JSON.parse(saved);
-      const questionSet: QuestionSetId = parsed.questionSet === 'r25' ? 'r25' : 'lecture';
-      const countLimit = parsed.countLimit === 'all' || typeof parsed.countLimit === 'number' ? parsed.countLimit : 'all';
-      if (Array.isArray(parsed.selectedTopicIds) && parsed.selectedTopicIds.length > 0) {
-        return {
-          questionSet,
-          selectedTopicIds: parsed.selectedTopicIds,
-          countLimit,
-        };
-      }
+      let questionSet: QuestionSetId = 'lecture';
+      if (parsed.questionSet === 'r25') questionSet = 'r25';
+      else if (parsed.questionSet === 'mobil') questionSet = 'mobil';
+
+      const countLimit: number | 'all' | 'custom' =
+        parsed.countLimit === 'all' || parsed.countLimit === 'custom' || typeof parsed.countLimit === 'number'
+          ? parsed.countLimit
+          : 'all';
+
+      const customCount =
+        typeof parsed.customCount === 'number' && parsed.customCount > 0
+          ? parsed.customCount
+          : undefined;
+
+      const mobilRange: QuestionRange =
+        parsed.mobilRange &&
+        typeof parsed.mobilRange.from === 'number' &&
+        typeof parsed.mobilRange.to === 'number'
+          ? {
+              from: Math.max(1, Math.min(200, parsed.mobilRange.from)),
+              to: Math.max(1, Math.min(200, parsed.mobilRange.to)),
+            }
+          : { from: 1, to: 200 };
+
       return {
         questionSet,
-        selectedTopicIds: defaultTopicIds,
+        selectedTopicIds:
+          Array.isArray(parsed.selectedTopicIds) && parsed.selectedTopicIds.length > 0
+            ? parsed.selectedTopicIds
+            : defaultTopicIds,
         countLimit,
+        customCount,
+        mobilRange,
       };
     }
   } catch (err) {
@@ -256,11 +299,7 @@ export function loadSavedSettings(defaultTopicIds: number[]): {
     console.warn('LocalStorage unavailable:', err);
   }
 
-  return {
-    questionSet: 'lecture',
-    selectedTopicIds: defaultTopicIds,
-    countLimit: 'all',
-  };
+  return defaultSettings;
 }
 
 export function saveSettings(settings: SavedSettings): void {

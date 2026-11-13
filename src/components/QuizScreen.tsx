@@ -223,11 +223,18 @@ export const QuizScreen: React.FC<QuizScreenProps> = ({
 
       {/* Main Question Card */}
       <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5 sm:p-7 space-y-6">
-        {/* Topic Badge & Status */}
+        {/* Topic Badge & Source Number & Status */}
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border border-blue-200 dark:border-blue-800">
-            Mövzu {currentQuestion.topicId}
-          </span>
+          <div className="flex items-center gap-2">
+            {currentQuestion.topicId !== undefined && (
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border border-blue-200 dark:border-blue-800">
+                Mövzu {currentQuestion.topicId}
+              </span>
+            )}
+            <span className="inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-medium text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+              Sual №{currentQuestion.src}
+            </span>
+          </div>
 
           {showAnswer && (
             <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800">

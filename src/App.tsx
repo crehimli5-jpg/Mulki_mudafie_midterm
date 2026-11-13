@@ -10,6 +10,7 @@ import {
   QuizQuestion,
   UserAnswers,
   QuestionSetId,
+  QuestionRange,
 } from './types';
 import {
   prepareQuizQuestions,
@@ -21,6 +22,7 @@ import {
 // Import local questions data verbatim
 import rawData from './data/questions.json';
 import r25Data from './data/r25.json';
+import mobilData from './data/mobil.json';
 
 export default function App() {
   return (
@@ -37,21 +39,25 @@ function MainApp() {
   // Load initial settings from localStorage (try/catch protected in quiz.ts)
   const initialSettings = useMemo(() => loadSavedSettings([1, 2, 3, 4, 5, 6, 7]), []);
 
-  // Active question set: 'lecture' (367 questions) or 'r25' (204 questions)
+  // Active question set: 'lecture' | 'r25' | 'mobil'
   const [activeSet, setActiveSet] = useState<QuestionSetId>(initialSettings.questionSet);
 
   // Active dataset derived from activeSet
   const currentDataset = useMemo(() => {
-    return activeSet === 'r25' ? r25Data : rawData;
+    if (activeSet === 'mobil') return mobilData;
+    if (activeSet === 'r25') return r25Data;
+    return rawData;
   }, [activeSet]);
 
-  const allTopics: RawTopic[] = currentDataset.topics;
-  const allQuestions: RawQuestion[] = currentDataset.questions;
+  const allTopics: RawTopic[] = (currentDataset as { topics?: RawTopic[] }).topics || [];
+  const allQuestions: RawQuestion[] = currentDataset.questions as RawQuestion[];
 
   // Topic selection & question count limit (restored from localStorage)
   const defaultTopicIds = useMemo(() => [1, 2, 3, 4, 5, 6, 7], []);
   const [selectedTopicIds, setSelectedTopicIds] = useState<number[]>(initialSettings.selectedTopicIds);
-  const [countLimit, setCountLimit] = useState<number | 'all'>(initialSettings.countLimit);
+  const [countLimit, setCountLimit] = useState<number | 'all' | 'custom'>(initialSettings.countLimit);
+  const [customCount, setCustomCount] = useState<number>(initialSettings.customCount ?? 20);
+  const [mobilRange, setMobilRange] = useState<QuestionRange>(initialSettings.mobilRange);
 
   // Active quiz state
   const [activeQuestions, setActiveQuestions] = useState<QuizQuestion[]>([]);
@@ -63,8 +69,10 @@ function MainApp() {
       questionSet: activeSet,
       selectedTopicIds,
       countLimit,
+      customCount,
+      mobilRange,
     });
-  }, [activeSet, selectedTopicIds, countLimit]);
+  }, [activeSet, selectedTopicIds, countLimit, customCount, mobilRange]);
 
   // Handle switching active question set
   const handleSelectSet = useCallback((newSet: QuestionSetId) => {
@@ -84,32 +92,45 @@ function MainApp() {
 
   const handleSelectAllTopics = useCallback(() => {
     setSelectedTopicIds(allTopics.map((t) => t.id));
-  }, []);
+  }, [allTopics]);
 
   const handleClearAllTopics = useCallback(() => {
     setSelectedTopicIds([]);
   }, []);
 
-  const handleChangeCountLimit = useCallback((limit: number | 'all') => {
-    setCountLimit(limit);
-  }, []);
-
   // Start Quiz: fresh Fisher-Yates shuffle of questions and options
   const handleStartQuiz = useCallback(() => {
-    if (selectedTopicIds.length === 0) return;
+    const effectiveLimit = countLimit === 'custom' ? customCount : countLimit;
 
-    const prepared = prepareQuizQuestions(
-      allQuestions,
-      allTopics,
-      selectedTopicIds,
-      countLimit
-    );
+    let prepared: QuizQuestion[];
+    if (activeSet === 'mobil') {
+      if (mobilRange.from > mobilRange.to) return;
+      prepared = prepareQuizQuestions(
+        allQuestions,
+        [],
+        [],
+        effectiveLimit,
+        Math.random,
+        mobilRange
+      );
+    } else {
+      if (selectedTopicIds.length === 0) return;
+      prepared = prepareQuizQuestions(
+        allQuestions,
+        allTopics,
+        selectedTopicIds,
+        effectiveLimit,
+        Math.random
+      );
+    }
+
+    if (prepared.length === 0) return;
 
     setActiveQuestions(prepared);
     setUserAnswers({});
     setScreen('quiz');
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, [allQuestions, allTopics, selectedTopicIds, countLimit]);
+  }, [activeSet, allQuestions, allTopics, countLimit, customCount, mobilRange, selectedTopicIds]);
 
   // Support ?autostart=1 query param (Ultra Mode testability requirement)
   useEffect(() => {
@@ -179,23 +200,28 @@ function MainApp() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [allQuestions, allTopics, activeQuestions, userAnswers]);
 
-  // Restart with same topics & count limit, freshly reshuffled
-  const handleRestartSameTopics = useCallback(() => {
+  // Restart with same topics / range & count limit, freshly reshuffled
+  const handleRestartSameSelection = useCallback(() => {
     handleStartQuiz();
   }, [handleStartQuiz]);
 
-  // Return to topics selection
-  const handleReturnToTopics = useCallback(() => {
+  // Return to topics / start selection
+  const handleReturnToStart = useCallback(() => {
     setScreen('start');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
-  const activeSetName = activeSet === 'r25' ? 'R25' : 'Mühazirə sualları';
+  const activeSetName =
+    activeSet === 'mobil'
+      ? 'Mobil və sensor sistemlər'
+      : activeSet === 'r25'
+      ? 'R25'
+      : 'Mühazirə sualları';
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-200">
       <Header
-        onTitleClick={handleReturnToTopics}
+        onTitleClick={handleReturnToStart}
         activeSetLabel={activeSetName}
         subtitle={
           screen === 'quiz'
@@ -212,14 +238,18 @@ function MainApp() {
             topics={allTopics}
             selectedTopicIds={selectedTopicIds}
             countLimit={countLimit}
+            customCount={customCount}
+            onChangeCustomCount={setCustomCount}
             activeSet={activeSet}
             onSelectSet={handleSelectSet}
             onToggleTopic={handleToggleTopic}
             onSelectAll={handleSelectAllTopics}
             onClearAll={handleClearAllTopics}
-            onChangeCountLimit={handleChangeCountLimit}
+            onChangeCountLimit={setCountLimit}
             onStartQuiz={handleStartQuiz}
             totalAvailableQuestions={allQuestions.length}
+            mobilRange={mobilRange}
+            onChangeMobilRange={setMobilRange}
           />
         )}
 
@@ -238,8 +268,8 @@ function MainApp() {
             questions={activeQuestions}
             userAnswers={userAnswers}
             onRetryErrors={handleRetryErrors}
-            onRestartSameTopics={handleRestartSameTopics}
-            onReturnToTopics={handleReturnToTopics}
+            onRestartSameTopics={handleRestartSameSelection}
+            onReturnToTopics={handleReturnToStart}
           />
         )}
       </main>
@@ -247,8 +277,12 @@ function MainApp() {
       <footer className="border-t border-slate-200/60 dark:border-slate-800/80 py-6 text-center text-xs text-slate-500 dark:text-slate-400">
         <div className="max-w-4xl mx-auto px-4">
           <p>
-            © 2026 Mülki müdafiə imtahanına hazırlıq portalı.{' '}
-            {activeSet === 'r25' ? 'R25 sualları (204 sual)' : 'Mühazirə sualları (367 sual)'}{' '}
+            © 2026 İmtahana hazırlıq portalı.{' '}
+            {activeSet === 'mobil'
+              ? 'Mobil və sensor sistemlər (200 sual)'
+              : activeSet === 'r25'
+              ? 'R25 sualları (204 sual)'
+              : 'Mühazirə sualları (367 sual)'}{' '}
             orijinal mətn üzrə təqdim edilir.
           </p>
         </div>

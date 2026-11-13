@@ -1,0 +1,2606 @@
+{
+ "name": "Mobil və sensor sistemlər – Ara imtahan 1 (00600)",
+ "total": 200,
+ "questions": [
+  {
+   "id": 1,
+   "src": 1,
+   "question": "Ekran həddən artıq doludur. Hər kiçik əməliyyatı ayrıca Activity-yə bölmək isə lazımsız keçidlər yaradır. Hansı qərar daha əsaslıdır?",
+   "options": [
+    "Keçidlərin sayını məqsədsiz artırmaq",
+    "Bütün funksiyaları eyni ekranda sıx yerləşdirmək",
+    "Hər kiçik nəzarəti ayrıca Activity-yə ayırmaq",
+    "Funksiyaları məntiqi qruplaşdırıb ekran yükü ilə keçid sayını tarazlaşdırmaq",
+    "Əlaqəli əməliyyatları təsadüfi ekranlara paylamaq"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 2,
+   "src": 2,
+   "question": "Bir Activity-də məntiqi olaraq əlaqəli bir neçə görünüş var. Yeni Activity yaratmadan onların arasında hansı üsulla keçid qurula bilər?",
+   "options": [
+    "Hər keçiddə ayrıca tətbiq quraşdırmaqla",
+    "Hər görünüş üçün ayrıca Activity yaratmaqla",
+    "Hər görünüşü məcburi modal dialoqa çevirməklə",
+    "Görünüşləri fərqli paketlərə bölməklə",
+    "Sürüşmə jesti və ya həmin görünüşləri dəyişən düymə ilə"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 3,
+   "src": 3,
+   "question": "Məktub göndərmə düyməsi tez-tez təsadüfən basılır. Dərsin naviqasiya tövsiyəsinə görə ilk hansı dəyişiklik uyğundur?",
+   "options": [
+    "Bütün ekran toxunuşlarını göndərməyə bağlamaq",
+    "Düyməni sürüşmə jestinin sonuna yaxın yerləşdirmək",
+    "Düymənin görünüşünü silib toxunma sahəsini saxlamaq",
+    "Düymənin toxunma sahəsini bütün ekrana yaymaq",
+    "Düyməni təsadüfi toxunuş ehtimalı az olan yerə köçürmək"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 4,
+   "src": 4,
+   "question": "AlertDialog-da uzun mətn əvəzinə bir neçə hazır seçim təqdim etmək lazımdır. Hansı hissə buna uyğundur?",
+   "options": [
+    "Yalnız paket adı",
+    "Yalnız tətbiqin manifest başlığı",
+    "Yalnız status sətrinin saatı",
+    "Məzmun hissəsi",
+    "Yalnız versiya nömrəsi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 5,
+   "src": 5,
+   "question": "İstifadəçi gələcək hadisə üçün tarix seçməlidir. Hansı dialoq uyğundur?",
+   "options": [
+    "Yalnız ProgressBar",
+    "Yalnız bildiriş ikonu",
+    "TimePickerDialog",
+    "Yalnız Toast",
+    "DatePickerDialog"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 6,
+   "src": 6,
+   "question": "İstifadəçi qısa əməliyyat nəticəsini görməli, cavab vermədən işinə davam etməlidir. Hansı vasitə uyğundur?",
+   "options": [
+    "DatePickerDialog",
+    "Yeni qeydiyyat Activity-si",
+    "Toast mesajı",
+    "Tam ekran redaktor",
+    "Məcburi giriş tələb edən modal dialoq"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 7,
+   "src": 7,
+   "question": "İki düymə eyni görünür, lakin biri yadda saxlayır, digəri məlumatı silir. Hansı dizayn prinsipi pozulur?",
+   "options": [
+    "Bütün ekranların bir rəngdə olması",
+    "Bütün seçimlərin birdən aktiv olması",
+    "Bütün düymələrin ölçüsünün eyni olması",
+    "Bütün əməliyyatların eyni sürətlə bitməsi",
+    "Oxşar görünüşlü obyektlərin oxşar davranış gözləntisi"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 8,
+   "src": 8,
+   "question": "İnterfeysdə uzun və mürəkkəb əməliyyat istifadəçini çaşdırır. Hansı iki dəyişiklik birlikdə dərsin tövsiyəsinə uyğundur?",
+   "options": [
+    "Naviqasiyanı ləğv etmək və təsadüfi nişanlar əlavə etmək",
+    "Əsas əməliyyatı gizlədib bütün köməkçi məlumatı eyni anda göstərmək",
+    "Bütün addımları gizlətmək və mətni uzatmaq",
+    "Məlumatı silmək və istifadəçidən yenidən daxil etməyi istəmək",
+    "Tapşırığı sadə addımlara bölmək və qısa, aydın mətn işlətmək"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 9,
+   "src": 9,
+   "question": "Qaranlıq fonda qaranlıq mətn oxunmur. Hansı dəyişiklik problemin birbaşa səbəbini aradan qaldırır?",
+   "options": [
+    "Yalnız mətnin mövqeyini dəyişib kontrastı saxlamaq",
+    "Hər iki rəngi eyni nisbətdə tündləşdirmək",
+    "Mətnlə fonun parlaqlığını bir-birinə yaxınlaşdırmaq",
+    "Mətnin rəngini fonla eyniləşdirmək",
+    "Mətnlə fon arasındakı parlaqlıq kontrastını artırmaq"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 10,
+   "src": 10,
+   "question": "İstifadəçi düyməyə basdıqdan sonra onun qəbul edildiyini anlamır. Hansı dəyişiklik mühazirənin tövsiyəsinə uyğundur?",
+   "options": [
+    "Düyməni basıldıqdan sonra görünməz etmək",
+    "Düymənin yalnız normal vəziyyətini saxlamaq",
+    "Düymənin funksiyasını xəbərsiz dəyişmək",
+    "Geribildirimi yalnız tətbiq bağlanarkən göstərmək",
+    "Basılmış vəziyyət üçün görünüş dəyişikliyi vermək"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 11,
+   "src": 11,
+   "question": "Səs səviyyəsi yalnız 0–100 aralığında seçilməlidir. Hansı nəzarət bu sərhədi birbaşa göstərir?",
+   "options": [
+    "Yalnız xəbərdarlıq etiketi",
+    "Maksimum həddi olmayan ədədi sayğac",
+    "Dəyişməyən mətn göstəricisi",
+    "0–100 aralığı ilə məhdudlaşdırılmış sürgü",
+    "Məhdudiyyətsiz mətn sahəsi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 12,
+   "src": 12,
+   "question": "İstifadəçi eyni qrupda yalnız bir çatdırılma üsulu seçməlidir. Hansı nəzarət daha uyğundur?",
+   "options": [
+    "Mətn çıxışı etiketi",
+    "Sürüşdürmə çubuğu",
+    "Animasiya kadrı",
+    "Bir qrup radio düyməsi",
+    "Müstəqil təsdiq qutuları"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 13,
+   "src": 13,
+   "question": "Tətbiq iki dilə və müxtəlif ekranlara uyğun hazırlanır. Bütün mətn və yerləşmə məlumatlarını Java koduna yazmaq əvəzinə hansı yanaşma əsaslandırılıb?",
+   "options": [
+    "Bütün konfiqurasiyalar üçün ayrıca verilənlər bazası serveri qurmaq",
+    "Dil seçimini tamamilə ləğv etmək",
+    "Bütün resursları yalnız bir şəkilə çevirmək",
+    "Standart və konfiqurasiyaya uyğun alternativ resursları ayrı saxlamaq",
+    "Hər konfiqurasiyada eyni ölçünü məcburi tətbiq etmək"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 14,
+   "src": 14,
+   "question": "Məzmun təminatçısından sətirləri oxumaq və nəticə dəsti almaq üçün hansı əməliyyat uyğundur?",
+   "options": [
+    "delete()",
+    "insert()",
+    "onCreate()",
+    "getType()",
+    "query()"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 15,
+   "src": 15,
+   "question": "XML daxilində hello adlı sətir resursuna necə istinad olunur?",
+   "options": [
+    "@layout/hello",
+    "@string/hello",
+    "@color/hello",
+    "@anim/hello",
+    "@menu/hello"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 16,
+   "src": 16,
+   "question": "İnterfeysin yerləşmə quruluşunu təsvir edən XML faylı hansı res alt qovluğuna aiddir?",
+   "options": [
+    "layout/",
+    "menu/",
+    "color/",
+    "anim/",
+    "values/"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 17,
+   "src": 17,
+   "question": "Tətbiqin düymə yazıları başqa dil üçün uyğunlaşdırılmalıdır. Resursların koddan ayrılması nəyi asanlaşdırır?",
+   "options": [
+    "Bütün tətbiqlərin eyni UID almasını",
+    "Prosessor təlimatlarının əl ilə yazılmasını",
+    "Kameranın fiziki dəyişdirilməsini",
+    "Dil konfiqurasiyasına uyğun alternativ mətnlərin verilməsini",
+    "Verilənlər bazasının silinməsini"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 18,
+   "src": 18,
+   "question": "Tətbiqdə istifadəçi görünən ekranı tərk edir, amma ayrıca fon əməliyyatına ehtiyac qalır. Activity ilə Service-in hansı fərqi vacibdir?",
+   "options": [
+    "Hər ikisi yalnız mətn resursudur",
+    "Service həmişə ayrıca ekran göstərir",
+    "Hər ikisi yalnız verilənlər bazası cədvəlidir",
+    "Activity interfeysi göstərir, Service isə öz interfeysi olmadan iş üçün nəzərdə tutulur",
+    "Activity yalnız peyk siqnalı ölçür"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 19,
+   "src": 19,
+   "question": "Tərtibatçı SDK paketini yükləməli, sonra APK-ni telefona quraşdırmalıdır. Alətlərin düzgün ardıcıllığı hansıdır?",
+   "options": [
+    "AVD Manager, sonra DatePickerDialog",
+    "ContentValues, sonra AnimatorSet",
+    "ADB, sonra Location Manager",
+    "Notification Manager, sonra MediaPlayer",
+    "SDK Manager, sonra ADB"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 20,
+   "src": 20,
+   "question": "Tətbiqdə saxlanmış mətn və qrafik resurslara çıxış tələb olunur. Hansı çərçivə komponentinin funksiyası buna uyğundur?",
+   "options": [
+    "Resurs menecerinin",
+    "Yer təyinetmə menecerinin",
+    "Giroskopun",
+    "Virtual cihaz menecerinin",
+    "Media yazıcısının"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 21,
+   "src": 21,
+   "question": "Tərtibatçı tətbiqdən istifadəçiyə sistem bildirişi göstərməlidir. Hansı çərçivə komponenti uyğundur?",
+   "options": [
+    "SQLiteOpenHelper",
+    "AVD Manager",
+    "MediaRecorder",
+    "Notification Manager",
+    "Location Manager"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 22,
+   "src": 22,
+   "question": "Tətbiqin vizual elementlərində problem var. Mühazirədə hansı tarixi vasitə interfeys iyerarxiyasının yoxlanmasına yönəlib?",
+   "options": [
+    "DatePickerDialog",
+    "ContentValues",
+    "MediaPlayer",
+    "Location Manager",
+    "Hierarchy Viewer"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 23,
+   "src": 23,
+   "question": "Proqramçı fiziki telefon almadan müxtəlif Android cihaz konfiqurasiyaları yaratmalıdır. Mühazirədə hansı alət göstərilir?",
+   "options": [
+    "MediaRecorder",
+    "Content Provider",
+    "DialogFragment",
+    "AVD Manager",
+    "SQLiteOpenHelper"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 24,
+   "src": 24,
+   "question": "Layihədə SDK platforma paketi çatışmır, digər alətlər quraşdırılıb. İlk növbədə hansı alət uyğundur?",
+   "options": [
+    "ContentValues",
+    "Location Manager",
+    "Notification Manager",
+    "SDK Manager",
+    "MediaPlayer"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 25,
+   "src": 25,
+   "question": "Tədqiqatçı yalnız reseptorları sayaraq duyğunun tam yaranma prosesini izah etdiyini deyir. Mühazirənin üçhissəli modelinə görə nə çatışmır?",
+   "options": [
+    "Yalnız reseptorların adlandırılmasının dəyişdirilməsi",
+    "Bütün duyğu sistemlərinin əlaqəsiz qəbul edilməsi",
+    "Mərkəzi emalın yalnız reseptorun ölçüsü ilə əvəz edilməsi",
+    "Siqnalın ötürülməsi və mərkəzi emalın nəzərə alınması",
+    "Keçirici hissənin modeldən çıxarılması"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 26,
+   "src": 26,
+   "question": "Eyni şəraitdə eyni mənbədən daha uzaqda olan qəbuledicidə hansı çətinlik gözlənir?",
+   "options": [
+    "Eyni şəraitdə siqnal/küy nisbətinin mütləq artması",
+    "Qəbul olunan siqnalın məsafə ilə artması",
+    "Ötürmə məsafəsinin qəbuletməyə təsir etməməsi",
+    "Siqnalın zəifləməsi və siqnal/küy nisbətinin pisləşməsi",
+    "Məhdud ötürücü gücünün avtomatik kompensasiyası"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 27,
+   "src": 27,
+   "question": "Yerüstü sabit antena geostasionar peykə yönəldilib. Bu sabit istiqamətin saxlanmasını hansı hərəkət uyğunluğu izah edir?",
+   "options": [
+    "Peykin dövr müddətinin hər gün dəyişməsi",
+    "Peykin Yerdən daha sürətli bucaq hərəkəti",
+    "Peykin Yerə görə əks istiqamətdə dövr etməsi",
+    "Peykin Yer ilə eyni bucaq sürətində və eyni istiqamətdə dövr etməsi",
+    "Peykin yalnız qütb orbiti ilə dövr etməsi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 28,
+   "src": 28,
+   "question": "Abunəçi hərəkət edərkən kabel bağlantısı olmadan danışır. Hansı rabitə xüsusiyyəti bunu izah edir?",
+   "options": [
+    "Məlumatın yalnız yerli yaddaşa yazılması",
+    "Abunəçilərin yalnız kabel şəbəkəsi ilə əlaqəsi",
+    "Abunəçi xəttinin optik liflə qurulması",
+    "Abunəçi xəttinin koaksial kabellə qurulması",
+    "Abunəçi bağlantısının radio kanalı ilə qurulması"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 29,
+   "src": 29,
+   "question": "Mühazirəyə görə sensor sistemlərinin qarşılıqlı əlaqəsini yalnız beyin qabığı ilə məhdudlaşdırmaq niyə yanlışdır?",
+   "options": [
+    "Sinir sistemində məlumat ötürülmür",
+    "Periferik hissələr heç bir siqnal qəbul etmir",
+    "Bütün duyğular yalnız gözdə yaranır",
+    "Qarşılıqlı əlaqə onurğa, retikulyar və talamik səviyyələrdə də mövcuddur",
+    "Duyğu sistemləri həmişə tam müstəqildir"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 30,
+   "src": 30,
+   "question": "Görmə analizatorunda siqnalı qəbul edən hissə sağlamdır, lakin siqnalın beyinə ötürülməsi pozulub. Hansı hissə zədələnmiş ola bilər?",
+   "options": [
+    "Yalnız reseptorönü quruluş",
+    "Yalnız göz bəbəyi",
+    "Gözün optik mühiti",
+    "Keçirici hissə",
+    "Yalnız buynuz qişa"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 31,
+   "src": 31,
+   "question": "İnsan gözlərini yumub qolunun hərəkətini hiss edir. Bu hansı duyğuya nümunədir?",
+   "options": [
+    "Görmə duyğusunu",
+    "Visseral duyğunu",
+    "Vestibulyar duyğunu",
+    "Dəri temperaturu duyğusunu",
+    "Kinesteziyanı"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 32,
+   "src": 32,
+   "question": "CSS-in border-radius xassəsi nəyə imkan verir?",
+   "options": [
+    "Mətn və blok elementləri üçün kölgələr təyin etməyə",
+    "Müxtəlif çıxış cihazları üçün parametrləri tənzimləməyə",
+    "Fon şəkillərinin ölçüsünü təyin etməyə",
+    "Elementlərə yuvarlaq künclər əlavə etməyə",
+    "Genişləndirilmiş şriftlər dəstindən istifadə etməyə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 33,
+   "src": 33,
+   "question": "HTML ilə birlikdə istifadə edilən CSS-in əsas rolu nədir?",
+   "options": [
+    "Sənədin semantik strukturunu HTML əvəzinə müəyyən etmək",
+    "Android manifestində tətbiq icazələrini vermək",
+    "Şəbəkə paketlərini marşrutlaşdırmaq",
+    "Məzmunun vizual təqdimatını üslublarla idarə etmək",
+    "Serverdə SQL sorğularını icra etmək"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 34,
+   "src": 34,
+   "question": "CSS abreviaturası nəyi ifadə edir?",
+   "options": [
+    "Common Style Sheets",
+    "Client Style Standard",
+    "Cascading Script Sheets",
+    "Computer Style System",
+    "Cascading Style Sheets"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 35,
+   "src": 35,
+   "question": "HTML5-də JavaScript ilə 2D təsvir və animasiya çəkmək üçün hansı elementin konteksti işlədilir?",
+   "options": [
+    "<link> elementinin",
+    "<footer> elementinin",
+    "<title> elementinin",
+    "<meta> elementinin",
+    "<canvas> elementinin"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 36,
+   "src": 36,
+   "question": "HTML5-də səs və video fayllarını veb səhifəyə daxil etmək üçün hansı iki yeni element meydana çıxdı?",
+   "options": [
+    "<header> və <footer> elementləri",
+    "<canvas> və <figure> elementləri",
+    "<nav> və <section> elementləri",
+    "<embed> və <object> elementləri",
+    "<audio> və <video> elementləri"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 37,
+   "src": 37,
+   "question": "HTML5-də sənədin və ya bölmənin başlıq və altlıq hissələrini hansı elementlər təmsil edir?",
+   "options": [
+    "<audio> və <video> elementləri",
+    "<nav> və <aside> elementləri",
+    "<section> və <article> elementləri",
+    "<header> və <footer> elementləri",
+    "<canvas> və <figure> elementləri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 38,
+   "src": 38,
+   "question": "HTML sənədinin strukturunu işarələyən <p> və <div> kimi yazılışlar necə adlanır?",
+   "options": [
+    "Skriptlər",
+    "Selektorlar (seçicilər)",
+    "Atributlar",
+    "Teqlər (etiketlər)",
+    "Üslublar"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 39,
+   "src": 39,
+   "question": "Mühazirədə HTML-in ilkin istifadə məqsədi necə izah olunur?",
+   "options": [
+    "Prosessorun istiliyinin ölçülməsi",
+    "Yalnız printerin mexaniki təmiri",
+    "Yalnız musiqinin sıxılması",
+    "Elmi və texniki sənədlərin mübadiləsi",
+    "Peykin orbitinin dəyişdirilməsi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 40,
+   "src": 40,
+   "question": "HTML abreviaturası nəyi ifadə edir?",
+   "options": [
+    "Hypertext Modeling Language",
+    "Hyperlink Text Markup Language",
+    "Hypertext Management Layer",
+    "Hypertext Markup Language",
+    "High Text Markup Language"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 41,
+   "src": 41,
+   "question": "Mühazirədə tarixi Intel XDK tətbiqini cihazda işə salmağın hansı iki yolu göstərilir?",
+   "options": [
+    "Emulyatorda işə salmaq; Google Play vasitəsilə yükləmək",
+    "Cihazı USB sazlama rejiminə keçirmək; yalnız Android Debug Bridge körpüsü vasitəsilə qoşulmaq",
+    "Gesture Builder ilə yaratmaq; SD kartdan quraşdırmaq",
+    "Intel XDK App Preview ilə baxış; tətbiqi yığıb cihazda quraşdırmaq",
+    "App Designer-dən birbaşa göndərmək; bulud xidmətindən yükləmək"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 42,
+   "src": 42,
+   "question": "Mühazirədə tarixi Intel XDK önizləməsinin tətbiq əhatəsi necə məhdudlaşdırılır?",
+   "options": [
+    "Yalnız VirtualBox quraşdırıldıqda işləyir",
+    "Yalnız bulud xidmətinə qoşulduqda işləyir",
+    "Yalnız Intel XDK ilə hazırlanmış tətbiqlər üçün işləyir",
+    "Yalnız Android platforması üçün hazırlanmış tətbiqlər üçün işləyir",
+    "Yalnız HTML5 olmayan «əsas» tətbiqlər üçün işləyir"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 43,
+   "src": 43,
+   "question": "Mühazirədə tarixi Intel XDK sınaq mühitində hansı cihaz funksiyasının simulyasiyası nümunə göstərilir?",
+   "options": [
+    "SIM kartın istehsalının",
+    "Ekran şüşəsinin təmirinin",
+    "Akselerometrin",
+    "Prosessorun lehimlənməsinin",
+    "Fiziki batareyanın doldurulmasının"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 44,
+   "src": 44,
+   "question": "Mühazirədəki Intel XDK önizləməsində başqa prosessor arxitekturasının təlimatlarının çevrilməsinə niyə ehtiyac yoxdur?",
+   "options": [
+    "Emulyator yalnız akselerometri təqlid edir, qalan sensorları yox",
+    "Emulyator bulud xidmətində işləyir və yerli resurs tələb etmir",
+    "Emulyator VirtualBox virtual maşını üzərində işləyir",
+    "Emulyator yalnız Intel HAXM virtualizasiya texnologiyasından istifadə edir və daha sürətli işləyir",
+    "HTML və JavaScript tətbiqi brauzer mühitində işləyir"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 45,
+   "src": 45,
+   "question": "Tarixi Intel XDK-də App Designer nə üçün istifadə olunurdu?",
+   "options": [
+    "Android SDK komponentlərini yükləməyə və yeniləməyə",
+    "Jestlər yaratmağa və onları SD kartda saxlamağa",
+    "Verilənlər bazası cədvəllərini qrafik rejimdə yaratmağa və SQL sorğularını yazmağa",
+    "Tətbiqi birbaşa Google Play-də dərc etməyə",
+    "Kod və konstruktor rejimlərində istifadəçi interfeysi yaratmaq üçün"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 46,
+   "src": 46,
+   "question": "Tarixi Intel XDK mühitində buludda saxlanmış layihənin üstünlüyü nə idi?",
+   "options": [
+    "Bütün cihazların eyni prosessora çevrilməsi",
+    "HTML kodunun avtomatik SQL bazasına çevrilməsi",
+    "Bütün proqram səhvlərinin avtomatik yox olması",
+    "Başqa kompüterdə işləməyə davam etmək imkanı",
+    "İnternetsiz bulud sinxronlaşmasının məcburi işləməsi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 47,
+   "src": 47,
+   "question": "Mühazirədəki tarixi Intel XDK hansı platformalar üçün tətbiq hazırlamağı dəstəkləyir?",
+   "options": [
+    "Android, Linux, macOS və Windows 8",
+    "Android, Apple iOS, Microsoft Windows 8 və Tizen",
+    "Yalnız Android və Apple iOS",
+    "Android, Apple iOS, Microsoft Windows 8 və Symbian",
+    "Yalnız Android və Tizen"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 48,
+   "src": 48,
+   "question": "Mühazirədəki tarixi Intel XDK hansı veb texnologiyalarına əsaslanır?",
+   "options": [
+    "Java və Kotlin dillərini",
+    "Yalnız C++ və Objective-C dillərini",
+    "Python və Swift dillərini",
+    "HTML5 və JavaScript",
+    "XML və SQL dillərini"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 49,
+   "src": 49,
+   "question": "Mühazirədə tarixi Intel XDK buraxılışı hansı satınalma ilə əlaqələndirilir?",
+   "options": [
+    "Google-un 2013-cü ildə Intel ilə birgə konsorsium qurması ilə",
+    "Intel-in HTML5 standartını W3C-ə təqdim etməsi ilə",
+    "2013-cü ilin fevralında appMobi XDK və Dev Center alətlərinin alınması",
+    "Intel-in 2013-cü ilin sentyabrında Android SDK və NDK alətlər paketlərini satın alması ilə",
+    "Intel-in Marmalade SDK şirkətini satın alması ilə"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 50,
+   "src": 50,
+   "question": "Mühazirədə təsvir edilən yeni Intel XDK versiyasının ilk buraxılışı nə vaxt olub?",
+   "options": [
+    "2012-ci ilin sentyabrında",
+    "2011-ci ilin dekabrında",
+    "2014-cü ilin yanvarında",
+    "2013-cü ilin fevralında",
+    "2013-cü ilin sentyabrında"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 51,
+   "src": 51,
+   "question": "OpenGL ES 3.0 üçün platforma API dəstəyi hansı Android versiyasında əlavə olunub (cihazın qrafik dəstəyi ayrıca tələbdir)?",
+   "options": [
+    "Android 2.2 (API Level 8) və yuxarıda",
+    "Android 1.0 və yuxarıda",
+    "Android 1.6 (API Level 4) və yuxarıda",
+    "Android 4.3 (API Level 18) və yuxarıda",
+    "Android 3.0 (API Level 11) və yuxarıda"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 52,
+   "src": 52,
+   "question": "Mühazirədə Android-də 2D qrafikanı göstərməyin hansı iki yolu verilir?",
+   "options": [
+    "XML faylında təyin etmək və Java kodunda hesablamaq",
+    "Donanım sürətləndirməsini açmaq və bağlamaq",
+    "Yalnız OpenGL ES kitabxanasından istifadə etmək və ya kadr-kadr animasiya tətbiq etmək",
+    "UI elementində qrafika təsvir etmək və birbaşa kətan (Canvas) üzərində təsvir etmək",
+    "ValueAnimator və AnimatorSet siniflərindən istifadə etmək"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 53,
+   "src": 53,
+   "question": "ValueAnimator sinfi animasiya prosesinin hansı hissəsini yerinə yetirmir?",
+   "options": [
+    "Animasiyanın təyin olunduğu dəyərin hesablanmasını",
+    "Animasiyanın təkrarlanması barədə məlumatın saxlanmasını",
+    "Hesablanmış dəyərin hədəf obyektin xassəsinə avtomatik tətbiqini",
+    "Animasiyanın vaxt üzrə paylanmasını",
+    "Yeniləmə hadisələri barədə qeydiyyatlı dinləyicilərə bildiriş verilməsini"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 54,
+   "src": 54,
+   "question": "Animasiyaları birlikdə və ya ardıcıl icra etmək üçün mühazirədə hansı sinif göstərilir?",
+   "options": [
+    "AnimatorSet",
+    "SQLiteOpenHelper",
+    "LocationManager",
+    "MediaRecorder",
+    "ContentValues"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 55,
+   "src": 55,
+   "question": "ValueAnimator üçün standart animasiya müddəti nə qədərdir?",
+   "options": [
+    "300 ms",
+    "500 ms",
+    "1000 ms",
+    "10 ms",
+    "100 ms"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 56,
+   "src": 56,
+   "question": "Mühazirədə kadr animasiyasından başqa hansı iki Android animasiya sistemi müqayisə edilir?",
+   "options": [
+    "Sinxron animasiya və asinxron animasiya sistemləri",
+    "Yalnız avadanlıq səviyyəsində animasiya və proqram təminatı səviyyəsində animasiya sistemləri",
+    "2D animasiya və 3D animasiya sistemləri",
+    "Xassə animasiyası (Property Animation) və görünüş animasiyası (View Animation)",
+    "Kadr animasiyası və kətan animasiyası sistemləri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 57,
+   "src": 57,
+   "question": "Mühazirədə konkret qeyd üçün Content Provider URI-si hansı quruluşdadır?",
+   "options": [
+    "content://authority/path/id",
+    "android://provider/path/id",
+    "provider://authority/path/id",
+    "data://packagename/databases/id",
+    "sqlite://authority/table/id"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 58,
+   "src": 58,
+   "question": "Android-də SQL sorğusunun qaytardığı sətirlər arasında hərəkət etmək üçün hansı interfeys istifadə olunur?",
+   "options": [
+    "Cursor interfeysi",
+    "ContentProvider",
+    "SensorEvent",
+    "ContentValues",
+    "SQLiteDatabase"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 59,
+   "src": 59,
+   "question": "SQLiteDatabase.insert() üçün sütun–dəyər cütlərini saxlamağa hansı sinif xidmət edir?",
+   "options": [
+    "SQLiteOpenHelper",
+    "Cursor",
+    "MotionEvent",
+    "ContentValues sinfi",
+    "ContentResolver"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 60,
+   "src": 60,
+   "question": "SQLiteOpenHelper-də onCreate() və onUpgrade() nə vaxt çağırılır?",
+   "options": [
+    "onCreate() hər sorğuda, onUpgrade() hər yazıda",
+    "onCreate() bazanı yeniləmək lazım olduqda, onUpgrade() isə baza ilk dəfə yaradıldığı anda",
+    "onCreate() verilənlər bazası açıldıqda, onUpgrade() bağlandıqda",
+    "Baza ilk dəfə yaradıldıqda və baza versiyası artırılaraq yenilənməli olduqda",
+    "onCreate() cədvəl silindikdə, onUpgrade() cədvəl yaradıldıqda"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 61,
+   "src": 61,
+   "question": "Android-də baza yaratma və sxem versiyasını yeniləmə üçün köməkçi sinif hansıdır?",
+   "options": [
+    "ContentValues sinfini",
+    "Cursor sinfini",
+    "SQLiteDatabase sinfini",
+    "ContentResolver sinfini (obyektini)",
+    "SQLiteOpenHelper sinfini"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 62,
+   "src": 62,
+   "question": "SQLite-nin STRICT olmayan adi cədvəlində, əlavə məhdudiyyətlər olmadıqda dinamik tipləşdirmə nə deməkdir?",
+   "options": [
+    "Məlumat növləri sərt şəkildə yoxlanılır və hər bir uyğunsuzluq sintaksis xətası ilə nəticələnir",
+    "Məlumat növləri yalnız məzmun təminatçısı tərəfindən təyin olunur",
+    "Saxlanan dəyərin tipi sütunun elan edilmiş tipindən fərqlənə bilər",
+    "Məlumat növləri yalnız mətn və tam ədəd ola bilər",
+    "Məlumat növləri cədvəl yaradılarkən göstərilmir"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 63,
+   "src": 63,
+   "question": "Mühazirədəki Android nümunəsində identifikator sütunu üçün hansı adlandırma razılaşması göstərilir?",
+   "options": [
+    "_sound adı",
+    "_theme adı",
+    "_color adı",
+    "_screen adı",
+    "_id adı"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 64,
+   "src": 64,
+   "question": "Mühazirədəki cədvəl nümunəsində ilkin açarın əsas vəzifəsi nədir?",
+   "options": [
+    "Cədvəlin rəngini seçmək",
+    "Hər sətri unikal müəyyən etmək",
+    "Bütün sətirlərə eyni nömrə vermək",
+    "Mətnləri avtomatik tərcümə etmək",
+    "Yalnız sütunların enini dəyişmək"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 65,
+   "src": 65,
+   "question": "SQL-də DDL əmrləri əsasən nə üçün istifadə olunur?",
+   "options": [
+    "Qeydləri əlavə etmək, dəyişdirmək və ya silmək üçün",
+    "Verilənlər bazasını açmaq və bağlamaq üçün",
+    "Məzmun təminatçısına giriş hüququ vermək üçün",
+    "Cədvəl kimi verilənlər bazası obyektlərinin strukturunu təyin etmək",
+    "Müxtəlif meyarlara görə cədvəldən nümunələr almaq üçün"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 66,
+   "src": 66,
+   "question": "Mühazirədə SQL əməliyyatları hansı üç tədris kateqoriyasında qruplaşdırılır?",
+   "options": [
+    "Create, Read və Write",
+    "Select, Join və Group",
+    "DDL, DML və DCL",
+    "DDL, Modification və Query",
+    "Insert, Update, Delete, Drop"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 67,
+   "src": 67,
+   "question": "Mühazirədəki Android nümunəsində tətbiqin verilənlər bazası faylları üçün hansı yol göstərilir?",
+   "options": [
+    "data/data/databases/packagename/ qovluğunda",
+    "res/values/databases/ qovluğunda",
+    "data/system/databases/ qovluğunda",
+    "/data/data/packagename/databases/",
+    "sdcard/databases/packagename/ qovluğunda"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 68,
+   "src": 68,
+   "question": "Mühazirədə SQLite-nin tətbiqə daxil edilən verilənlər bazası kimi hansı üstünlüyü göstərilir?",
+   "options": [
+    "Pulsuzdur, yalnız Android-də işləyir və idarəetmə tələb edir",
+    "Pulsuzdur, təxminən 15 KB həcmindədir və yalnız SQL dəstəkləyir",
+    "Pulsuzdur, təxminən 150 MB həcmindədir və mərkəzi server quraşdırmağı tələb edir",
+    "Ödənişlidir, kiçik həcmdədir və quraşdırma tələb etmir",
+    "Ayrıca verilənlər bazası serverinin qurulmasını tələb etmir"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 69,
+   "src": 69,
+   "question": "SQLite verilənlər bazası idarəetmə sistemi hansı ildə və kim tərəfindən yaradılmışdır?",
+   "options": [
+    "2000-ci ildə Dr. Jef Raskin tərəfindən",
+    "2008-ci ildə Google şirkəti tərəfindən",
+    "2003-cü ildə Andy Rubin tərəfindən",
+    "1991-ci ildə Finlandiyada Linus Torvalds tərəfindən",
+    "2000-ci ildə Dr. Richard Hipp tərəfindən"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 70,
+   "src": 70,
+   "question": "Android platforması sensorların hansı üç kateqoriyasını dəstəkləyir?",
+   "options": [
+    "Aparat sensorları, proqram sensorları və hibrid sensorlar",
+    "Hərəkət sensorları, ətraf mühit sensorları və mövqe sensorları",
+    "Hərəkət sensorları, yaxınlıq sensorları və işıq sensorları",
+    "Toxunma sensorları, ətraf mühit sensorları və peyk naviqasiya sensorları",
+    "Hərəkət sensorları, optik sensorlar və akustik sensorlar"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 71,
+   "src": 71,
+   "question": "Qapalı məkanda GPS siqnalı zəiflədikdə mühazirə hansı əlavə yer təyinetmə imkanını göstərir?",
+   "options": [
+    "Wi-Fi və digər yaxın məsafəli siqnallardan istifadəni",
+    "Yalnız səs səviyyəsini azaltmağı",
+    "Yalnız ekranın parlaqlığını artırmağı",
+    "Telefonun şriftini dəyişməyi",
+    "GPS antenasını proqramdan silməyi"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 72,
+   "src": 72,
+   "question": "Mühazirədəki istiqamətə əsaslanan üçbucaqlaşdırma modelində yeri hesablamaq üçün nə lazımdır?",
+   "options": [
+    "Yalnız bir qüllənin adı",
+    "Yalnız tətbiqin fayl adı",
+    "Yalnız batareya faizi",
+    "Məlum mövqeli bir neçə qüllədən telefona aid siqnal istiqamətləri",
+    "Yalnız ekranın ölçüsü"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 73,
+   "src": 73,
+   "question": "Yalnız Cell ID məlumatı ilə yer təyininin əsas dəqiqlik məhdudiyyəti nədir?",
+   "options": [
+    "Cell ID telefonun kamerasını işə salır",
+    "Cell ID yalnız sürəti ölçür",
+    "Cell ID həmişə santimetr dəqiqliyi verir",
+    "Cell ID yalnız peykin adını göstərir",
+    "Təkcə hücrə identifikatoru telefonun hücrədəki dəqiq nöqtəsini göstərmir"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 74,
+   "src": 74,
+   "question": "Mövcud kamera tətbiqi ilə foto və video çəkmək üçün hansı Intent əməliyyatları işlədilir?",
+   "options": [
+    "Intent.ACTION_PICK və Intent.ACTION_SEND",
+    "MediaRecorder.ACTION_START və MediaRecorder.ACTION_STOP",
+    "MediaStore.ACTION_IMAGE_PREVIEW və MediaStore.ACTION_VIDEO_PREVIEW",
+    "MediaStore.ACTION_IMAGE_CAPTURE və MediaStore.ACTION_VIDEO_CAPTURE",
+    "Camera.ACTION_OPEN və Camera.ACTION_RECORD"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 75,
+   "src": 75,
+   "question": "Mühazirədə audio və video yazmaq üçün hansı Android sinfi göstərilir?",
+   "options": [
+    "ContentValues",
+    "MediaStore",
+    "SensorEvent",
+    "MediaPlayer",
+    "MediaRecorder"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 76,
+   "src": 76,
+   "question": "MediaPlayer-də səsləndirmə mövqeyini dəyişən metod hansıdır?",
+   "options": [
+    "prepareAsync() metodu",
+    "setDataSource() metodu",
+    "pause() metodu",
+    "start() metodu",
+    "seekTo() metodu"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 77,
+   "src": 77,
+   "question": "MediaPlayer-i Error vəziyyətindən Idle vəziyyətinə hansı metod qaytarır?",
+   "options": [
+    "release() metodu",
+    "reset() metodu",
+    "prepare() metodu",
+    "seekTo() metodu",
+    "stop() metodu"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 78,
+   "src": 78,
+   "question": "Mühazirədə audio və videonu səsləndirmək üçün hansı Android sinfi göstərilir?",
+   "options": [
+    "LocationManager sinfi",
+    "MediaRecorder sinfi",
+    "SensorManager sinfi",
+    "MediaPlayer sinfi",
+    "GestureDetector sinfi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 79,
+   "src": 79,
+   "question": "Mühazirəyə görə android.gesture API-si hansı versiyada təqdim edilib və hansı alətlə jest yaradılır?",
+   "options": [
+    "1.6 versiyasından bəri; App Designer tətbiqi",
+    "4.0 versiyasından bəri; AVD Manager tətbiqi",
+    "2.2 versiyasından bəri; Gesture Builder tətbiqi",
+    "1.6 versiyasından bəri; Gesture Builder tətbiqi",
+    "3.0 versiyasından bəri; Gesture Overlay tətbiqi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 80,
+   "src": 80,
+   "question": "Toxunma hadisələrindən standart jestləri tanımağa hansı sinif kömək edir?",
+   "options": [
+    "GestureOverlayView sinfi",
+    "SensorManager sinfi",
+    "MediaPlayer sinfi",
+    "GestureDetector sinfi",
+    "MotionEvent sinfi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 81,
+   "src": 81,
+   "question": "MotionEvent.ACTION_DOWN sabiti nəyi ifadə edir?",
+   "options": [
+    "İki barmağın ekrana eyni anda toxunmasını",
+    "Barmağın ekran üzərində hərəkətini və başlanmış jestin davam etdiyini bildirən hadisəni",
+    "Uzun toxunuşdan sonra sürüşdürmənin başlanmasını",
+    "Toxunma ardıcıllığında ilk barmağın ekrana dəyməsini",
+    "Barmağın ekrandan qaldırılmasını və jestin tamamlanmasını"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 82,
+   "src": 82,
+   "question": "Android View-də MotionEvent tipli toxunma hadisələrini emal etmək üçün hansı metod yenidən təyin edilə bilər?",
+   "options": [
+    "onLongPress() metodu",
+    "onGesturePerformed() metodu",
+    "onSensorChanged() metodu",
+    "onTouchEvent() metodu",
+    "onCreate() metodu"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 83,
+   "src": 83,
+   "question": "Mühazirədə jest tanıma prosesi hansı iki mərhələyə bölünür?",
+   "options": [
+    "Məlumat toplama və jest tanıma mərhələlərindən",
+    "Sensor hadisəsi və animasiya mərhələlərindən",
+    "Toxunma və buraxma mərhələlərindən",
+    "Kalibrləmə və filtrasiya mərhələlərindən",
+    "Jest yaratma və jestin saxlanması mərhələlərindən"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 84,
+   "src": 84,
+   "question": "Smartfonun giroskopu birbaşa hansı fiziki kəmiyyəti ölçür?",
+   "options": [
+    "Coğrafi enliyi",
+    "Səsin tezliyini",
+    "Ekran parlaqlığını",
+    "Oxlar ətrafında bucaq sürətini",
+    "Atmosfer təzyiqini"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 85,
+   "src": 85,
+   "question": "İşıq sensorunun ölçməsi hansı avtomatik tənzimləməyə kömək edir?",
+   "options": [
+    "Cihazın məkanda yerləşməsini təyin etməyə",
+    "Zəng zamanı ekranı kilidləməyə",
+    "Addımların sayını hesablamağa",
+    "Ekranın parlaqlığını tənzimləməyə",
+    "Ekranın istiqamətini dəyişdirməyə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 86,
+   "src": 86,
+   "question": "Akselerometr hansı funksiyalar üçün istifadə edilə bilər?",
+   "options": [
+    "Ekranın parlaqlığını tənzimləmək və zəng zamanı ekranı avtomatik kilidləmək",
+    "Ekran istiqaməti, oyun idarəetməsi və addım sayma üçün",
+    "Hava istiliyini, təzyiqini və rütubəti ölçmək",
+    "Cihazın coğrafi koordinatlarını peykdən almaq",
+    "Geomaqnit sahəsinin gücünü ölçmək və oriyentasiyanı təyin etmək"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 87,
+   "src": 87,
+   "question": "Yaxınlıq sensoru zəng zamanı telefon qulağa yaxınlaşdıqda nə üçün istifadə oluna bilər?",
+   "options": [
+    "Cihazın hava istiliyini və rütubətini ölçmək",
+    "Ekranın istiqamətini avtomatik dəyişdirmək və addımları saymaq",
+    "Cihazın məkanda dəqiq yerləşməsini müəyyən etmək",
+    "Ekranı söndürmək və təsadüfi toxunuşları azaltmaq",
+    "Zəng zamanı ekranın parlaqlığını ətraf mühitin işıqlanmasına uyğun olaraq avtomatik tənzimləmək"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 88,
+   "src": 88,
+   "question": "Multitouch interfeys nəyi dəstəkləyir?",
+   "options": [
+    "Ekranda virtual düymələr göstərildikdə",
+    "Yalnız bir barmaqla jest icra olunduqda",
+    "Jestlər GestureDetector sinfi ilə tanındıqda",
+    "Eyni vaxtda bir neçə toxunma nöqtəsini",
+    "Cihazdakı bütün fiziki düymələr tamamilə aradan qaldırıldığı halda"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 89,
+   "src": 89,
+   "question": "Mühazirədə bir Activity daxilində bir neçə görünüş arasında sürüşmə ilə keçidin üstünlüyü nədir?",
+   "options": [
+    "Hər bir ekran üçün ayrıca xml təsvir sənədi hazırlamağa heç bir ehtiyac qalmır",
+    "Fəaliyyətlərin sayını artırmağa imkan verir",
+    "Hər görünüş üçün ayrıca Activity elan etməyə ehtiyac qalmır",
+    "Ekranın qətnaməsindən asılılığı aradan qaldırır",
+    "Dialoq qutularından tamamilə imtina etməyə imkan verir"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 90,
+   "src": 90,
+   "question": "Mühazirədə launcher-in açacağı Activity-ni manifestdə hansı cütlük müəyyən edir?",
+   "options": [
+    "android:versionCode və android:versionName",
+    "uses-sdk və android:allowBackup",
+    "Activity-nin manifestdəki ilk sətri və fayl ölçüsü",
+    "android:label və android:theme",
+    "android.intent.action.MAIN və android.intent.category.LAUNCHER"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 91,
+   "src": 91,
+   "question": "Mühazirədə ekranlararası keçidi başlatmaq üçün hansı iki istifadəçi üsulu göstərilir?",
+   "options": [
+    "Manifest sənədinin redaktəsi; resursların koddan ayrılması",
+    "Niyyət obyektlərindən istifadə; məzmun təminatçısı vasitəsilə məlumatların ötürülməsi",
+    "Dialoq qutularından istifadə; bildirişlərdən istifadə",
+    "Düymə və digər nəzarətlər; ekran sahələrinə toxunma və jestlər",
+    "Vidjetlərdən istifadə; arxa plan xidmətlərindən istifadə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 92,
+   "src": 92,
+   "question": "Mühazirədə təsvir edilən köhnə bildiriş modelində genişləndirilmiş görünüş hansı hallarla əlaqələndirilir?",
+   "options": [
+    "Bildiriş modal rejimdə göndərildikdə",
+    "Bildiriş hündürlüyü 64 dp-dən çox olduqda",
+    "Bildiriş arxa plan xidmətindən gəldikdə",
+    "Bildiriş siyahının sonunda olduqda və ya tətbiq yenidən ön plana qaytarıldıqda",
+    "Siyahının başında olduqda və ya istifadəçi genişləndirmə jesti etdikdə"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 93,
+   "src": 93,
+   "question": "Mühazirədəki tarixi bildiriş dizaynında genişləndirilmiş əlavə sahə üçün hansı maksimum hündürlük göstərilir?",
+   "options": [
+    "48 dp hündürlüyə qədər",
+    "512 dp hündürlüyə qədər",
+    "64 dp hündürlüyə qədər",
+    "128 dp hündürlüyə qədər",
+    "256 dp hündürlüyə qədər"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 94,
+   "src": 94,
+   "question": "Mühazirədəki tarixi bildiriş dizaynında standart bildirişin hündürlüyü neçə dp göstərilir?",
+   "options": [
+    "48 dp",
+    "128 dp",
+    "256 dp",
+    "64 dp",
+    "32 dp"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 95,
+   "src": 95,
+   "question": "Köhnə android.app.DialogFragment sinfi ilk dəfə hansı Android versiyasında təqdim edilib?",
+   "options": [
+    "Android 4.3 (API səviyyə 18)",
+    "Android 4.0 (API səviyyə 14)",
+    "Android 1.6 (API səviyyə 4)",
+    "Android 3.0 (API səviyyə 11)",
+    "Android 2.2 (API səviyyə 8)"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 96,
+   "src": 96,
+   "question": "ProgressDialog əvəzinə irəliləyişi birbaşa tətbiq interfeysində hansı komponent göstərir?",
+   "options": [
+    "Toast",
+    "Notification",
+    "DialogFragment",
+    "ProgressBar",
+    "AlertDialog"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 97,
+   "src": 97,
+   "question": "DatePickerDialog və TimePickerDialog hansı seçimlər üçün nəzərdə tutulub?",
+   "options": [
+    "Bildirişləri genişləndirilmiş formada göstərmək üçün",
+    "Bir hərəkətin icra prosesinin xəttini göstərmək üçün",
+    "Müvafiq olaraq tarix və vaxt seçimi üçün",
+    "Xüsusi dialoq qutularını vahid konteyner kimi sistem yaddaşında saxlamaq üçün",
+    "Siyahıdan bir neçə dəyəri seçmək üçün"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 98,
+   "src": 98,
+   "question": "Mühazirədə AlertDialog-un quruluşunda hansı üç hissə fərqləndirilir?",
+   "options": [
+    "Məzmun hissəsi, sürüşdürücü və ayırıcı",
+    "Başlıq, məzmun hissəsi və nəzarət düymələri",
+    "Başlıq, mesaj mətni və onun göndərilmə tarixi",
+    "Başlıq, böyük ikon və mesaj mətni",
+    "Başlıq, ətraflı sahə və kiçik app ikonu"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 99,
+   "src": 99,
+   "question": "AlertDialog-un standart müsbət, mənfi və neytral əməliyyat düymələrinin maksimum sayı neçədir?",
+   "options": [
+    "Beş düyməyə qədər",
+    "Bir düymə",
+    "İki düyməyə qədər",
+    "Üç düyməyə qədər",
+    "Dörd düyməyə qədər"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 100,
+   "src": 100,
+   "question": "Bildiriş hansı məlumatlandırma ehtiyacına daha uyğundur?",
+   "options": [
+    "Mesaj istifadəçinin cavabını heç tələb etmədikdə və çox qısa olduqda",
+    "Mesaj ekranın bütün sahəsini tutmalı olduqda",
+    "Mesaj dərhal oxunma və cavab tələb etdikdə",
+    "Mesaj vacib olduqda, lakin dərhal oxunma və cavab tələb etmədikdə",
+    "Mesaj yalnız arxa plan xidmətindən gəldikdə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 101,
+   "src": 101,
+   "question": "Toast mesajları hansı xüsusiyyətə malikdir?",
+   "options": [
+    "Bildiriş sahəsindəki üst çubuqda qalır və istifadəçi tərəfindən açılmasını gözləmədə saxlanılır",
+    "Modal rejimdə işləyir və dərhal istifadəçi cavabını tələb edir",
+    "Manifest sənədində ayrıca qeyd edilməlidir və yeni fəaliyyət yaradır",
+    "Ekranın bütün sahəsini tutur və üç düyməyə qədər saxlayır",
+    "Qısa müddət görünür, sonra avtomatik yox olur; cavab tələb etmir"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 102,
+   "src": 102,
+   "question": "Mühazirədə istifadəçiyə mesaj göstərməyin hansı üç vasitəsi müqayisə edilir?",
+   "options": [
+    "İki növ: Dialog sinfi və bildirişlər",
+    "İki növ: modal və qeyri-modal dialoqlar",
+    "Üç növ: AlertDialog, ProgressDialog və DialogFragment sinifləri",
+    "Dörd növ: dialoq, bildiriş, toast və vidjet",
+    "Dialoqlar, bildirişlər və Toast mesajları"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 103,
+   "src": 103,
+   "question": "Modal dialoq açıq olduqda istifadəçi ilə qarşılıqlı əlaqəyə hansı məhdudiyyət qoyulur?",
+   "options": [
+    "Dialoq qutusu arxa planda işləyir və əsas fəaliyyətin icrasını heç vaxt dayandırmır",
+    "Dialoq bağlanana qədər onun arxasındakı pəncərə ilə qarşılıqlı əlaqə məhdudlaşır",
+    "Dialoq qutusu manifest sənədində ayrıca qeyd edilməlidir",
+    "Dialoq qutusu ekranın bütün sahəsini tutur",
+    "Dialoq qutusu bir müddət sonra avtomatik olaraq yox olur"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 104,
+   "src": 104,
+   "question": "Dialoq qutusu nədir?",
+   "options": [
+    "Masaüstündə dinamik məlumatları göstərən kiçik proqramdır",
+    "Bir müddət sonra avtomatik yox olan qısa mesajdır",
+    "Ekranın bütün sahəsini tutan və manifest sənədində fəaliyyət kimi qeydiyyata alınan pəncərədir",
+    "İstifadəçiyə əlavə məlumat əldə etməyə və ya daxil etməyə imkan verən kiçik bir pəncərədir",
+    "Bildiriş sahəsindəki üst çubuqda görünən mesajdır"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 105,
+   "src": 105,
+   "question": "Mühazirədə ekranın məhdud sahəsinə uyğun interfeys qurmaq üçün hansı yanaşmalar göstərilir?",
+   "options": [
+    "Ekranın qətnaməsinin artırılması, şriftin kiçildilməsi və piktoqramların ölçüsünün azaldılması",
+    "Yalnız dialoq qutularından istifadə və animasiyaların söndürülməsi",
+    "Manifest sənədinin silinməsi, resursların koddan ayrılması, emulyatordan istifadə",
+    "Mesajlardan, bir neçə Activity-dən və uyğun yerləşmədən istifadə",
+    "Yalnız bir fəaliyyətdə bütün komponentlərin cəmlənməsi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 106,
+   "src": 106,
+   "question": "Mobil interfeysin bütün elementlərini eyni vaxtda göstərmək baxımından əsas məhdudiyyət nədir?",
+   "options": [
+    "Manifest sənədinin həcmidir",
+    "Cihazın prosessor arxitekturasıdır",
+    "Şəbəkənin ötürmə sürətidir",
+    "Cihazın ekran ölçüsüdür",
+    "Cihazın batareya tutumudur"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 107,
+   "src": 107,
+   "question": "Mühazirədə nəzarətlər arasındakı məsafə üçün hansı baza addımının qatları tövsiyə olunur?",
+   "options": [
+    "9 dp",
+    "5 dp",
+    "3 dp",
+    "8 dp",
+    "7 dp"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 108,
+   "src": 108,
+   "question": "Mühazirədə toxunma hədəfinin tövsiyə edilən minimum ölçüsü neçə dp göstərilir?",
+   "options": [
+    "48 dp",
+    "16 dp",
+    "64 dp",
+    "24 dp",
+    "32 dp"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 109,
+   "src": 109,
+   "question": "Android-də sıxlıqdan asılı olmayan dp vahidi mdpi ekranda neçə fiziki pikselə uyğundur?",
+   "options": [
+    "0,5 pikselə",
+    "3 pikselə",
+    "4 pikselə",
+    "1 pikselə",
+    "2 pikselə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 110,
+   "src": 110,
+   "question": "Android 4.0-da təqdim edilən əsas interfeys şrifti hansıdır?",
+   "options": [
+    "Arial şriftini",
+    "Droid Sans şriftini",
+    "Open Sans şriftini",
+    "Helvetica şriftini",
+    "Roboto şriftini"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 111,
+   "src": 111,
+   "question": "Ədədi dəyəri artırıb-azaldan ənənəvi sayğac nəzarəti hansı hissələrdən ibarətdir?",
+   "options": [
+    "Bir sürüşdürücüdən və onun miqyas şkalasından",
+    "Bir mətn etiketindən və sürüşmə çubuğundan",
+    "İki radio düyməsindən və onların qrupundan",
+    "Bir açılan siyahıdan və ona qoşulmuş mətn redaktə qutusundan",
+    "Kiçik bir giriş sahəsindən və ona qoşulmuş iki düymədən"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 112,
+   "src": 112,
+   "question": "Girişin məhdudlaşdırıcı elementi nədir?",
+   "options": [
+    "Əmrləri dərhal yerinə yetirən komanda nəzarəti",
+    "Ekranda məlumatların vizual təqdimatını idarə edən nəzarət",
+    "Giriş etdikdən sonra istifadəçi girişini rədd edən mətn qutusu",
+    "İstifadəçiyə istənilən əlifba və rəqəmsal sətri yazmağa imkan verən nəzarət elementi",
+    "İstifadəçi girişi üçün mövcud dəyərlər toplusunu məhdudlaşdıran hər hansı nəzarət"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 113,
+   "src": 113,
+   "question": "Eyni qrupdakı radio düymələri təsdiq qutularından əsasən nə ilə fərqlənir?",
+   "options": [
+    "Bir neçə seçimi eyni zamanda seçməyə imkan verir, əvvəlki seçimi ayrıca ləğv etmək tələb olunmur",
+    "Mətn etiketi tələb etmir, yalnız piktoqramla göstərilir",
+    "Yeni seçim əvvəlkini ləğv edir; qrupda yalnız biri seçilir",
+    "Yalnız komanda elementi kimi işləyir, seçim saxlamır",
+    "Təsdiq qutularından daha az ekran sahəsi tutur"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 114,
+   "src": 114,
+   "question": "Mühazirədə təsvir olunan ənənəvi radio düyməsi hansı formada göstərilir?",
+   "options": [
+    "Yuvarlaq formada",
+    "Düzbucaqlı formada",
+    "Üçbucaqlı formada",
+    "Altıbucaqlı formada",
+    "Kvadrat formada"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 115,
+   "src": 115,
+   "question": "Mühazirədə təsdiq qutusunun kvadrat forması hansı səbəblə izah edilir?",
+   "options": [
+    "Kvadrat forma mətn etiketini həmişə əvəz edir",
+    "Kvadrat forma rəng korluğunu aradan qaldırır",
+    "Kvadrat forma daha az enerji sərf edir",
+    "Tanış forma istifadəçiyə elementi tanımağa kömək edir",
+    "Kvadrat forma bütün seçimləri eyni anda aktiv edir"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 116,
+   "src": 116,
+   "question": "Nəzarət elementləri istifadəçi məqsədlərinə görə hansı dörd əsas kateqoriyaya bölünür?",
+   "options": [
+    "Ön plan, arxa plan, qarışıq və vidjet elementləri",
+    "Seçim, giriş, animasiya və naviqasiya elementləri",
+    "Əmr, menyu, düymə və siyahı elementləri",
+    "Əmr, seçim, giriş və ekran elementləri",
+    "Mətn, qrafik, səs və video elementləri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 117,
+   "src": 117,
+   "question": "Mühazirəyə görə istiqamət niyə əlavə vizual əlamət kimi istifadə edilməlidir?",
+   "options": [
+    "İstiqamət məlumatı heç bir halda kəmiyyətcə ifadə olunmur və istifadəçi tərəfindən qavranılmır",
+    "İstiqamət rəng korluğu olan istifadəçilər üçün görünmür",
+    "İstiqamət yalnız böyük ölçülü obyektlərdə mənalı olur",
+    "İstiqamət həmişə formadan daha çox diqqət tələb edir",
+    "Bəzi formalarda və kiçik ölçülü obyektlərdə istiqamət qavrayışının tətbiqi çətin ola bilər"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 118,
+   "src": 118,
+   "question": "Mühazirədə parlaqlıq kontrastının hansı istifadəsi vurğulanır?",
+   "options": [
+    "Sensorun ölçmə tezliyini artırmaq",
+    "Tətbiqin icazələrini dəyişmək",
+    "Məlumatı avtomatik şifrələmək",
+    "Obyektin fiziki çəkisini göstərmək",
+    "Vacib elementlərə diqqət çəkmək"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 119,
+   "src": 119,
+   "question": "İnterfeysdə vəziyyəti yalnız qırmızı və yaşıl rəng fərqi ilə bildirmək hansı istifadəçi qrupu üçün problem yarada bilər?",
+   "options": [
+    "Yalnız sürətli internet istifadəçiləri üçün",
+    "Bu rəngləri ayırmaqda çətinlik çəkən istifadəçilər üçün",
+    "Yalnız böyük ekran istifadəçiləri üçün",
+    "Yalnız klaviatura istifadəçiləri üçün",
+    "Yalnız yüksək səs seçən istifadəçilər üçün"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 120,
+   "src": 120,
+   "question": "Ölçü xüsusiyyəti nəyi göstərmək üçün faydalı hesab olunur?",
+   "options": [
+    "Peşəkar sahələrdəki xüsusi mənaları göstərmək üçün",
+    "İstiqamət məlumatını göstərmək üçün",
+    "Məkan əlaqələrini göstərmək üçün",
+    "Obyektin yerdəyişmə imkanını göstərmək üçün",
+    "İnformasiya iyerarxiyalarını göstərmək üçün"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 121,
+   "src": 121,
+   "question": "Mühazirədə diqqəti çəkmək üçün təkcə forma fərqinə güvənməmək necə əsaslandırılır?",
+   "options": [
+    "Formalar yalnız böyük elementlərdə fərqlənir",
+    "Formalar ekranda həmişə eyni ölçüdə göstərilir",
+    "Formaları ayırmaq rəng və ya ölçü analizindən daha çox diqqət tələb edir",
+    "Formalar sifariş edilmiş və kəmiyyətcə ölçülə bilən bir xüsusiyyət sayılır",
+    "Formalar rəng korluğu olan istifadəçilər üçün görünmür"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 122,
+   "src": 122,
+   "question": "Mühazirədə vizual obyektin konturdan tanınması hansı xüsusiyyətlə əlaqələndirilir?",
+   "options": [
+    "Parlaqlıq ilə",
+    "Ölçü ilə",
+    "Forma ilə",
+    "Rəng ilə",
+    "Tekstura ilə"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 123,
+   "src": 123,
+   "question": "Mühazirədə vizual iyerarxiya hansı vasitələrlə idarə olunur?",
+   "options": [
+    "Yalnız şrift ölçüsü və sətirarası məsafəni dəyişməklə",
+    "Yalnız animasiya və keçid effektlərini tətbiq etməklə",
+    "Yalnız düymələrin, menyuların və siyahıların ekranda yerləşmə ardıcıllığını dəyişməklə",
+    "Rəng, forma, yerləşmə və miqyasla",
+    "Yalnız ekran sıxlığı və DP vahidini tənzimləməklə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 124,
+   "src": 124,
+   "question": "Vizual interfeys dizaynerinin diqqət mərkəzində nə dayanır?",
+   "options": [
+    "Yalnız şrift seçimi və ekran sıxlığının tənzimlənməsi",
+    "Yalnız markanın tonu, üslubu və kompozisiyası",
+    "Yalnız məlumatların və məzmunun vizuallaşdırılması",
+    "İnterfeysin görünüşü ilə proqramın məntiqi və davranışı arasındakı uyğunluq",
+    "Yalnız estetik dəyərlərin və dizaynerin özünü ifadə etmək istəyinin istifadəçiyə ötürülməsi prinsipidir"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 125,
+   "src": 125,
+   "question": "Mühazirədə rəssamın əsas məqsədi necə xarakterizə olunur?",
+   "options": [
+    "Rəssamın məqsədi markanın atributlarını interfeysə gətirməkdir",
+    "Rəssamın məqsədi proqramın davranışı barədə məlumat vermək üçün ən yaxşı təqdimatı tapmaqdır",
+    "Rəssamın məqsədi estetik dəyərlər yaradan bir obyekt yaratmaqdır",
+    "Rəssamın məqsədi vizual iyerarxiyanı rəng və miqyasla idarə etməkdir",
+    "Rəssamın məqsədi məlumatları düzgün şərhə kömək edən formada təqdim etməkdir"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 126,
+   "src": 126,
+   "question": "Tətbiq resurslarının koddan ayrılması nə üçün lazımdır?",
+   "options": [
+    "Tətbiqin digər tətbiqlərin resurslarına və sistem resurslarına birbaşa daxil olmasını təmin edir",
+    "Manifest sənədinin redaktə edilməsi ehtiyacını aradan qaldırır",
+    "Tətbiqin Dalvik virtual maşınından kənarda işləməsini təmin edir",
+    "Müxtəlif cihaz konfiqurasiyaları üçün alternativ resurslardan istifadə etməyə imkan verir",
+    "Tətbiqin .apk faylının həcmini iki dəfə azaltmağa imkan verir"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 127,
+   "src": 127,
+   "question": "Mühazirədə Android manifestinin hansı iki əsas elementi məcburi kimi göstərilir?",
+   "options": [
+    "Yalnız <manifest> və <activity> elementləri məcburidir",
+    "<manifest> və <application> elementləri",
+    "Bütün elementlər məcburidir və hər biri bir dəfə yazılır",
+    "<manifest>, <application> və <service> elementləri məcburidir",
+    "<manifest>, <activity> və <provider> elementləri məcburidir"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 128,
+   "src": 128,
+   "question": "Yalnız startService() ilə başladılmış xidməti dayandırmaq üçün hansı metodlar işlədilir?",
+   "options": [
+    "Xidmətin özü üçün onPause, başqa komponent üçün onStop metodu",
+    "Xidmətin özü üçün stopService, başqa komponent üçün stopSelf metodu",
+    "Hər iki halda yalnız onDestroy metodu",
+    "Hər iki halda yalnız unbindService metodu",
+    "Xidmətin özü stopSelf(), başqa komponent stopService() çağırır"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 129,
+   "src": 129,
+   "question": "Mühazirənin sadələşdirilmiş modelində Activity-nin hansı üç vəziyyəti müqayisə edilir?",
+   "options": [
+    "Boş (Idle), başlanğıc (Initialized) və hazır (Prepared)",
+    "Hazır (Prepared), işləyən (Started) və dayandırıldı (Stopped)",
+    "Aktiv (Running), fasilədə (Paused) və dayandırılmış (Stopped)",
+    "Ön plan (Foreground), arxa plan (Background) və qarışıq (Mixed)",
+    "Yaradılmış (Created), işləyən (Running) və məhv edilmiş (Destroyed)"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 130,
+   "src": 130,
+   "question": "Activity normal şəkildə yaradılıb görünən vəziyyətə keçərkən onCreate() metodunu hansı metod izləyir?",
+   "options": [
+    "onRestart()",
+    "onResume()",
+    "onPause()",
+    "onStart()",
+    "onDestroy()"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 131,
+   "src": 131,
+   "question": "Mühazirədə Activity-nin həyat dövrü üçün onRestart() daxil olmaqla neçə əsas geri çağırış metodu sadalanır?",
+   "options": [
+    "Üç metod",
+    "Dörd metod (yalnız)",
+    "On metod",
+    "Yeddi metod",
+    "Beş metod"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 132,
+   "src": 132,
+   "question": "Klassik Android API-sində fəaliyyəti başlatmaq üçün Intent obyekti hansı metoda verilə bilər?",
+   "options": [
+    "Context.sendBroadcast və ya Context.sendOrderedBroadcast metodlarından birinə",
+    "Context.startActivity() metoduna",
+    "Activity.onCreate və ya onStart metoduna",
+    "ContentResolver.query və ya insert metoduna",
+    "Context.startService və ya Context.bindService metoduna"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 133,
+   "src": 133,
+   "question": "Activity və Service başlatma, yaxud yayım göndərmə sorğusu hansı siniflə ifadə olunur?",
+   "options": [
+    "Context (kontekst) sinfi",
+    "Bundle sinfi",
+    "Cursor sinfi",
+    "Intent (niyyət) sinfi",
+    "View sinfi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 134,
+   "src": 134,
+   "question": "Content Provider komponentinin əsas rolu nədir?",
+   "options": [
+    "Yayım bildirişlərinin növbə ilə ötürülməsini",
+    "Tətbiqin arxa plan xidmətlərinin həyat dövrünü",
+    "Paylaşılan məlumat dəstini və ona nəzarətli girişi idarə etmək",
+    "Tətbiqin qrafik interfeysinin iyerarxiyasını və ekranda yerləşməsini",
+    "Tətbiqin resurs qovluqlarının konfiqurasiyasını"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 135,
+   "src": 135,
+   "question": "Xidmət (Service) komponenti hansı xüsusiyyətə malikdir?",
+   "options": [
+    "Tətbiqin strukturlaşdırılmış məlumatlarına girişi mərkəzləşdirilmiş idarə edir",
+    "Masaüstündə dinamik məlumatları göstərən kiçik proqramdır",
+    "Yalnız yayım bildirişlərinə cavab verir və dərhal sonlanır",
+    "Öz istifadəçi interfeysi olmadan arxa plan əməliyyatları üçün nəzərdə tutulur",
+    "Ön planda işləyir və qrafik istifadəçi interfeysini daşıyır"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 136,
+   "src": 136,
+   "question": "Fəaliyyət (Activity) nədir?",
+   "options": [
+    "Tətbiqin paylanmış məlumat dəstini idarə edən komponentdir",
+    "Komponentlər arasında mesaj ötürən məlumat strukturudur",
+    "Yayım bildirişlərinə cavab verən komponentdir",
+    "Arxa planda uzun müddət işləyən və istifadəçi interfeysi təmin etməyən komponentdir",
+    "Tətbiqin görünən hissəsidir və qrafik interfeysin göstərilməsindən məsuldur"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 137,
+   "src": 137,
+   "question": "Android tətbiqinin dörd əsas komponenti hansılardır?",
+   "options": [
+    "Fəaliyyətlər, vidjetlər, məzmun təminatçıları və manifest təsvir sənədləri",
+    "Fəaliyyətlər, xidmətlər, kitabxanalar, virtual maşın nümunələri",
+    "Fəaliyyətlər, xidmətlər, resurslar, niyyət obyektləri",
+    "Fəaliyyətlər, xidmətlər, məzmun təminatçıları, yayım mesaj qəbulediciləri",
+    "Xidmətlər, kitabxanalar, resurslar, yayım mesaj qəbulediciləri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 138,
+   "src": 138,
+   "question": "Tətbiq strukturlaşdırılmış məlumatlarını digər tətbiqlərə nəzarətli şəkildə təqdim etməlidir. Hansı komponent uyğundur?",
+   "options": [
+    "Yalnız Activity başlığı",
+    "Yalnız animasiya faylı",
+    "Yalnız rəng resursu",
+    "Content Provider",
+    "Yalnız Toast mesajı"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 139,
+   "src": 139,
+   "question": "Android-də «minimum imtiyaz prinsipi» nə deməkdir?",
+   "options": [
+    "Hər tətbiqə sistemin bütün komponentlərinə və digər tətbiqlərin verilənlərinə məhdudiyyətsiz giriş verilir",
+    "Hər tətbiq yalnız bir Linux prosesində digərləri ilə birgə işləyir",
+    "Hər tətbiq quraşdırılarkən bütün icazələri avtomatik alır",
+    "Tətbiqə işi üçün zəruri olan minimum icazələr verilir",
+    "Hər tətbiq eyni Dalvik virtual maşın nümunəsini bölüşür"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 140,
+   "src": 140,
+   "question": "Android-in standart tətbiq təcridi modelində tətbiqə nə təyin edilir?",
+   "options": [
+    "Dalvik virtual maşınının ümumi nümunəsini",
+    "Digər tətbiqlərin fayllarına və yaddaş sahəsinə tam giriş hüququ",
+    "Tətbiqə məlum olan ümumi istifadəçi ID",
+    "Bütün tətbiqlər üçün eyni olan sistem ID",
+    "Tətbiqə məxsus Linux istifadəçi identifikatoru (UID)"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 141,
+   "src": 141,
+   "question": "Vidjetlər (widget) nədir?",
+   "options": [
+    "Yalnız ekranda görünəndə işləyən böyük tətbiqlər",
+    "Əsas ekranda məlumat və idarəetmə elementləri göstərən kiçik tətbiq görünüşləri",
+    "Tətbiqlər arasında mesaj ötürən xüsusi məlumat strukturları",
+    "Arxa planda gizli işləyən sistem xidmətləri",
+    "Verilənlər bazasına girişi idarə edən komponentlər"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 142,
+   "src": 142,
+   "question": "Mühazirədəki qarışıq tətbiq növünün əsas xüsusiyyəti nədir?",
+   "options": [
+    "Masaüstündə dinamik məlumatları göstərmək",
+    "Tamamilə görünməz qalaraq yalnız sistem hadisələrini izləmək və onları jurnalda qeyd etmək",
+    "Yalnız bir dəfə konfiqurasiya edilib sonra dayandırılmaq",
+    "İstifadəçi ilə qarşılıqlı əlaqə və arxa plan işi birləşir",
+    "Yalnız ekranda görünən zaman funksiyalarını yerinə yetirmək"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 143,
+   "src": 143,
+   "question": "Mühazirənin tarixi təsnifatında arxa plan tətbiqinə hansı nümunələr verilir?",
+   "options": [
+    "Mətn mesajlaşma proqramları və söhbətlər",
+    "Multimedia pleyerləri və e-poçt müştəriləri",
+    "Oyunlar, mətn redaktorları və video pleyerlər",
+    "Batareya və hava proqnozu göstəriciləri",
+    "Zəng qoruyucu xidmətləri və SMS-ə cavab"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 144,
+   "src": 144,
+   "question": "Mühazirədə ön plan tətbiqlərinin əsas istifadə ssenarisi necə xarakterizə olunur?",
+   "options": [
+    "Masaüstündə qrafik obyekt kimi göstərilən kiçik proqramlardır",
+    "Çox vaxt arxa planda işləyir, lakin istifadəçi təcrübəsinə də imkan verir",
+    "Yalnız sistem hadisələrini izləyir və interfeys göstərmir",
+    "Quraşdırıldıqdan sonra istifadəçi təcrübəsini əhatə etmir, tamamilə gizli vəziyyətdə işləyir",
+    "İstifadəçinin ekrandakı interfeyslə birbaşa qarşılıqlı əlaqəsi əsasdır"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 145,
+   "src": 145,
+   "question": "Android SDK nədir?",
+   "options": [
+    "Yalnız mətn şriftidir",
+    "Yalnız istifadəçinin şəkillərini saxlayan qalereyadır",
+    "Yalnız telefonların satış siyahısıdır",
+    "Android tətbiqlərini hazırlamaq, yığmaq və sınaqdan keçirmək üçün alətlər dəstidir",
+    "Peyklərin orbit xəritəsidir"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 146,
+   "src": 146,
+   "question": "Mühazirədə təsvir olunan köhnə Genymotion quruluşu hansı virtualizasiya proqramını tələb edir?",
+   "options": [
+    "Intel HAXM virtualizasiyası tələb olunur",
+    "Eclipse və ADT tələb olunur",
+    "VirtualBox tələb olunur",
+    "Marmalade SDK tələb olunur",
+    "Yalnız Android SDK tələb olunur"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 147,
+   "src": 147,
+   "question": "ARM təlimatlarını x86/x64 kompüterində çevirməklə icra edən emulyasiyada əlavə yükün səbəbi nədir?",
+   "options": [
+    "Emulyatorlar GPS və akselerometr siqnallarını hesablayır",
+    "Emulyatorlar yalnız VirtualBox üzərində işləyə bilir",
+    "Fərqli prosessor təlimatlarının uyğunlaşdırılması",
+    "Emulyatorlar yalnız bir neçə media formatını dəstəkləyir və sensor hadisələrini heç vaxt təqlid etmir",
+    "Emulyatorlar Dalvik virtual maşınını istifadə etmir"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 148,
+   "src": 148,
+   "question": "Müxtəlif ekran ölçülü cihazlarda sınaq apararkən emulyator hansı üstünlüyü verir?",
+   "options": [
+    "Tətbiqin Google Play-də dərc edilməsini avtomatlaşdırır",
+    "Sistem resurslarına az tələbat göstərir, çox sürətli işə düşür və real cihazı tam əvəz edir",
+    "Tətbiqin real cihazdakı davranışını tam dəqiqliklə təkrarlayır",
+    "GPS sensoru və akselerometr kimi imkanları tam şəkildə əvəz edir",
+    "Çoxsaylı real cihaz almadan müxtəlif konfiqurasiyaları sınamaq"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 149,
+   "src": 149,
+   "question": "Android Debug Bridge (ADB) nə üçün istifadə olunur?",
+   "options": [
+    "OpenGL ES qrafik əmrlərinin analizi üçün",
+    "Tətbiqin istifadəçi interfeysinin optimallaşdırılması üçün",
+    "Android SDK komponentlərinin yüklənməsi və yenilənməsi üçün",
+    "Emulyator və ya real Android cihazı ilə əlaqə və sazlama aparmaq",
+    "Virtual Android cihazların (AVD) yaradılması, silinməsi və idarə edilməsi üçün"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 150,
+   "src": 150,
+   "question": "Android SDK Manager alətinin əsas funksiyası nədir?",
+   "options": [
+    "Real cihaza .apk faylının quraşdırılmasını həyata keçirir",
+    "Cihaz ekranının ələ keçirilməsini və dinamik yaddaş məlumatlarının toplanmasını təmin edir",
+    "OpenGL ES kodunun analizi üçün əmrləri ələ keçirir",
+    "SDK komponentlərini yükləmək və paketlərin vəziyyətini göstərmək",
+    "Virtual Android cihazlar yaratmaq üçün qrafik interfeys təqdim edir"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 151,
+   "src": 151,
+   "question": "Tətbiqi Android OS cihazlarına quraşdırmaq üçün hansı fayl yaradılır?",
+   "options": [
+    ".xml faylı (tətbiq manifesti)",
+    ".aab faylı (Android App Bundle)",
+    ".dex faylı (Dalvik icra faylı)",
+    ".jar faylı (Java arxivi)",
+    ".apk faylı (Android paketi)"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 152,
+   "src": 152,
+   "question": "Location Manager komponentinin əsas funksiyası nədir?",
+   "options": [
+    "Həyat dövrünün idarə olunmasını, fəaliyyət tarixçəsinin saxlanmasını və yaddaşın bölüşdürülməsini",
+    "Kod daşımayan mənbələrə giriş imkanının verilməsini",
+    "Bəzi tətbiqlərin məlumatlarının başqalarına açılmasını",
+    "Cihazın coğrafi mövqeyi barədə məlumat almağa imkan vermək",
+    "Tətbiqlərin status barda öz bildirişlərini göstərməsini"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 153,
+   "src": 153,
+   "question": "Mühazirədə Android-in native kitabxanaları əsasən hansı dillərlə əlaqələndirilir?",
+   "options": [
+    "JavaScript və HTML5",
+    "Swift və Objective-C",
+    "Python və C",
+    "C və C++",
+    "Java və Kotlin"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 154,
+   "src": 154,
+   "question": "DEX (Dalvik Executable) formatının Android-də əsas məqsədi nədir?",
+   "options": [
+    "Tətbiqləri Dalvik-dən yan keçməklə birbaşa Linux nüvəsində icra etmək",
+    "Maksimum qrafik performansı təmin etmək",
+    "Java mənbə kodunu şifrələmək",
+    "İcra olunan tətbiq kodunu yaddaşa qənaət edən formatda saxlamaq",
+    "Fayl formatları üçün universal dəstək vermək"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 155,
+   "src": 155,
+   "question": "Mühazirədə təsvir edilən tətbiqlərin ayrı icra mühitlərində işləməsinin məqsədi nədir?",
+   "options": [
+    "Tətbiqlərin fayl formatları üçün ümumi dəstək almasını",
+    "Tətbiqlərin birbaşa Linux nüvəsinə müraciət etməsini",
+    "Tətbiqlərin eyni yaddaş sahəsini bölüşməsini və daha sürətli icra olunmasını",
+    "Tətbiqlərin bir-birinin icrasına və yaddaşına müdaxiləsini məhdudlaşdırmaq",
+    "Tətbiqlərin eyni istifadəçi ID ilə işləməsini"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 156,
+   "src": 156,
+   "question": "Dalvik əsaslı köhnə Android arxitekturasında virtual maşının əsas vəzifəsi nədir?",
+   "options": [
+    "Tətbiqlərin vizual komponentlərini yaratmaq üçün görünüş dəstləri verir",
+    "Fayl formatları üçün dəstək verir və qrafik göstərməni həyata keçirir",
+    "Cihazın coğrafi mövqeyi barədə yenilənmiş məlumatları təmin edir",
+    "Donanım ilə proqram təminatı arasında aralıq səviyyə kimi xidmət edir",
+    "Tətbiqin DEX formatındakı kodunu icra etmək"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 157,
+   "src": 157,
+   "question": "Mühazirədə verilmiş köhnə Android arxitektura sxemində nüvənin hansı versiyası göstərilir?",
+   "options": [
+    "Linux 5.10",
+    "Linux 6.1",
+    "Linux 3.0",
+    "Linux 4.4",
+    "Linux 2.6"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 158,
+   "src": 158,
+   "question": "Android arxitekturasında əsas səviyyə (Linux Kernel) hansı rolu daşıyır?",
+   "options": [
+    "Tərtibatçılara sistem komponentlərinin API-lərinə giriş verən çərçivədir",
+    "Tətbiqlər üçün ən vacib əsas funksionallığı təmin edən kitabxana dəstidir",
+    "Aparat və proqram təminatı arasında əsas sistem qatıdır",
+    "Əvvəlcədən quraşdırılmış əsas tətbiqlər dəstidir",
+    "Java tətbiqlərinin icrası üçün virtual maşın mühitidir"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 159,
+   "src": 159,
+   "question": "Mühazirədəki tarixi Android desert adlarının sıralanmasında hansı prinsip vurğulanır?",
+   "options": [
+    "Adlar istehsalçı şirkətlərin adlarının ilk hərfləri ilə seçilir",
+    "Adlar buraxılış ilinin son rəqəminə uyğun olaraq seçilir",
+    "İlk hərflər versiya sırası ilə latın əlifbasını izləyir",
+    "Adların ilk hərfləri versiya nömrəsinin rəqəmlərinə və buraxılış tarixinə uyğun gəlir",
+    "Hər ad əvvəlki versiyanın adının qısaldılmış formasıdır"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 160,
+   "src": 160,
+   "question": "Android tətbiq çərçivəsi səviyyəsinin əsas rolu nədir?",
+   "options": [
+    "Yalnız cihaz korpusunu idarə etmək",
+    "Radio siqnalını analoq gücləndirmək",
+    "Yalnız batareyanı fiziki doldurmaq",
+    "Mənbə kodunu kağıza çap etmək",
+    "Sistem imkanlarına API-lər vasitəsilə çıxış vermək"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 161,
+   "src": 161,
+   "question": "Open Handset Alliance konsorsiumunun mühazirədə göstərilən əsas məqsədi nədir?",
+   "options": [
+    "Mobil cihazlar üçün açıq standartların hazırlanması",
+    "Yalnız masaüstü oyunların satışı",
+    "Yalnız peyk orbitlərinin hesablanması",
+    "Yalnız printer drayverlərinin hazırlanması",
+    "Mobil cihazlarda bütün şəbəkələrin bağlanması"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 162,
+   "src": 162,
+   "question": "Mühazirəyə görə Android Inc. hansı ildə Google tərəfindən alınıb?",
+   "options": [
+    "2003-cü ildə",
+    "2010-cu ildə",
+    "2008-ci ildə",
+    "2005-ci ildə",
+    "2007-ci ildə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 163,
+   "src": 163,
+   "question": "Mühazirədə veb səhifədə 3D qrafika ilə əlaqələndirilən texnologiya hansıdır?",
+   "options": [
+    "border-radius",
+    "<nav>",
+    "background-size",
+    "WebGL",
+    "<footer>"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 164,
+   "src": 164,
+   "question": "HTML5 formasında tarix və rəng seçiminin xüsusi giriş vasitələri ilə verilməsi hansı üstünlük yaradır?",
+   "options": [
+    "İstifadəçinin səhv məlumat daxil etməsini hər şəraitdə mümkünsüz edir",
+    "Serverdə bütün yoxlamaları avtomatik ləğv edir",
+    "Formanı verilənlər bazası serverinə çevirir",
+    "Məlumatı avtomatik şifrələyir",
+    "Girişin məlumat növünə uyğun təşkilini asanlaşdırır"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 165,
+   "src": 165,
+   "question": "Layihədə struktur, görünüş və interaktiv davranış ayrı təşkil edilir. Düzgün uyğunluq hansıdır?",
+   "options": [
+    "HTML — görünüş; CSS — şəbəkə marşrutu; JavaScript — yalnız şrift",
+    "HTML — sensor ölçümü; CSS — peyk koordinatı; JavaScript — radio tezliyi",
+    "HTML — davranış; CSS — verilənlər bazası; JavaScript — struktur",
+    "HTML — qrafik sürücü; CSS — prosessor; JavaScript — batareya",
+    "HTML — struktur; CSS — görünüş; JavaScript — davranış"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 166,
+   "src": 166,
+   "question": "Veb interfeysdə düyməyə toxunulduqda məzmun dinamik dəyişməlidir. Mühazirədə hansı dil interaktiv davranışla əlaqələndirilir?",
+   "options": [
+    "Yalnız manifest XML-i",
+    "Yalnız CSS",
+    "Yalnız HTML",
+    "JavaScript",
+    "Yalnız SQL"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 167,
+   "src": 167,
+   "question": "CSS-də fon şəklinin ölçüsünü dəyişmək üçün hansı xassə istifadə olunur?",
+   "options": [
+    "background-size",
+    "color",
+    "border-radius",
+    "font-weight",
+    "text-align"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 168,
+   "src": 168,
+   "question": "HTML5 səhifəsində əsas naviqasiya keçidlərini semantik qruplaşdırmaq üçün hansı element uyğundur?",
+   "options": [
+    "<title>",
+    "<meta>",
+    "<audio>",
+    "<canvas>",
+    "<nav>"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 169,
+   "src": 169,
+   "question": "Kiçik komanda məhdud vaxtla ilk mobil oyununu hazırlayır. Mühazirə niyə sadə 2D qrafikanı nəzərdən keçirməyi tövsiyə edir?",
+   "options": [
+    "2D qrafikanın hər halda sıfır yaddaş tələb etməsi",
+    "3D qrafikanın hər halda daha az vaxt alması",
+    "2D qrafikanın heç vaxt kod tələb etməməsi",
+    "3D qrafika hazırlamanın mürəkkəbliyini və vaxt tələbini artıra bilər",
+    "3D qrafikanın bütün oyun janrları üçün məcburi olması"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 170,
+   "src": 170,
+   "question": "Mühazirəyə görə Android Inc. şirkəti hansı ildə yaradılıb?",
+   "options": [
+    "1995-ci ildə",
+    "2005-ci ildə",
+    "2008-ci ildə",
+    "2003-cü ildə",
+    "2011-ci ildə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 171,
+   "src": 171,
+   "question": "Mobil radiorabitədə retranslyatorun əsas təyinatı nədir?",
+   "options": [
+    "Səsi mütləq mətnə çevirmək",
+    "Qəbul etdiyi siqnalı yenidən ötürməklə rabitənin əhatəsini genişləndirmək",
+    "Radioötürməni dayandırmaq",
+    "Yalnız peykin orbitini hesablamaq",
+    "Bütün abunəçiləri kabellə birləşdirmək"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 172,
+   "src": 172,
+   "question": "Mühazirədə səs siqnalının rəqəmsallaşdırılması üçün hansı üsul nümunə göstərilir?",
+   "options": [
+    "İmpuls-kod modulyasiyası (PCM)",
+    "Tezlik modulyasiyası (FM)",
+    "Amplitud modulyasiyası (AM)",
+    "Siqnalın analoq gücləndirilməsi",
+    "Analoq tezlik çevrilməsi"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 173,
+   "src": 173,
+   "question": "Mühazirədə peyk siqnalının zəifliyi və aşağı siqnal/küy nisbəti hansı amillərlə izah olunur?",
+   "options": [
+    "Yer stansiyalarının sayının azlığı və orbitin hündürlüyü",
+    "Ötürücü ilə qəbuledici arasındakı qısa məsafə və peykin çox yüksək gücü",
+    "Troposferdə dalğaların səpələnməsi və atmosfer küyləri",
+    "Rəqəmsal modulyasiyanın istifadə olunmaması və antena ölçüsü",
+    "Ötürücü ilə qəbuledici arasındakı böyük məsafə və peykin məhdud gücü"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 174,
+   "src": 174,
+   "question": "Geostasionar peykin əhatə zonasındakı sabit yerüstü antenanın onu izləməsi nə üçün sadələşir?",
+   "options": [
+    "Ötürücü ilə qəbuledici arasındakı məsafə digər orbitlərdən qısa olur",
+    "Peyk apogeydə olduqda daha geniş əhatə dairəsi təmin edir",
+    "Peyk yerüstü müşahidəçiyə görə təxminən sabit istiqamətdə görünür",
+    "Peykin gücü digər orbitlərə nəzərən daha əhəmiyyətli dərəcədə yüksək olur",
+    "Analoq siqnalların ötürülməsi üçün tam uyğun şərait yaranır"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 175,
+   "src": 175,
+   "question": "Geostasionar orbitin hündürlüyü təxminən nə qədərdir?",
+   "options": [
+    "Təxminən 36 min km",
+    "Təxminən 10 min km",
+    "Təxminən 20 min km",
+    "Təxminən 50 min km",
+    "Təxminən 1000 km"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 176,
+   "src": 176,
+   "question": "Mobil radiorabitədə abunəçi bağlantısı əsasən necə qurulur?",
+   "options": [
+    "Yalnız peyk retranslyatoru vasitəsilə həyata keçirilən rabitə metodu",
+    "Abunəçi xətlərində kabeldən istifadə edilməklə rabitənin radio kanalı ilə gücləndirildiyi ötürmə metodu",
+    "Mərkəzi keçid stansiyası olmadan yalnız təkrarlayıcılarla qurulan rabitə metodu",
+    "Kabelsiz, radio kanalı vasitəsilə",
+    "Yalnız geostasionar orbitdən istifadə edən rabitə metodu"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 177,
+   "src": 177,
+   "question": "Sensor sistemlərinin qarşılıqlı əlaqə təsiri hansı səviyyələrdə həyata keçirilir?",
+   "options": [
+    "Onurğa, periferik və talamik səviyyələrdə",
+    "Reseptor, subkortikal, assosiativ və limbik səviyyələrdə",
+    "Periferik, keçirici və mərkəzi səviyyələrdə",
+    "Onurğa, retikulyar, talamik və kortikal səviyyələrdə",
+    "Yalnız retikulyar və kortikal səviyyələrdə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 178,
+   "src": 178,
+   "question": "Daxili orqanların vəziyyəti barədə duyğu hansı sistemə aiddir?",
+   "options": [
+    "Görmə sisteminə",
+    "İnteroseptiv sistemə",
+    "Qoxu sisteminə",
+    "Eşitmə sisteminə",
+    "Dad sisteminə"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 179,
+   "src": 179,
+   "question": "Əzələ və oynaqların hərəkətini hiss etmək hansı anlayışla ifadə olunur?",
+   "options": [
+    "Qoxu duyğusu",
+    "Kinesteziya",
+    "Dad duyğusu",
+    "Eşitmə",
+    "Görmə"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 180,
+   "src": 180,
+   "question": "Mühazirədə dəri, əzələ-oynaq və visseral hisslər hansı duyğu sistemində birləşdirilir?",
+   "options": [
+    "İnteroseptiv və eksteroseptiv reseptorların qarışıq duyğu sistemini",
+    "Uzaq təsirli (distant) duyğu sistemini",
+    "Spesifik və qeyri-spesifik birgə duyğu sistemini",
+    "Vestibulyar və kinestetik birgə duyğu sistemini",
+    "Dəri-əzələ, yəni ümumi həssas (somatosensor) duyğu sistemini"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 181,
+   "src": 181,
+   "question": "Ənənəvi beş duyğu və onlara uyğun orqanlar hansı sırada düzgün verilib?",
+   "options": [
+    "Görmə, eşitmə, qoxu, dad, toxunma; göz, qulaq, dil, dəri, əzələ",
+    "Görmə, eşitmə, qoxu, dad, kinesteziya; göz, qulaq, burun, dil, əzələ",
+    "Görmə, eşitmə, qoxu, visseral, toxunma; göz, qulaq, burun, dil, dəri",
+    "Görmə, eşitmə, qoxu, dad, toxunma; göz, qulaq, burun, dil, dəri",
+    "Görmə, eşitmə, tarazlıq, dad, toxunma; göz, qulaq, burun, dil, dəri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 182,
+   "src": 182,
+   "question": "Cihaz Android 4.3 ilə işləyir, amma OpenGL ES 3.0 funksiyası əlçatan deyil. Mühazirəyə görə mümkün səbəb nədir?",
+   "options": [
+    "Android 4.3-ün yalnız mətn təsvir edə bilməsi",
+    "Android versiyasının aparat dəstəyini avtomatik yaratması",
+    "OpenGL ES 3.0 üçün hər cihazda eyni sürücünün olması",
+    "Cihazın qrafik aparat və sürücü dəstəyinin yetərli olmaması",
+    "API səviyyəsi 18-in qrafik funksiyaları tam qadağan etməsi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 183,
+   "src": 183,
+   "question": "ValueAnimator dəyərləri hesablayır, lakin ekrandakı obyekt dəyişmir. Hansı addım çatışmaya bilər?",
+   "options": [
+    "Dinləyicini qeydiyyatdan çıxarıb eyni icranı gözləmək",
+    "Animasiya dəyərləri əvəzinə yalnız paket adını dəyişmək",
+    "Hədəf obyektin xassəsinə heç bir dəyər ötürməmək",
+    "Hesablanan dəyərlərin dinləyicidə obyektin xassəsinə tətbiqi",
+    "Animasiyanın müddətini yalnız manifestdə yazmaq"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 184,
+   "src": 184,
+   "question": "Content Provider URI-sində sonda konkret qeyd identifikatorunun verilməməsi mühazirədə nə ilə əlaqələndirilir?",
+   "options": [
+    "Provayderin mütləq silinməsi ilə",
+    "Cihazın sönməsi ilə",
+    "Yalnız kamera açılması ilə",
+    "Göstərilən məlumat növünün bütün qeydlərinə müraciətlə",
+    "Tətbiqin imzasının dəyişməsi ilə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 185,
+   "src": 185,
+   "question": "T cədvəlində yalnız _id = 5 olan sətrin adını dəyişmək lazımdır. Hansı sorğu uyğundur?",
+   "options": [
+    "SELECT * FROM T WHERE _id = 5",
+    "INSERT INTO T(ad) VALUES ('A')",
+    "UPDATE T SET ad = 'A'",
+    "DELETE FROM T WHERE _id = 5",
+    "UPDATE T SET ad = 'A' WHERE _id = 5"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 186,
+   "src": 186,
+   "question": "UPDATE T SET ad = 'A'; sorğusunda WHERE şərti yoxdur. Sorğu hansı sətirlərə təsir edir?",
+   "options": [
+    "Yalnız son sətrə",
+    "Yalnız boş olmayan adlara",
+    "Yalnız ilk sətrə",
+    "Heç bir sətrə",
+    "T cədvəlindəki bütün sətirlərə"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 187,
+   "src": 187,
+   "question": "İşıq sensoru və giroskopla ölçülən kəmiyyətlər dərsdə hansı iki sensor qrupuna aiddir?",
+   "options": [
+    "Yalnız mövqe sensorlarına",
+    "Yalnız şəbəkə bildirişlərinə",
+    "Yalnız audio qeydinə",
+    "Ətraf mühit və hərəkət sensorlarına",
+    "Yalnız toxunma hadisələrinə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 188,
+   "src": 188,
+   "question": "Tətbiq əvvəlcə cihazda hansı sensorların olduğunu bilməlidir. Mühazirədə bu siyahıya çıxışı hansı sinif təmin edir?",
+   "options": [
+    "SQLiteOpenHelper",
+    "MediaPlayer",
+    "AnimatorSet",
+    "ContentValues",
+    "SensorManager"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 189,
+   "src": 189,
+   "question": "Foto çəkmək üçün cihazdakı mövcud kamera tətbiqinə müraciət ediləcək. Hansı Intent əməliyyatı uyğundur?",
+   "options": [
+    "MotionEvent.ACTION_UP",
+    "MotionEvent.ACTION_DOWN",
+    "MediaStore.ACTION_VIDEO_CAPTURE",
+    "MotionEvent.ACTION_MOVE",
+    "MediaStore.ACTION_IMAGE_CAPTURE"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 190,
+   "src": 190,
+   "question": "Tətbiq MediaPlayer ilə işi bitirib və obyektdən daha istifadə etməyəcək. Resursları azad edən metod hansıdır?",
+   "options": [
+    "setDataSource()",
+    "seekTo()",
+    "start()",
+    "release()",
+    "pause()"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 191,
+   "src": 191,
+   "question": "MediaPlayer obyekti stop() ilə dayandırılıb. Yenidən səsləndirməyə keçmək üçün hansı addım lazımdır?",
+   "options": [
+    "Hazırlamadan dərhal start() çağırmaq",
+    "Yalnız seekTo() çağırmaq",
+    "prepare() və ya prepareAsync() tamamlandıqdan sonra start() çağırmaq",
+    "Əvvəl release(), sonra eyni obyektlə start() çağırmaq",
+    "Yalnız ekranı döndərmək"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 192,
+   "src": 192,
+   "question": "Toxunma ardıcıllığında barmaq ekrandan qaldırılır. Son barmaq üçün hansı MotionEvent əməliyyatı gözlənir?",
+   "options": [
+    "ACTION_DOWN",
+    "ACTION_POINTER_DOWN",
+    "ACTION_CANCEL",
+    "ACTION_UP",
+    "ACTION_MOVE"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 193,
+   "src": 193,
+   "question": "İstifadəçiyə vacib, amma dərhal cavab tələb etməyən məlumat gəlir. Modal dialoq əvəzinə bildiriş seçmək niyə uyğundur?",
+   "options": [
+    "Bildiriş istifadəçidən həmişə dərhal cavab tələb edir",
+    "Bildiriş hər dəfə yeni Activity yaradır",
+    "Bildiriş ekranı məcburi olaraq tam tutur",
+    "İstifadəçi məlumatı münasib vaxtda açıb oxuya bilər",
+    "Bildiriş yalnız aktiv Activity daxilində görünə bilər"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 194,
+   "src": 194,
+   "question": "Keçirici hissənin qeyri-spesifik yolu nə ilə təmsil olunur?",
+   "options": [
+    "Hər analizator üçün fərdi olan xüsusi yol və tezlik kodu ilə",
+    "Beyin qabığının afferent liflərinin gəldiyi birinci duyğu-hiss sahəsi ilə, yalnız qabıq səviyyəsində",
+    "Bütün analizatorlar üçün ümumi olan retikulyar formasiyanın nüvə sistemləri ilə",
+    "Reseptorları beyin qabığı ilə birləşdirən subkortikal nüvələrlə",
+    "Gözün retinasında yerləşən çubuqlar və konuslarla"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 195,
+   "src": 195,
+   "question": "Analizatorun (sensor sisteminin) keçirici hissəsi nə ilə təmsil olunur?",
+   "options": [
+    "Reseptorlar və reseptor öncəsi əlaqələr toplusu ilə",
+    "Retikulyar formasiyanın nüvə sistemləri ilə",
+    "Beyin qabığının duyğu-hiss sahəsi ilə",
+    "Hissi sinirlər və bir sıra qabıqaltı nüvələrlə",
+    "Optik sistem və retinanın reseptorları ilə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 196,
+   "src": 196,
+   "question": "Görmə sensor sisteminin periferik hissəsi nədir?",
+   "options": [
+    "Dəridir",
+    "Dildir",
+    "Qulaqdır",
+    "Burundur",
+    "Gözdür"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 197,
+   "src": 197,
+   "question": "Mühazirədə analizatorla sensor sistemi arasındakı fərq hansı hissə ilə əlaqələndirilir?",
+   "options": [
+    "Periferik hissə ilə; qalan hissələr baxımından sinonim sayılır",
+    "Heç bir bölüm ilə, bu anlayışlar tam olaraq eynidir",
+    "Keçirici bölüm ilə; qalan bölümlərə münasibətdə onlar tam sinonimdir",
+    "Mərkəzi bölüm ilə, qalan bölümlərə münasibətdə onlar sinonimdir",
+    "Retikulyar bölüm ilə, qalan bölümlər tamamilə fərqlidir"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 198,
+   "src": 198,
+   "question": "Mühazirədə bioloji analizatorun hansı üç əsas hissəsi göstərilir?",
+   "options": [
+    "Periferik, aralıq və kortikal hissələr",
+    "Reseptor, sinir və əzələ hissələri",
+    "Periferik, keçirici və mərkəzi hissələr",
+    "Spesifik, qeyri-spesifik və aralıq hissələr",
+    "Keçirici, retikulyar və talamik hissələr"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 199,
+   "src": 199,
+   "question": "Bioloji analizatorun periferik hissəsinin əsas funksiyası hansıdır?",
+   "options": [
+    "Peyk siqnalını gücləndirmək",
+    "Tətbiqin yaddaşını idarə etmək",
+    "Verilənlər bazasını yeniləmək",
+    "Yalnız hərəkət əmri göndərmək",
+    "Qıcıqları qəbul etmək"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 200,
+   "src": 200,
+   "question": "Mühazirədəki bioloji yanaşmaya görə sensor sistemləri nə edir?",
+   "options": [
+    "Xarici mühitdən gələn stimulları yalnız kəmiyyətcə qeyd edən ötürücü sistemlər",
+    "Yalnız görmə və eşitmə kanallarından məlumat toplayan ikili sistemlər",
+    "Mövcud stimulları keyfiyyət və kəmiyyət baxımından təhlil edir",
+    "Daxili orqanların fəaliyyətini şərti reflekslər vasitəsilə idarə edən, stimulları təhlil etməyən sistemlər",
+    "Beyin qabığında yaranan siqnalları periferiyaya qaytaran əks sistemlər"
+   ],
+   "correct": 2
+  }
+ ]
+}

@@ -172,3 +172,45 @@ test('both datasets (questions.json and r25.json) have exact expected counts and
     assert.ok(q.correct >= 0 && q.correct < q.options.length, `r25 q ${q.id} correct option out of bounds`);
   }
 });
+
+test('mobil.json dataset has exact 200 questions, ids 1..200 and valid options', async () => {
+  const mobilData = await import('../data/mobil.json', { with: { type: 'json' } });
+  assert.equal(mobilData.default.total, 200);
+  assert.equal(mobilData.default.questions.length, 200);
+
+  for (let i = 0; i < 200; i++) {
+    const q = mobilData.default.questions[i];
+    assert.equal(q.id, i + 1, `Question at index ${i} must have id ${i + 1}`);
+    assert.equal(q.src, i + 1, `Question at index ${i} must have src ${i + 1}`);
+    assert.ok(q.options.length >= 2, `Question ${q.id} must have at least 2 options`);
+    assert.ok(q.correct >= 0 && q.correct < q.options.length, `Question ${q.id} correct index out of bounds`);
+  }
+});
+
+test('prepareQuizQuestions works with range parameter for mobil set', async () => {
+  const mobilData = await import('../data/mobil.json', { with: { type: 'json' } });
+  const questions = mobilData.default.questions;
+
+  // Full range 1..200 with 'all'
+  const all200 = prepareQuizQuestions(questions, [], [], 'all', Math.random, { from: 1, to: 200 });
+  assert.equal(all200.length, 200);
+
+  // Partial range 1..100 with 'all'
+  const first100 = prepareQuizQuestions(questions, [], [], 'all', Math.random, { from: 1, to: 100 });
+  assert.equal(first100.length, 100);
+  assert.ok(first100.every((q) => q.originalId >= 1 && q.originalId <= 100));
+
+  // Partial range 51..120 with 20 questions limit
+  const sample20 = prepareQuizQuestions(questions, [], [], 20, Math.random, { from: 51, to: 120 });
+  assert.equal(sample20.length, 20);
+  assert.ok(sample20.every((q) => q.originalId >= 51 && q.originalId <= 120));
+
+  // Verify answer keys are strictly preserved
+  for (const q of sample20) {
+    const raw = questions.find((rq: { id: number }) => rq.id === q.originalId)!;
+    const expectedCorrectText = raw.options[raw.correct];
+    const correctOpt = q.options.find((o) => o.isCorrect);
+    assert.ok(correctOpt, `Quiz question ${q.id} must have a marked correct option`);
+    assert.equal(correctOpt?.text, expectedCorrectText);
+  }
+});
