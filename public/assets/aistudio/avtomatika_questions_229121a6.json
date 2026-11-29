@@ -1,0 +1,1824 @@
+{
+ "name": "Avtomatika, məntiq və oyunlar – Ara imtahan 1 (00153)",
+ "total": 140,
+ "questions": [
+  {
+   "id": 1,
+   "src": 1,
+   "question": "Avtomatik İdarəetmə Sistemi (AİS) nə üçün yaradılır?",
+   "options": [
+    "Texniki qurğuların təmiri üçün",
+    "Məlumatları göndərmək üçün",
+    "Avadanlıq və qurğuların kalibrasiyası üçün",
+    "Qeyd edilənlərdən heç biri",
+    "Texniki qurğuların vəziyyətini qeydə almaq və müşahidə etmək"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 2,
+   "src": 2,
+   "question": "Avtomatik İdarəetmə Sistemləri barədə verilənlərdən hansı doğrudur?",
+   "options": [
+    "Avtomatik idarəetmə sistemlərində idarəolunan obyektin parametrləri kənardan verilir",
+    "Avtomatik idarəetmə sistemləri və Avtomatik tənzimləmə sistemləri arasında heç bir fərq yoxdur",
+    "Avtomatik idarəetmə sistemlərində idarəolunan obyektin parametrləri sistemin daxilində formalaşır",
+    "Avtomatik idarəetmə sistemində obyektin parametrləri dəyişdirilə bilmir",
+    "Qeyd edilənlərdən heç biri"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 3,
+   "src": 3,
+   "question": "Avtomatik tənzimləmə sistemləri barədə verilənlərdən hansı doğrudur?",
+   "options": [
+    "Avtomatik tənzimləmə sistemində obyektin parametrləri dəyişdirilə bilmir",
+    "Avtomatik tənzimləmə sistemlərində tənzimlənən obyektin parametrləri sistemin daxilində olur",
+    "Avtomatik tənzimləmə sistemləri ilə avtomatik idarəetmə sistemləri arasında heç bir fərq yoxdur",
+    "Avtomatik tənzimləmə sistemlərində tənzimlənən obyektin parametrləri kənardan verilir",
+    "Qeyd edilənlərdən heç biri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 4,
+   "src": 4,
+   "question": "İstehsalatda sabit temperaturu saxlamaq üçün hansı alqoritmdən istifadə olunur?",
+   "options": [
+    "Qeyd edilənlərdən heç biri",
+    "PD (Proportional, Derivative)",
+    "PID (Proportional, Integral, Derivative)",
+    "PI (Proportional, Integral)",
+    "PLC (Programable Logic Controller)"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 5,
+   "src": 5,
+   "question": "İstehsalat proseslərinin monitorinqi və nəzarəti üçün sənayedə hansı texnologiyadan istifadə edilir?",
+   "options": [
+    "Düymələr",
+    "Məhdudlaşdırıcı açarlar",
+    "HMI və ya SCADA",
+    "Sensorlar",
+    "PLC"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 6,
+   "src": 6,
+   "question": "Qismən avtomatlaşdırma dedikdə nə nəzərdə tutulur?",
+   "options": [
+    "İşçi əməyinin çox, intensiv maşınların az olduğu sistemlər",
+    "Qeyd edilənlərdən heç biri",
+    "İşçilər və maşınların hər ikisinin çox olduğu sistemlər",
+    "İşçi əməyinin az, intensiv maşınların çox olduğu sistemlər",
+    "Əsas və köməkçi proseslərinin avtomatlaşdırııldığı sistemlər"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 7,
+   "src": 7,
+   "question": "Aktuatorlar, müasir avtomatik proseslərin idarəolunmasında nə məqsədlə istifadə olunur?",
+   "options": [
+    "Prosesləri izləmək və monitorinq etmək",
+    "Məlumatları toplamaq üçün",
+    "Prosesləri proqramlaşdırmaq üçün",
+    "İdarəetmə əmrlərini icra etmək",
+    "Obyektləri təyin etmək üçün"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 8,
+   "src": 8,
+   "question": "Avtomatik tənzimləmə sistemi ilə avtomatik idarəetmə sisteminin əsas fərqi nədir?",
+   "options": [
+    "Tənzimləmə sistemlərində obyektin parametrləri öz daxilində formalaşır, idarəetmə sistemində isə parametrlər xaricdən verilir",
+    "Tənzimləmə sistemidə obyektin parametrləri dəyişdirilə bilmir, idarəetmə sistemində isə dəyişdirilməsi mümkündür",
+    "Qeyd edilənlərdən heç biri",
+    "Tənzimləmə sistemlərində tənzimləmə obyektinin parametrləri kənardan verilir, idarəetmə sistemində isə sistemin öz daxilində formalaşır",
+    "Eynidir, heç bir fərqi yoxdur"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 9,
+   "src": 9,
+   "question": "İstehsalat proseslərinin avtomatlaşdırılmasının üstün cəhətlərindən biri yalnış verilmişdir",
+   "options": [
+    "İstehsalat prosesinin izlənilməsi",
+    "Məhsuldarlığın artırılması",
+    "İşçi sayının çoxalması",
+    "Zay və itki miqdarının minimuma endirilməsi",
+    "Keyfiyyətin artırılması"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 10,
+   "src": 10,
+   "question": "DCS nədir?",
+   "options": [
+    "SCADA sistemidir",
+    "Proqramlaşdırılmış məntiqi kontrollerdir",
+    "İnsan Maşın İnterfeysidir",
+    "Paylanmış idarəetmə sistemidir",
+    "Sənaye kompüteridir"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 11,
+   "src": 11,
+   "question": "İdarəetmə (kontrol) sistemləri əsas hansı məqsədlə istifadə olunur?",
+   "options": [
+    "Keyfiyyətin artırılması",
+    "Qeyd edilənlərdən heç biri",
+    "Sərf olunan enerjinin azaltılması",
+    "Proses parametrlərinin nəzarətdə saxlanılması",
+    "İnsan resurslarının idarə olunması"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 12,
+   "src": 12,
+   "question": "Modbus, Profibus kimi kommunikasiya protokolları hansı səviyyənin əsasını təşkil edir?",
+   "options": [
+    "Yüksək idarəetmə səviyyəsi (ERP)",
+    "Planlama Səviyyəsi",
+    "Fiziki Səviyyə",
+    "Nəzarət Səviyyəsi",
+    "İdarəetmə səviyyəsi"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 13,
+   "src": 13,
+   "question": "Aşağıdakılardan hansı sənaye avtomatlaşdırılması piramidasının ən yuxarı səviyyəsində yerləşir?",
+   "options": [
+    "SCADA",
+    "Sənaye kompüteri",
+    "Sensorlar",
+    "ERP",
+    "PLC"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 14,
+   "src": 14,
+   "question": "Nəzarət ölçü cihazları avtomatlaşdırılmış sistemin piramidasının hansı səviyyəsində yerləşir?",
+   "options": [
+    "Ən yuxarı səviyyə",
+    "İkinci səviyyə",
+    "Üçüncü səviyyə",
+    "Orta Səviyyə",
+    "Ən aşağı səviyyə"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 15,
+   "src": 15,
+   "question": "Kontrollerlər, müasir avtomatik proseslərin idarəolunmasında nə məqsədlə istifadə olunur?",
+   "options": [
+    "Qeyd edilənlərdən heç biri",
+    "İnsanla maşın arasında interfeys yaratmaq üçün",
+    "Obyektləri təyin etmək üçün",
+    "Proqramlaşdırma və qərar qəbuletmə üçün",
+    "Məlumatları toplamaq üçün"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 16,
+   "src": 16,
+   "question": "Aşağıdakılardan hansı avtomatlaşdırma sistemində piramidanın 3 cü səviyyəsində yerləşir?",
+   "options": [
+    "Nəzarət ölçü cihazları",
+    "Sensorlar, məhdudlaşdırıcı açarlar",
+    "Proqramlaşdırılmış məntiqi kontrollerlər",
+    "Elektrik mühərrikləri",
+    "SCADA nəzarət sistemləri"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 17,
+   "src": 17,
+   "question": "İstehsal proseslərinin insan iştirakı olmadan idarə etmək üçün üsullar və texniki vasitələri araşdıran elm sahəsi necə adlanır?",
+   "options": [
+    "Elektronika",
+    "Avtomatika",
+    "İnformatika",
+    "Mexanika",
+    "Mexatronika"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 18,
+   "src": 18,
+   "question": "Aşağıdakılardan hansı avtomatlaşdırma sistemində piramidanın ikinci səviyyəsində yerləşir?",
+   "options": [
+    "Nəzarət ölçü cihazları",
+    "Sensorlar, məhdudlaşdırıcı açarlar",
+    "SCADA sistemləri",
+    "Proqramlaşdırılmış məntiqi kontrollerlər",
+    "Elektrik motorları"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 19,
+   "src": 19,
+   "question": "Aşağıdakılardan hansı avtomatlaşdırma sistemində piramidanın ən aşağı səviyyəsində yerləşir?",
+   "options": [
+    "Proqramlaşdırılmış məntiqi kontrollerlər",
+    "SCADA sistemləri",
+    "Sənaye komputerləri",
+    "Nəzarət ölçü cihazları",
+    "İnsan Maşın İnterfeysi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 20,
+   "src": 20,
+   "question": "Robotlar əsasən hansı sahələrdə tətbiq olunur?",
+   "options": [
+    "Mədəniyyət, musiqi, ictimai sahələr",
+    "Meşə sənayesi, Kənd təsərrüfatı və Turizm",
+    "Məişət, incəsənət, Elm",
+    "Sənaye, tibb, kənd təsərrüfatı",
+    "Turizm, restoranlar, idman"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 21,
+   "src": 21,
+   "question": "Avtomatik sistemlərin əsas üstünlükləri hansılardır?",
+   "options": [
+    "Qeyd edilənlərdən heç biri",
+    "ucuz başa gəlməsi",
+    "Yüksək sürət, dəqiqlik, təhlükəsizlik",
+    "İnsan resurslarını idarə edə bilməsi",
+    "Rəqəmsal keyfiyyət, analiz apara bilmə qabiliyyəti"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 22,
+   "src": 22,
+   "question": "Tam avtomatlaşdırma dedikdə nə nəzərdə tutulur?",
+   "options": [
+    "İşi əməyinin çox, maşınların az olduğu sistemlər",
+    "İntensiv maşınların, robotların kütləvi iştirak etdiyi sistem",
+    "Əsas və köməkçi proseslərinin avtomatlaşdırıldığı, idarəetmə sisteminin özünün isə avtomatlaşdırılmadığı sistem",
+    "Qeyd edilənlərdən heç biri",
+    "İnsan və maşının bərabər işlədiyi sistemlər"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 23,
+   "src": 23,
+   "question": "Avtomatlaşdırma texnologiyası əsas hansı sahələrdə tətbiq olunur?",
+   "options": [
+    "Təsərrüfat, məişət və ictimai sahələrdə",
+    "Sənaye, energetika, neft - kimya",
+    "Elm və mədəniyyət sahələri, meşə sənayesi",
+    "Məişət, turizm və Mədəniyyət sənayesində",
+    "Elmi - texniki, ictimai, sosial sahələr"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 24,
+   "src": 24,
+   "question": "Müasir avtomatik prosesləri həyata keçirmək və idarəetmək üçün hansı komponentlər lazımdır?",
+   "options": [
+    "Sürücülər, motorlar, texniki şaqullar",
+    "Sensorlar, aktuatorlar, kontrollerlər",
+    "Kommutatorlar, relelər, transmissiya valları",
+    "Qeyd edilənlərdən heç biri",
+    "Mühərriklər, nəzarət panelləri, maşınlar"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 25,
+   "src": 25,
+   "question": "Sistemin vəziyyətini aşkar etmək və onu elektirk siqnalına çevirmək üçün hansı komponentlər istifadə olunur?",
+   "options": [
+    "Aktuatorlar",
+    "Sensorlar",
+    "Düymələr",
+    "Kontrollerlər",
+    "Selenoid valflar"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 26,
+   "src": 26,
+   "question": "Hansı avtomatlaşdırma növündə əsas və köməkçi avadanlıqlarla yanaşı idarəetmə sisteminin özü də avtomatlaşdırılır?",
+   "options": [
+    "Yarı avtomatlaşdırma",
+    "Tam avtomatlaşdırma",
+    "Qismən avtomatlaşdırma",
+    "Avtomatlaşdırılmamış",
+    "Qismən və yarı avtomatlaşdırma"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 27,
+   "src": 27,
+   "question": "Avtomatlaşdırmanın hansı növündə insan əməyinə az ehtiyac duyulur, intensiv maşınların istifadəsi çox olur?",
+   "options": [
+    "Qismən avtomatlaşdırılmış sistem",
+    "Yarı avtomatlaşdırılmış sistem",
+    "Tam Avtomatlaşdırılmış sistem",
+    "Qeyd edilənlərdən heç biri",
+    "Avtomatlaşdırılmamış sistem"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 28,
+   "src": 28,
+   "question": "Sənayedə avtomatlaşdırma texnologiyası tarixini haradan götürür?",
+   "options": [
+    "1820-ci ildə Danimarkalı fizik Oersted elektromaqniti kəşf etməsindən",
+    "1769 - cu ildə Ceyms Vattın buxar mühərrikindən",
+    "1913-cü ildə Henri Ford məşhur Model T üçün ilk montaj xəttindən",
+    "1837-ci ildə Cozef Henrinin rele (relay) adlı elektromaqnit açarından",
+    "1834-cü ildə Tomas Davenportun sabit cərəyan mühərrikindən"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 29,
+   "src": 29,
+   "question": "Avtomatlaşdırmanın əsas məqsədi nədir?",
+   "options": [
+    "Prosesdəki işçilərin sayını artırmaq",
+    "Əmək məsuldarlığını artırmaq",
+    "İstehsalatı yavaşlatmaq",
+    "Maya dəyərinin artırılması",
+    "İstehsalat avadanlıqlarını sınaqdan keçirmək"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 30,
+   "src": 30,
+   "question": "Aşağıdakılardan hansı kütləvi istehsalın əsasını qoydu?",
+   "options": [
+    "Elektrik mühərriklərinin istifadəsi",
+    "T Montaj xətti",
+    "Buxar turbini",
+    "Elektromaqnit açarı",
+    "Dinamonun kəşfi"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 31,
+   "src": 31,
+   "question": "İlk buxar maşınları hansı məqsədlər üçün istifadə edilirdi?",
+   "options": [
+    "Təhlükəsizlik məqsədləri üçün",
+    "Suyu boşaltmaq üçün",
+    "Yük daşımaq üçün",
+    "Qeyd edilənlərdən heç biri",
+    "Hava təminatı üçün"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 32,
+   "src": 32,
+   "question": "Bu növ avtomatlaşdırma sistemi texniki, iqtisadi cəhətdən az əlverişlidir və burada ayrı – ayrı aqreqatlar və sahələr arasında kifayət qədər qarşılıqlı əlaqə yoxdur",
+   "options": [
+    "Yarı Avtomatlaşdırılmış sistem",
+    "Qismən (az) Avtomatlaşdırılmış sistem",
+    "Avtomatlaşdırılmamış sistem",
+    "Qeyd edilənlərdən heç biri",
+    "Tam Avtomatlaşdırılmış sistem"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 33,
+   "src": 33,
+   "question": "Avtomatika sözünün yunan dilindən mənasını hansı cavab daha yaxşı ifadə edir?",
+   "options": [
+    "Öz - özünə hərəkət etməyən",
+    "Özü təsir edən",
+    "İnsan iştirakı ilə idarə olunan",
+    "İnsan iştirakı olmadan idarəolunan",
+    "Özü başa düşən"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 34,
+   "src": 34,
+   "question": "Ultrasəs sensorlarının üstün cəhətlərindən biri yalnış göstərilmişdir?",
+   "options": [
+    "İstilik, rütübət və hava axını kimi amillərə dayanıqlıdır",
+    "Əksolunmaya qarşı həssaslıq",
+    "Bir çox materialları toxunmadan təyin edə bilir",
+    "Sənaye mühitinə qarşı dayanıqlı",
+    "rəngə, şəffaflığa qarşı həssaslıq"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 35,
+   "src": 35,
+   "question": "Aşağıdakı cihazlardan hansılar digital çıxış siqnalı verir?",
+   "options": [
+    "Sərf ölçən cihaz",
+    "Təzyiq transmitteri",
+    "Termocüt",
+    "Məhdudlaşdırcı açarlar",
+    "Səviyyə ölçən cihaz"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 36,
+   "src": 36,
+   "question": "Termocütün temperaturu artdıqca çıxışdakı gərginlik necə dəyişir?",
+   "options": [
+    "Əvvəlcə azalır, sonra artır",
+    "Sabit qalır",
+    "Əvvəlcə artır, sonra azalır",
+    "Azalır",
+    "Artır"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 37,
+   "src": 37,
+   "question": "Göstərilənlərdən biri işıq sensoru deyildir",
+   "options": [
+    "Foto diod",
+    "LED",
+    "LDR",
+    "Termorezistor",
+    "Foto tranzistor"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 38,
+   "src": 38,
+   "question": "Çıxış siqnalına görə sensorların hansı növləri vardır?",
+   "options": [
+    "Aktiv və Passiv",
+    "Qeyd edilənlərdən heç biri",
+    "Digital, Aktiv",
+    "Analoq və rəqəmsal",
+    "İnduktiv və Kapasitiv"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 39,
+   "src": 39,
+   "question": "Maqnetik sensorun növlərindən biri doğru göstərilməmişdir?",
+   "options": [
+    "Kontakt rele",
+    "İnduktiv sensor",
+    "Tutum sensor",
+    "Cavabların hamısı doğrudur",
+    "Kapasitiv sensor"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 40,
+   "src": 40,
+   "question": "İnduktiv sensorların əsas tətbiq sahələrindən biri yalnış göstərilmişdir?",
+   "options": [
+    "Qida və içki sənayesi",
+    "Konveyer xəttləri",
+    "Montaj dəzgahları",
+    "Kənd təsərrüfatı",
+    "Robot texnologiyaları"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 41,
+   "src": 41,
+   "question": "Fotoelektrik sensorların köməyi ilə aşağıdakılardan hansı aşkar edilə bilmir?",
+   "options": [
+    "İşıq",
+    "Su",
+    "Şəffaf materiallar",
+    "Rəng",
+    "Yüksək temperaturda işləyən hərəkətli cisim"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 42,
+   "src": 42,
+   "question": "Fotoelektrik sensorların əsas tətbiq sahələrindən biri yalnış göstərilmişdir?",
+   "options": [
+    "Qablaşdırma",
+    "Konveyer xəttləri",
+    "Kiçik dəzgahlar",
+    "Məişət avadanlıqları",
+    "Giriş nəzarət sistemləri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 43,
+   "src": 43,
+   "question": "Metal və ya metal olmayan cisimlərin heç bir fiziki təmas olmadan aşkarlanmasına imkan verən sensorlar hansıdır?",
+   "options": [
+    "Qeyd edilənlərdən heç biri",
+    "İnduktiv sensorlar",
+    "Termocütlər",
+    "Kapasitiv sensorlar",
+    "Məhdudlaşdırıcı açarlar"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 44,
+   "src": 44,
+   "question": "Aşağıdakılardan hansıları passiv sensorlara nümunə göstərmək olar?",
+   "options": [
+    "Termocütlər, səviyyə sensorları",
+    "Qeyd edilənlərdən heç biri",
+    "Radar sensorlar, LED",
+    "Məhdudlaşdırcı açarlar, potansiometrlər",
+    "Fotodiod, optik sensorlar"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 45,
+   "src": 45,
+   "question": "Aşağıdakı cihazlardan hansılar analoq çıxış siqnalı verir?",
+   "options": [
+    "Ultrasəs Sensor",
+    "Düymələr",
+    "Yaxınlaşma sensoru",
+    "Termocüt",
+    "Məhdudlaşdırıcı açarlar"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 46,
+   "src": 46,
+   "question": "Səs siqnalını elektrik siqnalına çevirən cihaz hansı variantda doğru göstərilmişdir?",
+   "options": [
+    "Səsucaldan",
+    "Mikrofon",
+    "Fotodiod",
+    "Diod",
+    "Potensiometr"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 47,
+   "src": 47,
+   "question": "Analoq sensorun çıxış siqnalı əsasən neçə Amper olur?",
+   "options": [
+    "10 - 20mA",
+    "4 - 20mA",
+    "1- 10 mA",
+    "Qeyd edilənlərdən heç biri",
+    "5 - 20mA"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 48,
+   "src": 48,
+   "question": "Aşağıdakılardan biri LED lərin əsas tətbiq sahələrinə aid deyildir?",
+   "options": [
+    "İşıqlandırma sistemləri",
+    "İstehsalat maşınları",
+    "Reklam lövhələri",
+    "Siqnalizasiya sistemləri",
+    "Elektronika cihazları"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 49,
+   "src": 49,
+   "question": "Analoq sensorların çıxış gərginliyi əsasən neçə Volt olur?",
+   "options": [
+    "4 - 20V",
+    "0 - 10V",
+    "380V",
+    "5 - 20V",
+    "220V"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 50,
+   "src": 50,
+   "question": "Mikrokontrollerlərdə emal olunan siqnalı son istifadəçinin başa düşdüyü siqnala çevirmək üçün hansı vasitələrdən istifadə olunur?",
+   "options": [
+    "Analoq Rəqəmsal Çevirici",
+    "Rəqəmsal Analoq Çevirici",
+    "Gücləndirici",
+    "Düzləndirici",
+    "Alçaldıcı"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 51,
+   "src": 51,
+   "question": "Qidalandığı gərginliyə görə sensorların hansı növləri vardır?",
+   "options": [
+    "Rəqəmsal, Analoq",
+    "Aktiv, Passiv",
+    "Digital, Aktiv",
+    "Analoq, Passiv",
+    "PTC və NTC"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 52,
+   "src": 52,
+   "question": "İnduktiv sensorların üstünlüklərindən biri yalnış verilmişdir?",
+   "options": [
+    "Yüksək iş qabiliyyətinin olması",
+    "Metallar daxil olmaqla, bütün cisimləri təyin etmə qabiliyyəti",
+    "Bütün metalları təyin etmə qabiliyyəti",
+    "Qeyd edilənlərdən heç biri",
+    "Yüksək sürət"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 53,
+   "src": 53,
+   "question": "Aşağıdakılardan hansılar fotodiodların tətbiq sahələrinə aiddir?",
+   "options": [
+    "istehsalat avadanlıqları",
+    "Televizorların qəbulediciləri",
+    "Mikrofonlar",
+    "Qeyd edilənlərdən heç biri",
+    "Generatorlar"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 54,
+   "src": 54,
+   "question": "Foto diodlar hansı məqsədlər üçün istifadə olunur?",
+   "options": [
+    "Elektrik siqnalını işıq yolu ilə girişdən çıxışa ötürmək üçün",
+    "İşığı elektrik siqnalına çevirmək üçün",
+    "Elektrik siqnalını səsə çevirmək üçün",
+    "Qeyd edilənlərdən heç biri",
+    "Səs siqnalını elektrik siqnalına çevirmək üçün"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 55,
+   "src": 55,
+   "question": "LDR sensorların işıq miqdarına görə müqaviməti necə dəyişir?",
+   "options": [
+    "İşıq miqdarı artdıqca, müqaviməti azalır",
+    "Sabit qalır",
+    "İşıq miqdarı azaldıqca, müqaviməti artır",
+    "İşıq miqdarı artdıqca, müqaviməti də artır"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 56,
+   "src": 56,
+   "question": "LED sensorlar haqqında qeyd edilənlərdən hansı doğrudur?",
+   "options": [
+    "Səsi ölçür",
+    "Temperaturu ölçür",
+    "İşıq saçır",
+    "Təzyiqi ölçür"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 57,
+   "src": 57,
+   "question": "PTC və NTC termorezistorlar hansı məqsədlər üçün istifadə olunur?",
+   "options": [
+    "Temperatur artıqca müqaviməti sabit saxlamaq üçün",
+    "Temperatur artıqca müqaviməti artırıb, azaltmaq üçün",
+    "Temperatur və müqaviməti sabit saxlamaq üçün",
+    "Qeyd edilənlərdən heç biri",
+    "Temperatur azaldıqca, müqaviməti sabit saxlamaq üçün"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 58,
+   "src": 58,
+   "question": "Termocütlər hansı prinsipi əsasında işləyirlər?",
+   "options": [
+    "İşığın ötürülməsi",
+    "İki metalın potensiallar fərqi",
+    "Kimyəvi reaksiya",
+    "Qeyd edilənlərdən heç biri",
+    "Elektrik siqnalının gərginliyə çevrilməsi ilə"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 59,
+   "src": 59,
+   "question": "Elektrik enerjisinin işığa çevrildiyi yarımkeçiricilər hansıdır?",
+   "options": [
+    "Fotodiod",
+    "LED",
+    "Fototranzistor",
+    "Optokupl",
+    "Tranzistor"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 60,
+   "src": 60,
+   "question": "Rəqəmsal sensorların əsasını hansı rəqəmlər təşkil edir?",
+   "options": [
+    "0 və 10",
+    "1 və 0",
+    "0 və 100",
+    "0 və 5",
+    "4 və 20"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 61,
+   "src": 61,
+   "question": "Analoq sensorlar hansı çıxış siqnalı verə bilir? (Hər ikisinin doğru olduğu cavabı seçin)",
+   "options": [
+    "Temperatur və təzyiq",
+    "Gərginlik və cərəyan",
+    "Işıq və təzyiq",
+    "Müqavimət və cərəyan şiddəti",
+    "Müqavimət və gərginlik"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 62,
+   "src": 62,
+   "question": "Hansı ətraf mühit dəyişikliyini hiss edib istənilən çıxış siqnalına çevirmək üçün heç bir xarici qidalanma gərginliyi tələb etməyən sensordur?",
+   "options": [
+    "Aktiv sensor",
+    "Passiv sensor",
+    "Digital",
+    "Qeyd edilənlərdən heç biri",
+    "Analoq"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 63,
+   "src": 63,
+   "question": "Aktiv sensorlar nə üçün xarici güc qaynağına ehtiyac duyur?",
+   "options": [
+    "Sensorun çalışması üçün",
+    "Çıxış siqnalını yarada bilmək üçün",
+    "Sensorun həssaslığını artırmaq üçün",
+    "Qeyd edilənlərdən heç biri",
+    "Sensorun təyin edilməsi üçün"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 64,
+   "src": 64,
+   "question": "Analoq siqnalların mikrokontrollerdə emalı üçün qeyd edilənlərdən hansı istifadə olunur?",
+   "options": [
+    "Transmitter",
+    "Analoq rəqəmsal çevirici",
+    "Digital Analoq Çevirici",
+    "Gücləndirici",
+    "Transduser"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 65,
+   "src": 65,
+   "question": "Aşağıdakı variantlardan hansında sensorların növləri düzgün göstərilmişdir?",
+   "options": [
+    "Gərginlik, cərəyan şiddəti, müqavimət",
+    "Temperatur, təzyiq, səs",
+    "Optik, elektrik, cərəyan",
+    "Qeyd edilənlərdən heç biri",
+    "Müqavimət, hündürlük, təzyiq"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 66,
+   "src": 66,
+   "question": "Aşağıdakılardan hansı sensorların ümumi məqsədini ifadə edir?",
+   "options": [
+    "Ətraf mühiti təşhis etmək və rəngi müəyyənləşdirmək",
+    "Ətraf mühitin dəyişməsini ölçmək və elektrik siqnalına çevirmək",
+    "Elektrik dövrələri yaratmaq",
+    "Səsi təyin etmək",
+    "Kimyəvi maddələrin tərkibini öyrənmək"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 67,
+   "src": 67,
+   "question": "PLC - lərdə T daxili releləri nəyi ifadə edir (Delta PLC ailəsində)",
+   "options": [
+    "Sayıcını",
+    "Qeyd edilənlərdən heç biri",
+    "Fiziki çıxışları",
+    "Zamanlayıcını",
+    "Fiziki girişləri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 68,
+   "src": 68,
+   "question": "Aşağıdakılardan hansılar PLC -nin digital (rəqəmsal) girişi ola bilməz?",
+   "options": [
+    "Qeyd edilənlərdən heç biri",
+    "Təcili dayanma düyməsi",
+    "Qapı aç / bağla sensorları",
+    "Temperatur və təzyiq sensorları",
+    "Düymələr"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 69,
+   "src": 69,
+   "question": "Aşağıdakılardan hansı PLC – nin çıxışına qoşulur?",
+   "options": [
+    "Motorları işə salıcı kontaktorlar",
+    "Qeyd edilənlərdən heç biri",
+    "Düymələr",
+    "Sensorlar",
+    "Məhdudlaşdırıcı açarlar"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 70,
+   "src": 70,
+   "question": "Aşağıdakılardan hansılar PLC -nin digital (rəqəmsal) girişi ola bilər?",
+   "options": [
+    "Təcili dayanma düyməsi, məhdudlaşdırıcı açar",
+    "Termocüt, təzyiq transmitteri",
+    "Səviyyə və sərf ölçən cihaz",
+    "Elektrik motoru, lampa",
+    "Maqnit işəburaxıcı, selenoid valf"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 71,
+   "src": 71,
+   "question": "Aşağıdakılardan hansının vasitəsi ilə PLC-nin əlaqəli girişi '0' siqnal səviyyəsindən '1' siqnal səviyyəsinə və ya əksinə keçirilir?",
+   "options": [
+    "Diskret çıxış",
+    "Analoq giriş",
+    "Analoq çıxış",
+    "Analoq giriş və çıxış",
+    "Diskret giriş"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 72,
+   "src": 72,
+   "question": "PLC - nin əsas komponentlərindən biri yalnış verilmişdir?",
+   "options": [
+    "Əlaqələndirmə modulları",
+    "Maqnit işəburaxıcı",
+    "Qida bloku",
+    "Mərkəzi emal bloku",
+    "Gıriş / Çıxış modulları"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 73,
+   "src": 73,
+   "question": "PLC - nin diskret çıxışlarının neçə vəziyyəti ola bilər və bunlar hansılardır?",
+   "options": [
+    "0 - OFF",
+    "Qeyd edilənlərdən heç biri",
+    "Sonsuz vəziyyət ola bilər",
+    "1 - ON",
+    "2 - ON/OFF"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 74,
+   "src": 74,
+   "question": "Ladder (Nərdivan) diaqramı ilə bağlı aşağıdakılardan yalnız biri doğrudur?",
+   "options": [
+    "Proqram icra olunduqda, əmrlər yalnız soldan - sağa icra olunur",
+    "Qeyd edilənlərdən heç biri",
+    "Proqram icra olunduqda eyni vaxtda bir neçə əmr icra oluna bilmir",
+    "Proqram icra olunduqda, əmrlər həm soldan sağa, həm də yuxarıdan aşağıya eyni zamanda oxunur",
+    "Proqram icra olunduqda əmrlər yalnız yuxarıdan aşağıya icra olunur"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 75,
+   "src": 75,
+   "question": "Ladder (Nərdivan) diaqramının digər PLC proqramlaşdırma vasitələrindən üstün cəhətlərindən biri yalnışdır?",
+   "options": [
+    "Rahat proqramlaşdırma",
+    "Monitorinq imkanı",
+    "Elektrik dövrələri ilə işləməyə daha uyğun",
+    "Simulyasiya imkanlarının olması",
+    "Proqram əmrlərinin sayının digər proqramlaşdırma üsullarındakından az olması"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 76,
+   "src": 76,
+   "question": "Ladder (Nərdivan) diaqramındakı sətirlər necə adlanır?",
+   "options": [
+    "Sütun",
+    "Qeyd edilənlərdən heç biri",
+    "Pilləkən",
+    "Sətir",
+    "Network"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 77,
+   "src": 77,
+   "question": "PLC ilə idarəolunan sistemin releli sistemdən üstün cəhətlərindən biri yalnış verilmişdir?",
+   "options": [
+    "PLC - lərin pis ətraf mühitə, tozlu şəraitdə dözümlü olması imkanı",
+    "PLC li sistemlərin komputerlə simulyasiya imkanı",
+    "PLC - nin daha kompakt olması və az yer tutması",
+    "Göstərilən cavablardan hamısı doğrudur",
+    "PLC - li sistemlərdə səhvlərin asan aradan qaldırılması"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 78,
+   "src": 78,
+   "question": "Aşağıdakılardan hansılar PLC - nin girişinə qoşulur?",
+   "options": [
+    "Elektrik motoru",
+    "Qeyd edilənlərdən heç biri",
+    "Lampa",
+    "Selenoid valflar",
+    "Təcili dayanma düyməsi"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 79,
+   "src": 79,
+   "question": "PLC - lər adətən hansı gərginliklə işləyir?",
+   "options": [
+    "24VDC",
+    "220VAC",
+    "110VAC",
+    "380VAC",
+    "Qeyd edilənlərdən heç biri"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 80,
+   "src": 80,
+   "question": "Bir PLC-nin proqramlaşdırılmasında ən müasir və geniş yayılmış proqramlaşdırma üsulu hansıdır?",
+   "options": [
+    "Ladder Diagram (LD)",
+    "Qeyd edilənlərdən heç biri",
+    "Structured List (SL)",
+    "Function Block Diagram (FBD)",
+    "Yalnız Sequential Function Chart (SFC) dilində proqramlaşdırmaq olur"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 81,
+   "src": 81,
+   "question": "Bir PLC-nin işləmə prinsipi nədir və necə çalışır?",
+   "options": [
+    "Sadəcə giriş və çıxışları yeniləyir və qlobal parametrləri tənzimləyir",
+    "Qlobal parametrləri tənzimləyir və məlumatları saxlayır",
+    "Əlavə modulların quruluşunu idarə edir və əlavə girişlərdən məlumat alır.",
+    "Girişlərdən məlumat alır, proqramda təyin olunan əmrləri icra edir və çıxışları yeniləyir.",
+    "Proqramların quraşdırılmasını idarə edir və çıxışları əlavə modullara yönləndirir"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 82,
+   "src": 82,
+   "question": "PLC - lər avtomatlaşdırılmış proseslərdə əsasən hansı sahələri istifadə olunur?",
+   "options": [
+    "Yalnız energetika sahəsində istifadə olunur",
+    "Yalnız energetika və su təsərrüfatı sahəsində istifadə olunur",
+    "İstehsal, energetika, neft kimya sənayesi",
+    "Yalnız Kompüter proqramlaşdırma sahələrində istifadə olunur",
+    "Yalnız istehsal sahələrində istifadə olunur"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 83,
+   "src": 83,
+   "question": "Çoxsaylı giriş və çıxışları olan, artırılmış temperatur diapazonları, elektrikə, səsə, vibrasiya və zərbəyə davamlı rəqəmsal kompüter dedikdə aşağıdakılardan hansı nəzərdə tutulur?",
+   "options": [
+    "Sensorlar",
+    "Maqnit işəburaxıcılar",
+    "Panel Ekranlar",
+    "Proqramlaşdırılmış məntiqi kontroller",
+    "Elektromaqnit relelər"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 84,
+   "src": 84,
+   "question": "İdarəetmə sistemində relenin əsas vəzifələrindən biri yalnış göstərilmişdir?",
+   "options": [
+    "Aşağı güc səviyyələrindən yüksək güc səviyyələrinə keçid imkanı",
+    "Yaddaş elementi kimi fəaliyyət göstərməsi",
+    "Bobin və kontakt ətrafındakı gərginliyin bir birindən təcrid imkanı",
+    "Deyilənlərin hamısı doğrudur",
+    "Kontaktların artırıla bilmə imkanı"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 85,
+   "src": 85,
+   "question": "Bir PLC proqramın sazlama (debug) metodları hansılardır?",
+   "options": [
+    "Yalnız kod üçün sazlanır",
+    "Proqramın debug etməsi üçün heç bir metod yoxdur",
+    "Yalnız proqramın simulyasiyası",
+    "Proqramın quraşdırılması, simulyasiyası, və səhvlərin aşkarlanması",
+    "Proqramın əməliyyatı, təhlili və şifahi şəkildə təyin edilməsi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 86,
+   "src": 86,
+   "question": "PLC-lərdə istifadə olunan əlaqə modullarının funksiyası nədir?",
+   "options": [
+    "Temperatur sensorlarından məlumat ala bilər",
+    "Diskret giriş/çıxışları idarə etmək üçün istifadə olunur",
+    "Analog giriş/çıxışları idarə etmək üçün istifadə olunur",
+    "Əlaqə modullar digər cihazlar və proseslərlə əlaqə yaratmağa xidmət edir və kommunikasiyalar üçün vacibdir",
+    "Məlumatları saxlamaq üçün istifadə olunur"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 87,
+   "src": 87,
+   "question": "Analoq girişlər nə üçün istifadə olunur?",
+   "options": [
+    "Məhdudlaşdırıcı açarlardan məlumat almaq",
+    "Qeyd edilənlərdən heç biri",
+    "Analoq çıxışlardan məlumat almaq",
+    "Analoq məlumatı ölçmək",
+    "Düymələr və keçid açarlarından məlumat almaq"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 88,
+   "src": 88,
+   "question": "PLC skanı nədir və necə işləyir?",
+   "options": [
+    "Qeyd edilənlərdən heç biri",
+    "Tələb olunan rabitənin miqdarını təyin edir və ona görə proqramı tənzimləyir",
+    "CPU-nun fiziki hissəsidir və çıxışları idarəedir",
+    "Təkrarlanan prosesin bir hissəsidir və CPU-nun girişlərinin statusunu oxuyur.",
+    "PLC-nin qlobal parametrlərini tənzimləyir."
+   ],
+   "correct": 3
+  },
+  {
+   "id": 89,
+   "src": 89,
+   "question": "Funksional Blok Diaqram (FBD) haqqında qeyd edilənlərdən biri yalnışdır?",
+   "options": [
+    "Girişlər, düzbucaqlının sol tərəfində yerləşir",
+    "Çıxışlar, düzbucaqlının sağ tərəfində yerləşir",
+    "Funksiyonal blok diaqramlar, nərdivan diaqramının alternatividir",
+    "Operator və operandı göstərir",
+    "FBD - də funksiyalar düzbucaqlı şəkilində göstərilir"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 90,
+   "src": 90,
+   "question": "Nərdivan diaqramı (Ladder Diagram) nədir və üstünlükləri hansılardır?",
+   "options": [
+    "PLC - proqramlaşdırmada çox istifadəli deyildir",
+    "Funksional blok diaqramlardır (FBD)",
+    "Ladder diaqram STL-dən (Statement List) istifadə edilərək yaradılır",
+    "PLC-lərdə istifadə olunan bir proqramlaşdırma dilidir",
+    "C dili ilə proqramlaşdırmada istifadə olunan bir sintaksisdir"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 91,
+   "src": 91,
+   "question": "Diskret girişlər və çıxışlar nə üçün istifadə olunur və hansı sensorlardan məlumat ala bilər?",
+   "options": [
+    "Temperatur sensorlarından məlumat ala bilər.",
+    "Qeyd edilənlərdən heç biri",
+    "Diskret girişlər səviyyə, sərfölçən kimi nəzarət ölçü cihazlarından məlumat ala bilər.",
+    "Analog girişlər üçün sensorlardan məlumat ala bilər.",
+    "Prosesdəki hadisələrdən xəbərdar olmaq üçün istifadə olunur."
+   ],
+   "correct": 4
+  },
+  {
+   "id": 92,
+   "src": 92,
+   "question": "PLC də Mərkəzi emal bloku (CPU) nədir və hansı əhəmiyyətli funksiyalara malikdir?",
+   "options": [
+    "PLC - nin köməkçi moduludur, əlaqəli modulların işini idarə edir",
+    "Sadəcə giriş və çıxışları yeniləyir",
+    "Qeyd edilənlərdən heç biri",
+    "Yalnız xüsusi modulları idarə edir və məlumatları toplayır",
+    "PLC-nin əsas hissəsidir və bütün funksiyaları təmin edir"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 93,
+   "src": 93,
+   "question": "PLC - də qida mənbəyi (Power Supply) nə üçün lazımdır?",
+   "options": [
+    "Temperatur diapazonlarına nəzarət edir",
+    "Analog giriş/çıxışları tənzimləyir",
+    "Elektrik enerji təchizatı ilə təmin edir",
+    "Diskret giriş/çıxışları idarə edir",
+    "Əlaqə modullarını idarə edir"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 94,
+   "src": 94,
+   "question": "PLC-nin əsas komponentlərini təsvir edin (Bütün cavabların doğru olduğu variantı seçin)",
+   "options": [
+    "Mərkəzi emal bloku, uzaqdan idarəetmə bloku, DCS.",
+    "Qida mənbəyi, CPU, Analoq kart, Açarlar",
+    "Qida mənbəyi, diskret giriş/çıxış modulları, analog giriş/çıxış modulları, xüsusi modullar, əlaqə modulları, əlaqə prosessorları",
+    "Mərkəzi prosessor bloku, düymələr, sensorlar",
+    "Şəbəkə kartı, İnsan Maşın interfeysi, diskret giriş çıxış, köməkçi modullar"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 95,
+   "src": 95,
+   "question": "İlk PLC kompüter nə vaxt təqdim edilmişdir və tarixi nə vaxtdan başlayır?",
+   "options": [
+    "1950-ci illərdə yaranmışdır.",
+    "1970-ci illər",
+    "1980-ci illər",
+    "2000-ci illər",
+    "1960-cı illərdə təqdim edilmişdir"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 96,
+   "src": 96,
+   "question": "PLC dedikdə nə nəzərdə tutulur?",
+   "options": [
+    "Problematik ləğv edilmiş çıxış cihazıdır.",
+    "Proqramlı qanadları nəzarət cihazıdır.",
+    "Paylanmış idarəetmə sistemi",
+    "İnsan maşın interfeysi",
+    "Proqramlanmış məntiqi kontroller"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 97,
+   "src": 97,
+   "question": "Delta PLC - də X - lər nəyi ifadə edir?",
+   "options": [
+    "Fiziki çıxışları",
+    "Sayıcıları",
+    "Zamanlayıcıları",
+    "Fiziki girişləri",
+    "Daxili releləri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 98,
+   "src": 98,
+   "question": "PLC proqramında Abort funksiyonu nə üçün istifadə olunur?",
+   "options": [
+    "Proqramı yavaşlatmaq üçün",
+    "Timerları və Sayıcıları sıfırlamaq üçün",
+    "Girişləri tənzimləmək üçün",
+    "Bir əməliyyatı dayandırmaq üçün",
+    "HMI panelini dizayn etmək üçün"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 99,
+   "src": 99,
+   "question": "Hansı proqramlaşdırma dilində PLC proqramı yazmaq mümkündür?",
+   "options": [
+    "Python",
+    "Qeyd edilənlərdən heç biri",
+    "JavaScript",
+    "Nərdivan Diaqramı",
+    "Java"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 100,
+   "src": 100,
+   "question": "Delta PLC proqramında bir giriş necə dəyişdirilir?",
+   "options": [
+    "VƏ (AND) məntiq əməli ilə",
+    "Qeyd edilənlərdən heç biri",
+    "VƏ DEYİL əməli ilə",
+    "DEYİL (NOT) məntiq əməli ilə",
+    "VƏYA (OR) məntiq əməli ilə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 101,
+   "src": 101,
+   "question": "PLC proqramında \"AND\" məntiq əməli nəyi ifadə edir?",
+   "options": [
+    "VƏ DEYİL əməli",
+    "Qeyd edilənlərdən heç biri",
+    "VƏ YA məntiq əməli",
+    "DEYİL məntiq əməli",
+    "VƏ məntiq əməli"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 102,
+   "src": 102,
+   "question": "PLC proqramlarında \"Rising Edge\" (Yüksələn Kənar) kontaktı necə yaradılır?",
+   "options": [
+    "İki giriş siqnalının nəticəsi ilə",
+    "Qeyd edilənlərdən heç biri",
+    "Proqramı yenidən başladaraq",
+    "Bir giriş siqnalının əvvəlki vəziyyətini saxlayaraq",
+    "Bir çıxışa nəzarət edilməsi ilə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 103,
+   "src": 103,
+   "question": "PLC proqramlarında \"Counter\" nə məqsədlə istifadə olunur?",
+   "options": [
+    "Əlaqələri yoxlamaq üçün",
+    "HMI panelini dizayn etmək üçün",
+    "Müəyyən bir hadisənin sayını saxlamaq üçün",
+    "Proqramı başlatmaq üçün",
+    "Timer (Zamanlayıcı) üçün istifadə olunur"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 104,
+   "src": 104,
+   "question": "PLC - də bir timer hansı halda sıfırlanır?",
+   "options": [
+    "Yalnız müəyyən bir müddət bitəndə",
+    "Müəyyən bir müddət bitəndə və ya stop düyməsi basılanda",
+    "Proqram başladıldığı zaman",
+    "Qeyd edilənlərdən heç biri",
+    "Giriş siqnalı verildikdə"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 105,
+   "src": 105,
+   "question": "Delta PLC - lərdə Y - lər nəyi ifadə edir?",
+   "options": [
+    "Fiziki girişləri",
+    "Fiziki çıxışları",
+    "Zamanlayıcıları",
+    "Maşını işə salır",
+    "Köməkçi releləri"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 106,
+   "src": 106,
+   "question": "Delta PLC proqramında çıxışlar necə adlandırlır?",
+   "options": [
+    "C0, C1, C2, kimi",
+    "Y0, Y1, Y2, kimi",
+    "4, 5, 6, kimi",
+    "Çıxış1, Çıxış2, Çıxış3, kimi",
+    "OUT1, OUT2, OUT3, kimi"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 107,
+   "src": 107,
+   "question": "Delta PLC proqramında fiziki girişlər necə adlandırılır?",
+   "options": [
+    "A, B, C, kimi",
+    "X0, X1, X2...",
+    "1, 2, 3, kimi",
+    "Giriş1, Giriş2, Giriş3, kimi",
+    "IN1, IN2, IN3, kimi"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 108,
+   "src": 108,
+   "question": "PLC proqramlarında aralıq nəticələrin saxlanılması zamanı hansı element istifadə olunur?",
+   "options": [
+    "X fiziki girişləri",
+    "M yaddaş bitləri",
+    "C Sayıcılar",
+    "T Zamanlayıcılar",
+    "Y fiziki çıxışları"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 109,
+   "src": 109,
+   "question": "PLC proqramlarında \"Set\" və \"Reset\" necə istifadə olunur?",
+   "options": [
+    "Girişləra nəzarət etmək üçün",
+    "Çıxışlara nəzarət etmək üçün",
+    "İç içə döngülər yaratmaq üçün",
+    "Yüksələn kənarı aktivləşdirmək üçün",
+    "Proqramın sürətini tənzimləmək üçün"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 110,
+   "src": 110,
+   "question": "PLC və HMI (İnsan Maşın İnterfeysi) arasında əlaqə qurmaq üçün hansı növ kabel istifadə olunur?",
+   "options": [
+    "USB",
+    "RS232 və ya RS485",
+    "RS285",
+    "VGA",
+    "HDMI"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 111,
+   "src": 111,
+   "question": "Delta PLC - lərdə M yaddaş bitləri nə üçün istifadə olunur?",
+   "options": [
+    "Girişləri təmsil etmək üçün",
+    "Aralıq nəticələri saxlamaq üçün",
+    "Əlaqələri təmsil etmək üçün",
+    "Proqramlama alətləri üçün",
+    "Çıxışları təmsil etmək üçün"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 112,
+   "src": 112,
+   "question": "Delta PLC proqramlarını virtul maşında test etmək üçün hansı modul istifadə olunur?",
+   "options": [
+    "TIA PORTAL",
+    "Simulator",
+    "DopSoft",
+    "Qeyd edilənlərdən heç biri",
+    "HMI"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 113,
+   "src": 113,
+   "question": "Delta PLC-lərin proqram təminatı aşağıdakılardan hansıdır?",
+   "options": [
+    "TIA PORTAL",
+    "ISPSoft",
+    "Delta Soft",
+    "PLCWare",
+    "Zelio Soft"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 114,
+   "src": 114,
+   "question": "Delta PLC - lərdə C daxili releləri nəyi ifadə edir?",
+   "options": [
+    "Zamanlayıcını",
+    "Sayıcıları",
+    "Fiziki çıxışları",
+    "Qeyd edilənlərdən heç biri",
+    "Fiziki girişləri"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 115,
+   "src": 115,
+   "question": "Aşağıdakılardan biri PLC proqramlaşdırmada giriş kontaktının vəziyyətini doğru göstərmir?",
+   "options": [
+    "Normalda açıq",
+    "Qeyd edilənlərin hamısı doğrudur",
+    "Yüksələn kənar",
+    "Düşən kənar",
+    "Normalda bağlı"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 116,
+   "src": 116,
+   "question": "PLC proqramlamaşdırılması üçün hansı texniki vasitələrə ehtiyac var? (Tam cavabı seçin)",
+   "options": [
+    "Yalnız PLC və PC",
+    "PLC, PC, Proqram təminatı və Proqramlaşdırma kabeli",
+    "PLC və Kabel",
+    "PC və Proqramlaşdırma qurğusu",
+    "PLC, PC və Proqram təminatı"
+   ],
+   "correct": 1
+  },
+  {
+   "id": 117,
+   "src": 117,
+   "question": "ADD əmri ilə PLC - də aşağıdakılardan hansı icra olunur? (Delta PLC ailəsi)",
+   "options": [
+    "Çıxma əməliyatı",
+    "Daşıma əməliyyatı",
+    "Müqayisə əməliyyatı",
+    "Toplama əməliyyatı",
+    "Vurma əməliyyatı"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 118,
+   "src": 118,
+   "question": "PLC və onun çıxış yükləri arasında hansı hallarda rele və ya kontaktor kimi cihazlar istifadə edilməlidir?",
+   "options": [
+    "Çıxış yüklərinin cərəyan şiddəti aşağı olarsa",
+    "Çıxış yüklərinin gərginliyi yüksək olarsa",
+    "Giriş yüklərinin gərginliyi yüksək olarsa",
+    "Çıxış yüklərinin cərəyan şiddəti yüksək olarsa",
+    "Qeyd edilənlərdən heç biri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 119,
+   "src": 119,
+   "question": "PLC - də zamanlama əmri aşağıdakılardan hansı ilə icra olunur? (Delta PLC ailəsi)",
+   "options": [
+    "DEC",
+    "INC",
+    "TMR",
+    "CMP",
+    "CNT"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 120,
+   "src": 120,
+   "question": "Sayma əməliyyatı PLC - də hansı əmr ilə icra olunur? (Delta PLC ailəsi)",
+   "options": [
+    "INC",
+    "TMR",
+    "CMP",
+    "CNT",
+    "MOV"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 121,
+   "src": 121,
+   "question": "PLC nin NPN bağlantı şəklində S/S ortaq terminalına hansı gərginlik verilməlidir? (Delta PLC ailəsi)",
+   "options": [
+    "0 VDC (-)",
+    "Qeyd edilənlərdən heç biri",
+    "220 VAC",
+    "24 VDC (+)",
+    "10 VDC"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 122,
+   "src": 122,
+   "question": "PLC - lərin tətbiq sahələri haqqında doğru fikri seçin.",
+   "options": [
+    "Konveyerlər",
+    "Zavodların avtomatlaşdırılması",
+    "Lift qurğuları",
+    "Qeyd edilənlərin hamısı doğrudur",
+    "Enerji paylanma sistemləri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 123,
+   "src": 123,
+   "question": "Elektron idarəetmə sisteminin elementlərindən biri yalnış verilmişdir.",
+   "options": [
+    "Diodlar",
+    "Tristorlar",
+    "Tranzistor",
+    "İnteqral sxem",
+    "Düymələr"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 124,
+   "src": 124,
+   "question": "Aşağıdakılardan hansı klassik idarəetmə sisteminə (mexaniki açılıb bağlanan) aid olan elementdir?",
+   "options": [
+    "İnteqral sxem",
+    "Diodlar",
+    "Tranzistorlar",
+    "Zaman relesi",
+    "Qeyd edilənlərin hamısı doğrudur"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 125,
+   "src": 125,
+   "question": "Aşağıdakılardan hansı PLC – nin giriş elementi deyildir?",
+   "options": [
+    "Elektrik motoru",
+    "Düymələr",
+    "Qeyd edilənlərdən heç biri",
+    "Məhdudlaşdırıcı açarlar",
+    "Sensorlar"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 126,
+   "src": 126,
+   "question": "Aşağıdakılardan hansılar PLC - nin çıxışına qoşulur?",
+   "options": [
+    "Start/Stop düymələri",
+    "Məhdudlaşdırıcı açarlar",
+    "Lampa",
+    "Sensorlar",
+    "Təcili dayanma düyməsi"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 127,
+   "src": 127,
+   "question": "SET əmri vasitəsi ilə enerjilənmiş çıxışı aşağıdakılardan hansı ilə dayandırmaq mümkündür?",
+   "options": [
+    "SET əmri ilə enerjilənmiş çıxışı dayandırmaq mümkün deyil",
+    "Təcili STOP düyməsini sıxmaqla",
+    "STOP düyməsini sıxmaqla",
+    "RST əmri ilə",
+    "START düyməsindən əlimizi çəkməklə"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 128,
+   "src": 128,
+   "question": "START düyməsinə paralel kontakt qoşulmaqla möhürlənmiş bir dövrədə çıxışdakı lampanı necə söndürmək olar?",
+   "options": [
+    "SET funkisyasının köməyi ilə çıxışı setləməklə",
+    "Qeyd edilənlərdən heç biri",
+    "START düyməsindən əlimizi çəkməklə",
+    "RST funksiyası ilə çıxışı resetləməklə",
+    "STOP düyməsini sıxmaqla"
+   ],
+   "correct": 4
+  },
+  {
+   "id": 129,
+   "src": 129,
+   "question": "PLC - ni komputerdən fərqləndirən əsas cəhət hansıdır?",
+   "options": [
+    "Qeyd edilənlərdən heç biri",
+    "PLC də proqram yazıla bilmə imkanının olması",
+    "PLC - lərin tozlu, yüksək səs - küylü sahələrdə komputerlərdən daha yaxşı işləməsi",
+    "Mərkəzi emal blokunun olması",
+    "Məlumatları yaddaşında saxlaya bilməsi"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 130,
+   "src": 130,
+   "question": "Aşağıdakılardan hansı elektron idarəetmə sisteminə aid elementdir?",
+   "options": [
+    "Zaman relesi",
+    "Düymələr",
+    "Sayğac relesi",
+    "Diodlar",
+    "Kontaktor"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 131,
+   "src": 131,
+   "question": "Klassik idarəetmə sisteminin (mexaniki açılıb bağlanan) elementlərindən biri yalnış verilmişdir.",
+   "options": [
+    "Düymələr",
+    "Sayğac relesi",
+    "Kontaktorlar",
+    "Tranzistor",
+    "Zaman relesi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 132,
+   "src": 132,
+   "question": "Sənaye avtomatlaşdırılmasında PLC - yə üstünlük verilməsinin səbəbi nədir?",
+   "options": [
+    "Bütün idarəetmə funksiyası proqramla həyata keçirilir",
+    "Nasazlıqların tapılması daha sürətli və asandır",
+    "Qeyd edilənlərin hamısı doğrudur",
+    "Zəif ekoloji şəraitlərdə (tozlu, rütubətli və s.) daha etibarlıdır",
+    "İdarəetmə alqoritmini tərtib etmək asandır"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 133,
+   "src": 133,
+   "question": "Möhürləmə dövrəsi və SET/RESET əmrləri hansı məqsədlərlə istifadə olunur?",
+   "options": [
+    "Qeyd edilənlərdən heç biri",
+    "Analoq çıxışların işə salınması və dayandırlması",
+    "Elektrik şəbəkəsinin tənzimlənməsi",
+    "Digital çıxışların işə salınması və dayandırılması",
+    "Digər funksiyaların işə salınması"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 134,
+   "src": 134,
+   "question": "PLC giriş və çıxış adresləmələri hansı sistemə görə qurulub?",
+   "options": [
+    "Octal (8-lik) say sistemi",
+    "Binary say sistemi",
+    "Onluq say sistemi",
+    "İkilik say sistemi",
+    "Onaltılıq say sistemi"
+   ],
+   "correct": 0
+  },
+  {
+   "id": 135,
+   "src": 135,
+   "question": "PLC-lərin girişləri üçün ən geniş yayılan bağlantı növü hansıdır?",
+   "options": [
+    "X0 və Y0",
+    "C0, C1, və C2",
+    "NPN və PNP",
+    "Rele və kontaktor",
+    "Qeyd edilənlərdən heç biri"
+   ],
+   "correct": 2
+  },
+  {
+   "id": 136,
+   "src": 136,
+   "question": "SET və RST əmrlərinin girişinə eyni anda siqnal gəldikdə öncəlik hansına verilir?",
+   "options": [
+    "Qarışıq tətbiq edilir",
+    "SET əmri öncəliklidir",
+    "Növbəti proqram taramasında müəyyən olunur",
+    "RST əmri öncəliklidir",
+    "Qeyd edilənlərdən heç biri"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 137,
+   "src": 137,
+   "question": "Möhürləmə dövrəsi ilə çıxış necə işlədilir?",
+   "options": [
+    "Kontaktların uzunluğunu qısaltmaqla",
+    "Qeyd edilənlərdən heç biri",
+    "Möhürləmə dövrəsinin çıxışa təsiri yoxdur",
+    "Start düyməsinin altına paralel açıq kontakt qoymaqla",
+    "Birdən çox kontakları ardıcıl qoşmaqla"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 138,
+   "src": 138,
+   "question": "Çıxış bobini SET/RESET əmrləri ilə necə idarə olunur?",
+   "options": [
+    "Sadəcə RST əmri tətbiq olunur",
+    "X0 və Y0 girişləri ilə idarə olunur",
+    "Kontaktlar yolu ilə işlədir",
+    "1 SET və 1 RST əmri tətbiq edilir",
+    "Sadəcə SET əmri tətbiq olunur"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 139,
+   "src": 139,
+   "question": "Delta PLC girişlərinin aktiv olması üçün nə etmək lazımdır?",
+   "options": [
+    "Çıxışlara 24 VDC enerji vermək",
+    "Qeyd edilənlərdən heç biri",
+    "Giriş terminallarına 380 VAC gərginlik verməklə",
+    "X terminallarına 24 VDC enerji vermək",
+    "Giriş terminallarına 220 VAC gərginlik vermək"
+   ],
+   "correct": 3
+  },
+  {
+   "id": 140,
+   "src": 140,
+   "question": "Fasiləli (qısa) çalışdırma dövrəsi haqqında hansı doğru fikirdir?",
+   "options": [
+    "Qeyd edilənlərdən heç biri",
+    "START düyməsinə paralel kontaktla birləşdirilmiş möhürləmə dövrəsidir",
+    "START düyməsindən əlimizi çəkdikdə, dövrə dayanır",
+    "SET/RST möhürləmə dövrəsidir",
+    "START düyməsindən əlimizi çəkdikdə dövrə dayanmır"
+   ],
+   "correct": 2
+  }
+ ]
+}

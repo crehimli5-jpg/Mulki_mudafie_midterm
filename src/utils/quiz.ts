@@ -240,19 +240,48 @@ export function getReviewList(
 
 const SETTINGS_KEY = 'mulki_mudafie_quiz_settings';
 
+const DEFAULT_SET_RANGES: Record<'mobil' | 'avtomatika', QuestionRange> = {
+  mobil: { from: 1, to: 200 },
+  avtomatika: { from: 1, to: 140 },
+};
+
+function clampRange(
+  raw: unknown,
+  maxLimit: number,
+  fallback: QuestionRange
+): QuestionRange {
+  if (
+    raw &&
+    typeof raw === 'object' &&
+    typeof (raw as QuestionRange).from === 'number' &&
+    typeof (raw as QuestionRange).to === 'number' &&
+    Number.isFinite((raw as QuestionRange).from) &&
+    Number.isFinite((raw as QuestionRange).to)
+  ) {
+    return {
+      from: Math.max(1, Math.min(maxLimit, Math.trunc((raw as QuestionRange).from))),
+      to: Math.max(1, Math.min(maxLimit, Math.trunc((raw as QuestionRange).to))),
+    };
+  }
+  return fallback;
+}
+
 export function loadSavedSettings(defaultTopicIds: number[]): {
   questionSet: QuestionSetId;
   selectedTopicIds: number[];
   countLimit: number | 'all' | 'custom';
   customCount?: number;
-  mobilRange: QuestionRange;
+  setRanges: Record<'mobil' | 'avtomatika', QuestionRange>;
 } {
   const defaultSettings = {
     questionSet: 'lecture' as QuestionSetId,
     selectedTopicIds: defaultTopicIds,
     countLimit: 'all' as number | 'all' | 'custom',
     customCount: undefined as number | undefined,
-    mobilRange: { from: 1, to: 200 },
+    setRanges: {
+      mobil: { ...DEFAULT_SET_RANGES.mobil },
+      avtomatika: { ...DEFAULT_SET_RANGES.avtomatika },
+    },
   };
 
   try {
@@ -262,6 +291,7 @@ export function loadSavedSettings(defaultTopicIds: number[]): {
       let questionSet: QuestionSetId = 'lecture';
       if (parsed.questionSet === 'r25') questionSet = 'r25';
       else if (parsed.questionSet === 'mobil') questionSet = 'mobil';
+      else if (parsed.questionSet === 'avtomatika') questionSet = 'avtomatika';
 
       const countLimit: number | 'all' | 'custom' =
         parsed.countLimit === 'all' || parsed.countLimit === 'custom' || typeof parsed.countLimit === 'number'
@@ -273,15 +303,16 @@ export function loadSavedSettings(defaultTopicIds: number[]): {
           ? parsed.customCount
           : undefined;
 
-      const mobilRange: QuestionRange =
-        parsed.mobilRange &&
-        typeof parsed.mobilRange.from === 'number' &&
-        typeof parsed.mobilRange.to === 'number'
-          ? {
-              from: Math.max(1, Math.min(200, parsed.mobilRange.from)),
-              to: Math.max(1, Math.min(200, parsed.mobilRange.to)),
-            }
-          : { from: 1, to: 200 };
+      const mobilRange = clampRange(
+        parsed.setRanges?.mobil ?? parsed.mobilRange,
+        200,
+        DEFAULT_SET_RANGES.mobil
+      );
+      const avtomatikaRange = clampRange(
+        parsed.setRanges?.avtomatika,
+        140,
+        DEFAULT_SET_RANGES.avtomatika
+      );
 
       return {
         questionSet,
@@ -291,7 +322,10 @@ export function loadSavedSettings(defaultTopicIds: number[]): {
             : defaultTopicIds,
         countLimit,
         customCount,
-        mobilRange,
+        setRanges: {
+          mobil: mobilRange,
+          avtomatika: avtomatikaRange,
+        },
       };
     }
   } catch (err) {

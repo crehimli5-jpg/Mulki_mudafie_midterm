@@ -24,10 +24,10 @@ interface StartScreenProps {
   onSelectAll: () => void;
   onClearAll: () => void;
   onChangeCountLimit: (limit: number | 'all' | 'custom') => void;
-  onStartQuiz: () => void;
+  onStartQuiz: (overrideRange?: QuestionRange) => void;
   totalAvailableQuestions: number;
-  mobilRange: QuestionRange;
-  onChangeMobilRange: (range: QuestionRange) => void;
+  activeRange: QuestionRange;
+  onChangeRange: (range: QuestionRange) => void;
 }
 
 const COUNT_OPTIONS: Array<{ label: string; value: number | 'all' | 'custom' }> = [
@@ -53,20 +53,25 @@ export const StartScreen: React.FC<StartScreenProps> = ({
   onChangeCountLimit,
   onStartQuiz,
   totalAvailableQuestions,
-  mobilRange,
-  onChangeMobilRange,
+  activeRange,
+  onChangeRange,
 }) => {
-  // Local string state for range inputs to allow natural user typing (empty, backspace)
-  const [rangeFromStr, setRangeFromStr] = useState<string>(() => String(mobilRange?.from ?? 1));
-  const [rangeToStr, setRangeToStr] = useState<string>(() => String(mobilRange?.to ?? 200));
+  const isRangeSet = activeSet === 'mobil' || activeSet === 'avtomatika';
+  const maxRangeNumber = totalAvailableQuestions;
 
-  // Sync with mobilRange prop when set changes
+  // Local string state for range inputs to allow natural user typing (empty, backspace)
+  const [rangeFromStr, setRangeFromStr] = useState<string>(() => String(activeRange?.from ?? 1));
+  const [rangeToStr, setRangeToStr] = useState<string>(() =>
+    String(activeRange?.to ?? maxRangeNumber)
+  );
+
+  // Sync with activeRange prop when set changes
   useEffect(() => {
-    if (activeSet === 'mobil' && mobilRange) {
-      setRangeFromStr(String(mobilRange.from));
-      setRangeToStr(String(mobilRange.to));
+    if (isRangeSet && activeRange) {
+      setRangeFromStr(String(activeRange.from));
+      setRangeToStr(String(activeRange.to));
     }
-  }, [activeSet, mobilRange.from, mobilRange.to]);
+  }, [activeSet, isRangeSet, activeRange.from, activeRange.to]);
 
   // Local state for custom count input string
   const [customCountStr, setCustomCountStr] = useState<string>(() =>
@@ -90,12 +95,13 @@ export const StartScreen: React.FC<StartScreenProps> = ({
   // If first number > second number
   const isRangeOrderError = !isRangeEmpty && parsedFrom > parsedTo;
 
-  // Selected questions count for Mobil vs Topics
+  // Selected questions count for Range-based sets vs Topic-based sets
   const selectedQuestionsCount = useMemo(() => {
-    if (activeSet === 'mobil') {
+    if (isRangeSet) {
       if (isRangeEmpty || isRangeOrderError) return 0;
-      const validFrom = Math.max(1, Math.min(200, parsedFrom));
-      const validTo = Math.max(1, Math.min(200, parsedTo));
+      const validFrom = Math.max(1, Math.min(maxRangeNumber, parsedFrom));
+      const validTo = Math.max(1, Math.min(maxRangeNumber, parsedTo));
+      if (validFrom > validTo) return 0;
       return Math.max(0, validTo - validFrom + 1);
     } else {
       const selectedSet = new Set(selectedTopicIds);
@@ -103,7 +109,7 @@ export const StartScreen: React.FC<StartScreenProps> = ({
         .filter((t) => selectedSet.has(t.id))
         .reduce((sum, t) => sum + t.count, 0);
     }
-  }, [activeSet, isRangeEmpty, isRangeOrderError, parsedFrom, parsedTo, topics, selectedTopicIds]);
+  }, [isRangeSet, isRangeEmpty, isRangeOrderError, parsedFrom, parsedTo, maxRangeNumber, topics, selectedTopicIds]);
 
   // Clamped custom count
   const validCustomCount = useMemo(() => {
@@ -125,12 +131,12 @@ export const StartScreen: React.FC<StartScreenProps> = ({
 
   // Validation state for Start button
   const isStartDisabled = useMemo(() => {
-    if (activeSet === 'mobil') {
+    if (isRangeSet) {
       return isRangeEmpty || isRangeOrderError || selectedQuestionsCount <= 0;
     } else {
       return selectedTopicIds.length === 0 || selectedQuestionsCount <= 0;
     }
-  }, [activeSet, isRangeEmpty, isRangeOrderError, selectedQuestionsCount, selectedTopicIds.length]);
+  }, [isRangeSet, isRangeEmpty, isRangeOrderError, selectedQuestionsCount, selectedTopicIds.length]);
 
   const hasAnyTopicSelected = selectedTopicIds.length > 0;
   const isAllTopicsSelected = topics.length > 0 && selectedTopicIds.length === topics.length;
@@ -141,8 +147,8 @@ export const StartScreen: React.FC<StartScreenProps> = ({
     setRangeFromStr(numeric);
     const nFrom = parseInt(numeric, 10);
     const nTo = parseInt(rangeToStr, 10);
-    if (!isNaN(nFrom) && !isNaN(nTo) && nFrom >= 1 && nTo <= 200 && nFrom <= nTo) {
-      onChangeMobilRange({ from: nFrom, to: nTo });
+    if (!isNaN(nFrom) && !isNaN(nTo) && nFrom >= 1 && nTo <= maxRangeNumber && nFrom <= nTo) {
+      onChangeRange({ from: nFrom, to: nTo });
     }
   };
 
@@ -151,35 +157,57 @@ export const StartScreen: React.FC<StartScreenProps> = ({
     setRangeToStr(numeric);
     const nFrom = parseInt(rangeFromStr, 10);
     const nTo = parseInt(numeric, 10);
-    if (!isNaN(nFrom) && !isNaN(nTo) && nFrom >= 1 && nTo <= 200 && nFrom <= nTo) {
-      onChangeMobilRange({ from: nFrom, to: nTo });
+    if (!isNaN(nFrom) && !isNaN(nTo) && nFrom >= 1 && nTo <= maxRangeNumber && nFrom <= nTo) {
+      onChangeRange({ from: nFrom, to: nTo });
     }
   };
 
-  const handleRangeFromBlur = () => {
+  const handleRangeFromBlur = (): QuestionRange | null => {
+    if (rangeFromStr.trim() === '') return null;
     let nFrom = parseInt(rangeFromStr.trim(), 10);
-    if (isNaN(nFrom) || nFrom < 1) nFrom = 1;
-    if (nFrom > 200) nFrom = 200;
+    if (isNaN(nFrom)) return null;
+    if (nFrom < 1) nFrom = 1;
+    if (nFrom > maxRangeNumber) nFrom = maxRangeNumber;
     setRangeFromStr(String(nFrom));
 
+    if (rangeToStr.trim() === '') return null;
     let nTo = parseInt(rangeToStr.trim(), 10);
-    if (isNaN(nTo)) nTo = 200;
-    nTo = Math.max(1, Math.min(200, nTo));
+    if (isNaN(nTo)) return null;
+    nTo = Math.max(1, Math.min(maxRangeNumber, nTo));
 
-    onChangeMobilRange({ from: nFrom, to: nTo });
+    const updated = { from: nFrom, to: nTo };
+    onChangeRange(updated);
+    return updated;
   };
 
-  const handleRangeToBlur = () => {
+  const handleRangeToBlur = (): QuestionRange | null => {
+    if (rangeToStr.trim() === '') return null;
     let nTo = parseInt(rangeToStr.trim(), 10);
-    if (isNaN(nTo) || nTo > 200) nTo = 200;
+    if (isNaN(nTo)) return null;
+    if (nTo > maxRangeNumber) nTo = maxRangeNumber;
     if (nTo < 1) nTo = 1;
     setRangeToStr(String(nTo));
 
+    if (rangeFromStr.trim() === '') return null;
     let nFrom = parseInt(rangeFromStr.trim(), 10);
-    if (isNaN(nFrom)) nFrom = 1;
-    nFrom = Math.max(1, Math.min(200, nFrom));
+    if (isNaN(nFrom)) return null;
+    nFrom = Math.max(1, Math.min(maxRangeNumber, nFrom));
 
-    onChangeMobilRange({ from: nFrom, to: nTo });
+    const updated = { from: nFrom, to: nTo };
+    onChangeRange(updated);
+    return updated;
+  };
+
+  const validateAndGetClampedRange = (): QuestionRange | null => {
+    if (isRangeEmpty || isRangeOrderError) return null;
+    const clampedFrom = Math.max(1, Math.min(maxRangeNumber, parsedFrom));
+    const clampedTo = Math.max(1, Math.min(maxRangeNumber, parsedTo));
+    if (clampedFrom > clampedTo) return null;
+    setRangeFromStr(String(clampedFrom));
+    setRangeToStr(String(clampedTo));
+    const clamped = { from: clampedFrom, to: clampedTo };
+    onChangeRange(clamped);
+    return clamped;
   };
 
   const handleCustomCountChange = (val: string) => {
@@ -201,14 +229,27 @@ export const StartScreen: React.FC<StartScreenProps> = ({
     onChangeCustomCount(num);
   };
 
+  const handleStartAction = () => {
+    if (isStartDisabled) return;
+    if (isRangeSet) {
+      const clamped = validateAndGetClampedRange();
+      if (!clamped) return;
+      if (countLimit === 'custom') {
+        handleCustomCountBlur();
+      }
+      onStartQuiz(clamped);
+    } else {
+      if (countLimit === 'custom') {
+        handleCustomCountBlur();
+      }
+      onStartQuiz();
+    }
+  };
+
   const handleRangeKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === 'Enter') {
       e.preventDefault();
-      handleRangeFromBlur();
-      handleRangeToBlur();
-      if (!isStartDisabled) {
-        onStartQuiz();
-      }
+      handleStartAction();
     }
   };
 
@@ -224,7 +265,7 @@ export const StartScreen: React.FC<StartScreenProps> = ({
           Mülki müdafiə – Özünüsınaq testi
         </h1>
         <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
-          {activeSet === 'mobil'
+          {isRangeSet
             ? 'Sual aralığını və miqdarını seçərək biliyinizi yoxlayın. Hər testdə suallar və variantlar qarışdırılır.'
             : 'Mövzuları seçərək biliyinizi yoxlayın. Hər testdə suallar və variantlar qarışdırılır, düzgün cavablar dəqiqliklə qorunur.'}
         </p>
@@ -248,11 +289,16 @@ export const StartScreen: React.FC<StartScreenProps> = ({
                 Mobil və sensor sistemlər: <strong>{totalAvailableQuestions} sual</strong>
               </>
             )}
+            {activeSet === 'avtomatika' && (
+              <>
+                Avtomatika, məntiq və oyunlar: <strong>{totalAvailableQuestions} sual</strong>
+              </>
+            )}
           </span>
         </div>
       </div>
 
-      {/* Sual toplusu (Question Set Selector) - Three big radio cards */}
+      {/* Sual toplusu (Question Set Selector) - Big radio cards */}
       <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-3">
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-2">
@@ -266,7 +312,7 @@ export const StartScreen: React.FC<StartScreenProps> = ({
           </span>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-3" role="radiogroup" aria-label="Sual toplusu seçimi">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3" role="radiogroup" aria-label="Sual toplusu seçimi">
           {/* Option 1: Mühazirə sualları */}
           <button
             type="button"
@@ -365,11 +411,44 @@ export const StartScreen: React.FC<StartScreenProps> = ({
               </span>
             </div>
           </button>
+
+          {/* Option 4: Avtomatika, məntiq və oyunlar */}
+          <button
+            type="button"
+            role="radio"
+            aria-checked={activeSet === 'avtomatika'}
+            onClick={() => onSelectSet('avtomatika')}
+            className={`w-full p-4 rounded-xl text-left transition-all border cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 flex flex-col justify-between ${
+              activeSet === 'avtomatika'
+                ? 'border-2 border-blue-600 dark:border-blue-500 bg-blue-50/60 dark:bg-blue-950/40 text-blue-950 dark:text-blue-50 ring-2 ring-blue-500/20 shadow-xs'
+                : 'border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/50 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200'
+            }`}
+          >
+            <div className="space-y-1">
+              <div className="font-bold text-sm sm:text-base text-slate-900 dark:text-white">
+                Avtomatika, məntiq və oyunlar
+              </div>
+              <div className="text-xs text-slate-500 dark:text-slate-400">
+                Ara imtahan 1 (00153) sualları
+              </div>
+            </div>
+            <div className="pt-3">
+              <span
+                className={`inline-block text-xs font-bold px-2.5 py-0.5 rounded-full border ${
+                  activeSet === 'avtomatika'
+                    ? 'bg-blue-600 text-white border-blue-600 dark:bg-blue-500 dark:border-blue-500'
+                    : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300 border-slate-300 dark:border-slate-600'
+                }`}
+              >
+                140 sual
+              </span>
+            </div>
+          </button>
         </div>
       </div>
 
-      {/* Conditionally Render: Question Range Selector for Mobil OR Topics Box for Lecture/R25 */}
-      {activeSet === 'mobil' ? (
+      {/* Conditionally Render: Reusable Question Range Selector for Mobil/Avtomatika OR Topics Box for Lecture/R25 */}
+      {isRangeSet ? (
         <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-4">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2">
@@ -379,7 +458,7 @@ export const StartScreen: React.FC<StartScreenProps> = ({
               </h2>
             </div>
             <span className="text-xs text-slate-500 dark:text-slate-400">
-              Mənbə PDF üzrə sual nömrələri (1–200)
+              Mənbə üzrə sual nömrələri (1–{maxRangeNumber})
             </span>
           </div>
 
@@ -422,7 +501,7 @@ export const StartScreen: React.FC<StartScreenProps> = ({
                   onChange={(e) => handleRangeToChange(e.target.value)}
                   onBlur={handleRangeToBlur}
                   onKeyDown={handleRangeKeyDown}
-                  placeholder="200"
+                  placeholder={String(maxRangeNumber)}
                   className={`w-full py-3 px-4 rounded-xl text-center font-black text-xl transition-all border bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 ${
                     isRangeOrderError
                       ? 'border-rose-400 focus:ring-rose-500 text-rose-600 dark:text-rose-400 bg-rose-50/50 dark:bg-rose-950/30'
@@ -445,7 +524,7 @@ export const StartScreen: React.FC<StartScreenProps> = ({
           {!isRangeOrderError && isRangeEmpty && (
             <div className="text-amber-600 dark:text-amber-400 text-xs font-medium flex items-center gap-1.5 pt-1">
               <AlertCircle className="w-4 h-4 shrink-0" />
-              <span>Zəhmət olmasa aralığı tam daxil edin (1–200)</span>
+              <span>Zəhmət olmasa aralığı tam daxil edin (1–{maxRangeNumber})</span>
             </div>
           )}
 
@@ -639,8 +718,7 @@ export const StartScreen: React.FC<StartScreenProps> = ({
               onKeyDown={(e) => {
                 if (e.key === 'Enter' && !isStartDisabled) {
                   e.preventDefault();
-                  handleCustomCountBlur();
-                  onStartQuiz();
+                  handleStartAction();
                 }
               }}
               placeholder="Məs. 15"
@@ -663,14 +741,14 @@ export const StartScreen: React.FC<StartScreenProps> = ({
       <div className="space-y-4 pt-2">
         <button
           type="button"
-          onClick={onStartQuiz}
+          onClick={handleStartAction}
           disabled={isStartDisabled}
           className="w-full py-4 px-6 rounded-2xl bg-blue-600 hover:bg-blue-700 active:bg-blue-800 dark:bg-blue-500 dark:hover:bg-blue-600 text-white font-bold text-lg shadow-lg shadow-blue-600/25 hover:shadow-xl hover:shadow-blue-600/30 disabled:opacity-50 disabled:cursor-not-allowed disabled:shadow-none transition-all flex items-center justify-center gap-3 focus:outline-none focus-visible:ring-4 focus-visible:ring-blue-500/50 cursor-pointer disabled:cursor-not-allowed"
         >
           <Play className="w-5 h-5 fill-current" />
           <span>
             {isStartDisabled
-              ? activeSet === 'mobil'
+              ? isRangeSet
                 ? isRangeOrderError
                   ? 'Aralıq xətası'
                   : 'Sual aralığını daxil edin'
@@ -679,7 +757,7 @@ export const StartScreen: React.FC<StartScreenProps> = ({
           </span>
         </button>
 
-        {isStartDisabled && activeSet !== 'mobil' && (
+        {isStartDisabled && !isRangeSet && (
           <p className="text-center text-xs text-amber-600 dark:text-amber-400 font-medium">
             Testə başlamaq üçün ən azı bir mövzu seçilməlidir.
           </p>

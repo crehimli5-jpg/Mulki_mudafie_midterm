@@ -214,3 +214,46 @@ test('prepareQuizQuestions works with range parameter for mobil set', async () =
     assert.equal(correctOpt?.text, expectedCorrectText);
   }
 });
+
+test('avtomatika.json dataset has exact 140 questions, ids 1..140 and valid options including 4-option questions', async () => {
+  const avtomatikaData = await import('../data/avtomatika.json', { with: { type: 'json' } });
+  assert.equal(avtomatikaData.default.total, 140);
+  assert.equal(avtomatikaData.default.questions.length, 140);
+
+  let fourOptionCount = 0;
+  for (let i = 0; i < 140; i++) {
+    const q = avtomatikaData.default.questions[i];
+    assert.equal(q.id, i + 1, `Question at index ${i} must have id ${i + 1}`);
+    assert.equal(q.src, i + 1, `Question at index ${i} must have src ${i + 1}`);
+    assert.ok(q.options.length >= 4 && q.options.length <= 6, `Question ${q.id} options length unexpected: ${q.options.length}`);
+    if (q.options.length === 4) fourOptionCount++;
+    assert.ok(q.correct >= 0 && q.correct < q.options.length, `Question ${q.id} correct index out of bounds`);
+  }
+  assert.equal(fourOptionCount, 2, 'Expected exactly two 4-option questions (ids 55 and 56)');
+});
+
+test('prepareQuizQuestions works with range parameter for avtomatika set including 4-option questions', async () => {
+  const avtomatikaData = await import('../data/avtomatika.json', { with: { type: 'json' } });
+  const questions = avtomatikaData.default.questions;
+
+  const all140 = prepareQuizQuestions(questions, [], [], 'all', Math.random, { from: 1, to: 140 });
+  assert.equal(all140.length, 140);
+
+  const first70 = prepareQuizQuestions(questions, [], [], 'all', Math.random, { from: 1, to: 70 });
+  assert.equal(first70.length, 70);
+  assert.ok(first70.every((q) => q.originalId >= 1 && q.originalId <= 70));
+
+  const q55 = first70.find((q) => q.originalId === 55)!;
+  assert.equal(q55.options.length, 4);
+  assert.deepEqual(q55.options.map((o) => o.letter), ['A', 'B', 'C', 'D']);
+
+  const sample20 = prepareQuizQuestions(questions, [], [], 20, Math.random, { from: 1, to: 70 });
+  assert.equal(sample20.length, 20);
+  for (const q of sample20) {
+    const raw = questions.find((rq: { id: number }) => rq.id === q.originalId)!;
+    const expectedCorrectText = raw.options[raw.correct];
+    const correctOpt = q.options.find((o) => o.isCorrect);
+    assert.ok(correctOpt, `Quiz question ${q.id} must have a marked correct option`);
+    assert.equal(correctOpt?.text, expectedCorrectText);
+  }
+});

@@ -48,7 +48,7 @@ export interface QuizStats {
 
 export type ReviewFilter = 'all' | 'wrong' | 'unanswered';
 
-export type QuestionSetId = 'lecture' | 'r25' | 'mobil';
+export type QuestionSetId = 'lecture' | 'r25' | 'mobil' | 'avtomatika';
 
 export interface QuestionRange {
   from: number;
@@ -61,4 +61,5 @@ export interface SavedSettings {
   countLimit: number | 'all' | 'custom';
   customCount?: number;
   mobilRange?: QuestionRange;
+  setRanges?: Partial<Record<QuestionSetId, QuestionRange>>;
 }

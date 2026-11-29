@@ -23,6 +23,7 @@ import {
 import rawData from './data/questions.json';
 import r25Data from './data/r25.json';
 import mobilData from './data/mobil.json';
+import avtomatikaData from './data/avtomatika.json';
 
 export default function App() {
   return (
@@ -39,11 +40,14 @@ function MainApp() {
   // Load initial settings from localStorage (try/catch protected in quiz.ts)
   const initialSettings = useMemo(() => loadSavedSettings([1, 2, 3, 4, 5, 6, 7]), []);
 
-  // Active question set: 'lecture' | 'r25' | 'mobil'
+  // Active question set: 'lecture' | 'r25' | 'mobil' | 'avtomatika'
   const [activeSet, setActiveSet] = useState<QuestionSetId>(initialSettings.questionSet);
+
+  const isRangeSet = activeSet === 'mobil' || activeSet === 'avtomatika';
 
   // Active dataset derived from activeSet
   const currentDataset = useMemo(() => {
+    if (activeSet === 'avtomatika') return avtomatikaData;
     if (activeSet === 'mobil') return mobilData;
     if (activeSet === 'r25') return r25Data;
     return rawData;
@@ -57,7 +61,27 @@ function MainApp() {
   const [selectedTopicIds, setSelectedTopicIds] = useState<number[]>(initialSettings.selectedTopicIds);
   const [countLimit, setCountLimit] = useState<number | 'all' | 'custom'>(initialSettings.countLimit);
   const [customCount, setCustomCount] = useState<number>(initialSettings.customCount ?? 20);
-  const [mobilRange, setMobilRange] = useState<QuestionRange>(initialSettings.mobilRange);
+  const [setRanges, setSetRanges] = useState<Record<'mobil' | 'avtomatika', QuestionRange>>(
+    initialSettings.setRanges
+  );
+
+  const activeRange: QuestionRange = useMemo(() => {
+    if (activeSet === 'mobil') return setRanges.mobil;
+    if (activeSet === 'avtomatika') return setRanges.avtomatika;
+    return { from: 1, to: allQuestions.length };
+  }, [activeSet, setRanges, allQuestions.length]);
+
+  const handleChangeActiveRange = useCallback(
+    (range: QuestionRange) => {
+      if (activeSet === 'mobil' || activeSet === 'avtomatika') {
+        setSetRanges((prev) => ({
+          ...prev,
+          [activeSet]: range,
+        }));
+      }
+    },
+    [activeSet]
+  );
 
   // Active quiz state
   const [activeQuestions, setActiveQuestions] = useState<QuizQuestion[]>([]);
@@ -70,9 +94,10 @@ function MainApp() {
       selectedTopicIds,
       countLimit,
       customCount,
-      mobilRange,
+      mobilRange: setRanges.mobil,
+      setRanges,
     });
-  }, [activeSet, selectedTopicIds, countLimit, customCount, mobilRange]);
+  }, [activeSet, selectedTopicIds, countLimit, customCount, setRanges]);
 
   // Handle switching active question set
   const handleSelectSet = useCallback((newSet: QuestionSetId) => {
@@ -99,54 +124,60 @@ function MainApp() {
   }, []);
 
   // Start Quiz: fresh Fisher-Yates shuffle of questions and options
-  const handleStartQuiz = useCallback(() => {
-    const effectiveLimit = countLimit === 'custom' ? customCount : countLimit;
+  const handleStartQuiz = useCallback(
+    (overrideRange?: QuestionRange) => {
+      const effectiveLimit = countLimit === 'custom' ? customCount : countLimit;
 
-    let prepared: QuizQuestion[];
-    if (activeSet === 'mobil') {
-      if (mobilRange.from > mobilRange.to) return;
-      prepared = prepareQuizQuestions(
-        allQuestions,
-        [],
-        [],
-        effectiveLimit,
-        Math.random,
-        mobilRange
-      );
-    } else {
-      if (selectedTopicIds.length === 0) return;
-      prepared = prepareQuizQuestions(
-        allQuestions,
-        allTopics,
-        selectedTopicIds,
-        effectiveLimit,
-        Math.random
-      );
-    }
+      let prepared: QuizQuestion[];
+      if (isRangeSet) {
+        const rangeToUse = overrideRange ?? activeRange;
+        if (rangeToUse.from > rangeToUse.to) return;
+        prepared = prepareQuizQuestions(
+          allQuestions,
+          [],
+          [],
+          effectiveLimit,
+          Math.random,
+          rangeToUse
+        );
+      } else {
+        if (selectedTopicIds.length === 0) return;
+        prepared = prepareQuizQuestions(
+          allQuestions,
+          allTopics,
+          selectedTopicIds,
+          effectiveLimit,
+          Math.random
+        );
+      }
 
-    if (prepared.length === 0) return;
+      if (prepared.length === 0) return;
 
-    setActiveQuestions(prepared);
-    setUserAnswers({});
-    setScreen('quiz');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, [activeSet, allQuestions, allTopics, countLimit, customCount, mobilRange, selectedTopicIds]);
+      setActiveQuestions(prepared);
+      setUserAnswers({});
+      setScreen('quiz');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    },
+    [isRangeSet, activeRange, allQuestions, allTopics, countLimit, customCount, selectedTopicIds]
+  );
 
-  // Support ?autostart=1 query param (Ultra Mode testability requirement)
+  // Support ?autostart=1 query param
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     if (params.get('autostart') === '1' && screen === 'start') {
-      const prepared = prepareQuizQuestions(
-        allQuestions,
-        allTopics,
-        selectedTopicIds.length > 0 ? selectedTopicIds : defaultTopicIds,
-        10
-      );
+      const prepared = isRangeSet
+        ? prepareQuizQuestions(allQuestions, [], [], 10, Math.random, activeRange)
+        : prepareQuizQuestions(
+            allQuestions,
+            allTopics,
+            selectedTopicIds.length > 0 ? selectedTopicIds : defaultTopicIds,
+            10
+          );
       setActiveQuestions(prepared);
       setUserAnswers({});
       setScreen('quiz');
     }
-  }, [screen, allQuestions, allTopics, selectedTopicIds, defaultTopicIds]);
+  }, [screen, isRangeSet, activeRange, allQuestions, allTopics, selectedTopicIds, defaultTopicIds]);
 
   // Record question answer
   const handleAnswerQuestion = useCallback((questionId: number, optionId: string) => {
@@ -212,7 +243,9 @@ function MainApp() {
   }, []);
 
   const activeSetName =
-    activeSet === 'mobil'
+    activeSet === 'avtomatika'
+      ? 'Avtomatika, məntiq və oyunlar'
+      : activeSet === 'mobil'
       ? 'Mobil və sensor sistemlər'
       : activeSet === 'r25'
       ? 'R25'
@@ -248,8 +281,8 @@ function MainApp() {
             onChangeCountLimit={setCountLimit}
             onStartQuiz={handleStartQuiz}
             totalAvailableQuestions={allQuestions.length}
-            mobilRange={mobilRange}
-            onChangeMobilRange={setMobilRange}
+            activeRange={activeRange}
+            onChangeRange={handleChangeActiveRange}
           />
         )}
 
@@ -278,7 +311,9 @@ function MainApp() {
         <div className="max-w-4xl mx-auto px-4">
           <p>
             © 2026 İmtahana hazırlıq portalı.{' '}
-            {activeSet === 'mobil'
+            {activeSet === 'avtomatika'
+              ? 'Avtomatika, məntiq və oyunlar (140 sual)'
+              : activeSet === 'mobil'
               ? 'Mobil və sensor sistemlər (200 sual)'
               : activeSet === 'r25'
               ? 'R25 sualları (204 sual)'
